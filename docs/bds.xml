@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 29 Nov 2026 20:21:02 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 07:49:52 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -17,6 +17,19 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261492577</guid>
       <dc:creator>August Bourgeus, Laurens Vandercruysse, Nanouk Verhulst</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
+      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
+      <dc:creator>Çağatay Topal</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -37,12 +50,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
-      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
+      <title>Verisimilitude and the politics of similarity: Language models and the mimicry of communication</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506960</link>
+      <description><![CDATA[<p>Research that treats language models as automated communicators typically focuses on whether they can generate communications that convincingly pass as those of a human. This article takes a different approach by framing automated communication through the lens of verisimilitude (literally meaning ‘truthlike’) to understand it as a form of cultural approximation that operates outside of traditional points of reference such as ‘true’ or ‘false’. Grounding our argument in a long-term ethnographic analysis of Reddit&#x27;s innovative and experimental Subreddit Simulator community, we explore how verisimilitude emerges as a communicative form from the process of probabilistic approximation that is inherent to language models. The Subreddit Simulator is run by a small community of bot builders and provides a setting for multi-modal communication between human and non-human users. Each bot is trained on data from specific subreddits, developing a distinct ‘personality’ and communication style that approximates the cultural nuances of its source subreddit community. We offer verisimilitude as a critical lens to examine how language models (re)produce likeness to their source content through approximation to generate a communicative mode that sits outside of traditional binaries such as true and false or human and non-human. We conclude by highlighting how verisimilitude offers a valuable lens for the study of automated communication and contemporary politics.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
-      <dc:creator>Çağatay Topal</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506960</guid>
+      <dc:creator>Daniel Whelan-Shamy, Dominique Carlon</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
