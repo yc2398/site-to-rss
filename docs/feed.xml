@@ -5,11 +5,50 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 04 Dec 2026 07:44:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 20:40:16 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
+      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
+      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
+      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
+      <dc:creator>Kjetil Rommetveit</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Decision-making by proxy: A contextual study of data intermediaries</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261492577</link>
+      <description><![CDATA[<p>Ensuring privacy in digital ecosystems presents significant challenges. Individual privacy-related decision-making has been widely criticised as insufficient. The mobility context, where computing is typically ubiquitous, makes this type of decision-making also operationally infeasible. This study examines whether innovative data governance strategies offer a promising approach. Drawing on contextual integrity theory, this paper examines the perceived appropriateness of delegating privacy-related decision-making to different types of data intermediaries (data cooperatives, AI agents, and experts) in mobility contexts. Specifically, a stratified, full-factorial vignette study ( N = 600) is conducted. The vignettes systematically varied across four contextual factors: sender, information type, purpose, and duration of data access approval. This design allows for the examination of how contextual factors influence preferences for data intermediary-based decision-making in mobility settings. Findings show that scenarios in which data cooperatives acted as the decision-makers were consistently rated as more appropriate than those involving AI agents or experts, particularly in high-stakes contexts such as traffic management and ambulance coordination. Nevertheless, scenarios involving individual control received the highest overall appropriateness ratings. Respondents’ preferences were context-dependent: they showed greater acceptance when the purpose of sharing aligned with public benefit, and when the access duration was either short (e.g., one day) or revocable (e.g., ‘until revoked’). The results underscore the relevance of hybrid governance models that combine individual control with the ability to delegate decision-making to trusted intermediaries, particularly in mobility contexts. Together, these contributions could aid in developing context-sensitive privacy frameworks that align with societal values in ubiquitous computing environments.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261492577</guid>
+      <dc:creator>August Bourgeus, Laurens Vandercruysse, Nanouk Verhulst</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
     <item>
       <title>Verisimilitude and the politics of similarity: Language models and the mimicry of communication</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261506960</link>
@@ -22,6 +61,106 @@
       <category>big-data</category>
       <category>society</category>
       <category>open-access</category>
+    </item>
+    <item>
+      <title>Understanding the factors influencing health information avoidance: A perspective from the risk information seeking and processing (RISP) model</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251387703</link>
+      <description><![CDATA[<p>Information avoidance is a complex phenomenon that is influenced by several factors, including individual, social, psychological, and environmental factors. Individuals deliberately avoid information that they perceive as threatening or overwhelming which can pose a serious health risk. Understanding the factors that influence information avoidance is essential for designing effective health communication strategies and interventions. Thus, the study is conducted with an aim to measure and validate “the risk information seeking and processing (RISP)” framework and determining the factors influencing the health information avoidance (HIA) among general health consumers. Drawing on the information seeking and processing (RISP) framework, a six-factor measurement model was proposed to understand the factors causing the HIA. The model was tested using the structural equation modeling (SEM) with data collected from 1600 general health consumers through a cross-sectional survey. The findings showed that both negative affective risk responses (β = 0.382) and information overload (β = 0.118) positively influenced channel beliefs. Subsequently, channel beliefs (β = 0.079) positively influenced HIA. However, information overload (β = 0. 029) and information norms (β = 0.039) showed a positive but statistically non-significant influence on HIA. The study concludes that negative affective risk responses, information overload and channel beliefs are the key factors that influence HIA among health consumers. However, factors like risk perception, informational norms, and information insufficiency did not significantly influence HIA. Our study contributes to the validation and applicability of the RISP framework to the information behavior domain, especially in the context of HIA.</p>]]></description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251387703</guid>
+      <dc:creator>Zijun Shen, Anas Ali Alhur, Muhammad Ramzan</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Transforming library practices: Strategic pathways from general curation to special collections management</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251412861</link>
+      <description><![CDATA[<p>This study investigates strategic pathways for transitioning from general library curation to special collections management in national libraries, with a focus on Taiwan’s National Central Library. As the preservation of rare and culturally significant materials gains institutional priority, libraries must adopt structured change processes to address technological, organizational, and policy challenges. Grounded in Lewin’s three-stage model and Kotter’s eight-step framework, this research employs a qualitative case study approach combining document analysis, policy review, and semi-structured expert interviews. Findings reveal that institutional readiness, cross-sector collaboration, and strategic resource allocation are critical enablers of successful transformation. Key implementation strategies include the digitization of fragile materials, the integration of metadata standards, staff training, and the restructuring of workflows. Furthermore, sustained policy support and long-term funding are essential to maintaining operational continuity and cultural stewardship. This study contributes a practical framework for managing change in national libraries and offers insights into the broader discourse on cultural heritage preservation and digital curation.</p>]]></description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251412861</guid>
+      <dc:creator>Pei-Chun Lee</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Digital repositories and researchers’ perceptions of performance: Evidence from Serbia</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251410237</link>
+      <description><![CDATA[<p>This study examines researchers’ perceptions of the impact of digital repositories on scientific efficiency and productivity in Serbia, a developing research environment with a national Open Science policy that is still in the development phase. Based on a survey conducted among 326 researchers from universities and research institutes across various disciplines, the analysis explores how professional characteristics, including institution type, academic degree, discipline, and years of experience, affect perceived benefits from repository use. Logistic regression analysis shows that researchers affiliated with institutes, those in the humanities, and mid-career researchers are significantly more likely to perceive that repositories enhance efficiency and productivity. Academic degree alone does not significantly influence perception, suggesting that repository use depends more on institutional environment, disciplinary norms, and practical experience than on formal titles. The findings highlight the importance of institutional support, early integration of repositories into research workflows, and tailored training to maximize usage and benefits. These results provide a foundation for aligning national Open Science policies with everyday research practices, supporting targeted interventions to increase repository adoption and enhance research efficiency and productivity across disciplines.</p>]]></description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251410237</guid>
+      <dc:creator>Jelena Banović, Aleksandra Bradić-Martinović, Aleksandar Zdravković</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Academic reference librarians’ perception of information overload: An exploratory study</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251369125</link>
+      <description><![CDATA[<p>As digital information expands at an unprecedented pace, reference librarians in academic libraries face growing cognitive strain, commonly known as information overload (IO). This study investigates whether personality traits (extraversion, conscientiousness, and openness to experience), professional variables (self-efficacy, empowerment, and cognitive appraisals), and environmental factors (library disciplinary field and institutional type) are associated with academic librarians’ perceptions of IO. The study used a quantitative method, included 146 academic reference librarians and took place in Israel. Findings suggest that academic reference librarians’ perception of IO is mainly shaped by threat appraisal, self-efficacy, and the disciplinary field of their library. These insights improve the understanding academic reference librarians’ perception of IO and support the development of training and education programs that address discipline-specific information needs, helping academic reference librarians manage information overload more effectively.</p>]]></description>
+      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251369125</guid>
+      <dc:creator>Orna Shachaf, Noa Aharony</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>How could the Library and Information Studies curriculum better prepare graduates to address equity,diversity and inclusion issues in their workplace?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241245960</link>
+      <description><![CDATA[<p>Equity, diversity and inclusion (EDI) practices in the library and information professions can be linked to the curriculum of the professional qualification, which plays an important role in preparing students for practice. The aim of this small, non-generalisable survey of recent graduates at one UK library school, a collaboration between two academic staff and two current and recent students, was to identify how the curriculum could better prepare graduates to address EDI issues in their workplace. Approaches for cultivating effective pedagogical strategies included the importance of recognising and exploring personal identity; group work and community building and embedding an EDI ethos, approach and method within the curriculum. Important gaps relating to the preparation of students for EDI practices that were noted included management and leadership; fostering learner positionality and addressing the broad scope of EDI work including all protected and other characteristics, alongside tensions between individual and structural approaches to change.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241245960</guid>
+      <dc:creator>Catherine Drewry, Sae Matsuno, Alison Hicks</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Study on the use and perception of Sci-Hub among Korean researchers</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241253824</link>
+      <description><![CDATA[<p>This study analysed the use and perception of Sci-Hub, a representative Black Open Access website, to understand the behaviours of Korean researchers facing limited access to the information required for research activities. Debates on the role and future of Sci-Hub vary widely, raising questions of illegality and morality. While many studies have examined Sci-Hub, few focused on users and their motivations. This study employed a mixed-methods approach, conducting quantitative and qualitative research on Korean researchers to address this gap. The findings reveal that Sci-Hub’s copyright infringement has not discouraged its use. Researchers who prioritise quick access to information over copyright concerns deemed the unsegmented subscription environment and cumbersome, time-consuming library services inadequate, thus justifying Sci-Hub’s use. Researchers are expected to continue utilising Sci-Hub, notwithstanding concerns about illegality, morality and ethics. This study underscores the challenges researchers encounter in obtaining academic information, and advocates for more efficient access options.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241253824</guid>
+      <dc:creator>Jee Young Suh</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Smart library: Reflections on concepts,aspects and technologies</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241260715</link>
+      <description><![CDATA[<p>Recent developments in the information ecosystem and the changes of the knowledge organisations have resulted in a growing tendency towards a new generation of libraries. This study intends to reflect the characteristics, necessities and challenges of smart libraries using the documentary research method. In total, 78 research articles from the top 17 databases were reviewed. A total of 128 concepts were identified in different aspects, such as technology ( n = 53), services ( n = 36), people ( n = 19), management ( n = 7), space and place ( n = 9), governance ( n = 2), and moral and legal matters ( n = 2). The characteristics, necessities, reasons, challenges and obstacles of smart libraries are multidimensional, complex and varied. Smart libraries employ various technologies to facilitate the interaction between people and resources and between people and libraries, while also enabling intelligent administration. This work assists researchers, designers and librarians in how to develop and improve smart libraries.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241260715</guid>
+      <dc:creator>Fateme Farkhari, Mehrdad CheshmehSohrabi, Hossein Karshenas</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Cross-domain corpus selection for cold-start context</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241263283</link>
+      <description><![CDATA[<p>Sentiment analysis is a powerful tool for monitoring attitudes towards companies, products or services and identifying specific features that drive positive or negative sentiment. However, collecting labelled data for training sentiment analysis models in a specific domain can be challenging in practical applications. One promising solution to this ‘cold-start’ problem is domain adaptation, which leverages labelled data from a related source domain to train a model for the target domain. A critical yet often neglected aspect in prior research is the measurement of similarity between the source and target domains, a factor that greatly impacts the success of domain adaptation. To fill this gap, we propose a novel measure that combines semantic, syntactic and lexical features to assess corpus-level similarity between two domains. Our experimental results demonstrate that our method achieves high precision (0.91) and recall (0.75), outperforming traditional methods. Moreover, our proposed measure can assist new domain products in selecting the most suitable training data set for their sentiment analysis tasks.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241263283</guid>
+      <dc:creator>Wei-Ching Hsiao, Hei Chia Wang</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
     </item>
     <item>
       <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
@@ -43,19 +182,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
       <dc:creator>Çağatay Topal</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
-      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
-      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -161,32 +287,6 @@
       <category>librarianship</category>
       <category>information-science</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>Decision-making by proxy: A contextual study of data intermediaries</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261492577</link>
-      <description><![CDATA[<p>Ensuring privacy in digital ecosystems presents significant challenges. Individual privacy-related decision-making has been widely criticised as insufficient. The mobility context, where computing is typically ubiquitous, makes this type of decision-making also operationally infeasible. This study examines whether innovative data governance strategies offer a promising approach. Drawing on contextual integrity theory, this paper examines the perceived appropriateness of delegating privacy-related decision-making to different types of data intermediaries (data cooperatives, AI agents, and experts) in mobility contexts. Specifically, a stratified, full-factorial vignette study ( N = 600) is conducted. The vignettes systematically varied across four contextual factors: sender, information type, purpose, and duration of data access approval. This design allows for the examination of how contextual factors influence preferences for data intermediary-based decision-making in mobility settings. Findings show that scenarios in which data cooperatives acted as the decision-makers were consistently rated as more appropriate than those involving AI agents or experts, particularly in high-stakes contexts such as traffic management and ambulance coordination. Nevertheless, scenarios involving individual control received the highest overall appropriateness ratings. Respondents’ preferences were context-dependent: they showed greater acceptance when the purpose of sharing aligned with public benefit, and when the access duration was either short (e.g., one day) or revocable (e.g., ‘until revoked’). The results underscore the relevance of hybrid governance models that combine individual control with the ability to delegate decision-making to trusted intermediaries, particularly in mobility contexts. Together, these contributions could aid in developing context-sensitive privacy frameworks that align with societal values in ubiquitous computing environments.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261492577</guid>
-      <dc:creator>August Bourgeus, Laurens Vandercruysse, Nanouk Verhulst</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
-      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
-      <dc:creator>Kjetil Rommetveit</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>Are faculty members capable of finding the needed information? A study of selected universities of Jammu and Kashmir</title>
@@ -333,58 +433,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Understanding the factors influencing health information avoidance: A perspective from the risk information seeking and processing (RISP) model</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251387703</link>
-      <description><![CDATA[<p>Information avoidance is a complex phenomenon that is influenced by several factors, including individual, social, psychological, and environmental factors. Individuals deliberately avoid information that they perceive as threatening or overwhelming which can pose a serious health risk. Understanding the factors that influence information avoidance is essential for designing effective health communication strategies and interventions. Thus, the study is conducted with an aim to measure and validate “the risk information seeking and processing (RISP)” framework and determining the factors influencing the health information avoidance (HIA) among general health consumers. Drawing on the information seeking and processing (RISP) framework, a six-factor measurement model was proposed to understand the factors causing the HIA. The model was tested using the structural equation modeling (SEM) with data collected from 1600 general health consumers through a cross-sectional survey. The findings showed that both negative affective risk responses (β = 0.382) and information overload (β = 0.118) positively influenced channel beliefs. Subsequently, channel beliefs (β = 0.079) positively influenced HIA. However, information overload (β = 0. 029) and information norms (β = 0.039) showed a positive but statistically non-significant influence on HIA. The study concludes that negative affective risk responses, information overload and channel beliefs are the key factors that influence HIA among health consumers. However, factors like risk perception, informational norms, and information insufficiency did not significantly influence HIA. Our study contributes to the validation and applicability of the RISP framework to the information behavior domain, especially in the context of HIA.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251387703</guid>
-      <dc:creator>Zijun Shen, Anas Ali Alhur, Muhammad Ramzan</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Transforming library practices: Strategic pathways from general curation to special collections management</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251412861</link>
-      <description><![CDATA[<p>This study investigates strategic pathways for transitioning from general library curation to special collections management in national libraries, with a focus on Taiwan’s National Central Library. As the preservation of rare and culturally significant materials gains institutional priority, libraries must adopt structured change processes to address technological, organizational, and policy challenges. Grounded in Lewin’s three-stage model and Kotter’s eight-step framework, this research employs a qualitative case study approach combining document analysis, policy review, and semi-structured expert interviews. Findings reveal that institutional readiness, cross-sector collaboration, and strategic resource allocation are critical enablers of successful transformation. Key implementation strategies include the digitization of fragile materials, the integration of metadata standards, staff training, and the restructuring of workflows. Furthermore, sustained policy support and long-term funding are essential to maintaining operational continuity and cultural stewardship. This study contributes a practical framework for managing change in national libraries and offers insights into the broader discourse on cultural heritage preservation and digital curation.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251412861</guid>
-      <dc:creator>Pei-Chun Lee</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Digital repositories and researchers’ perceptions of performance: Evidence from Serbia</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251410237</link>
-      <description><![CDATA[<p>This study examines researchers’ perceptions of the impact of digital repositories on scientific efficiency and productivity in Serbia, a developing research environment with a national Open Science policy that is still in the development phase. Based on a survey conducted among 326 researchers from universities and research institutes across various disciplines, the analysis explores how professional characteristics, including institution type, academic degree, discipline, and years of experience, affect perceived benefits from repository use. Logistic regression analysis shows that researchers affiliated with institutes, those in the humanities, and mid-career researchers are significantly more likely to perceive that repositories enhance efficiency and productivity. Academic degree alone does not significantly influence perception, suggesting that repository use depends more on institutional environment, disciplinary norms, and practical experience than on formal titles. The findings highlight the importance of institutional support, early integration of repositories into research workflows, and tailored training to maximize usage and benefits. These results provide a foundation for aligning national Open Science policies with everyday research practices, supporting targeted interventions to increase repository adoption and enhance research efficiency and productivity across disciplines.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251410237</guid>
-      <dc:creator>Jelena Banović, Aleksandra Bradić-Martinović, Aleksandar Zdravković</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Academic reference librarians’ perception of information overload: An exploratory study</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251369125</link>
-      <description><![CDATA[<p>As digital information expands at an unprecedented pace, reference librarians in academic libraries face growing cognitive strain, commonly known as information overload (IO). This study investigates whether personality traits (extraversion, conscientiousness, and openness to experience), professional variables (self-efficacy, empowerment, and cognitive appraisals), and environmental factors (library disciplinary field and institutional type) are associated with academic librarians’ perceptions of IO. The study used a quantitative method, included 146 academic reference librarians and took place in Israel. Findings suggest that academic reference librarians’ perception of IO is mainly shaped by threat appraisal, self-efficacy, and the disciplinary field of their library. These insights improve the understanding academic reference librarians’ perception of IO and support the development of training and education programs that address discipline-specific information needs, helping academic reference librarians manage information overload more effectively.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251369125</guid>
-      <dc:creator>Orna Shachaf, Noa Aharony</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Developing context-transcendent information systems for the future enterprise: Theory and insights from adaptive digital transformation</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02683962261458376</link>
       <description><![CDATA[<p>Enterprise information systems (IS) research has long emphasized the value of deep alignment between IS and the business contexts they serve. Yet this premise becomes increasingly problematic as enterprises operate across heterogeneous contexts whose structures, demands, and operating logics differ not only in degree but in kind. Under such conditions, deeper embedding in one context may weaken transferability, reconfigurability, and coherence across others. To address this tension and theorize the future of IS in the enterprise, we develop a process model of adaptive digital transformation (DT) and, from the insights it generates, introduce context-transcendent IS as a new paradigm for enterprise IS under conditions of contextual heterogeneity. Empirically, the paper draws on an in-depth case study of Geely, a multinational automotive enterprise confronting growing heterogeneity across brands, markets, and operations. We show how Geely responded through three recursively linked IT governance practices enacted across three stages of adaptive DT: synchronizing in value anchoring, recombining in capability orchestration, and diversifying in asset platformization. Together, these practices enabled the emergence of context-transcending IS and, ultimately, a more durable context-transcendent IS form. The study makes two contributions. First, it problematizes the conventional embedding premise in enterprise IS research by identifying contextual heterogeneity as a distinct source of enterprise-level tension. Second, it develops context-transcendent IS as a theoretically distinct and increasingly necessary form of enterprise IS for the future enterprise under sustained conditions of contextual heterogeneity in the operating landscapes.</p>]]></description>
@@ -494,30 +542,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Cross-domain corpus selection for cold-start context</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241263283</link>
-      <description><![CDATA[<p>Sentiment analysis is a powerful tool for monitoring attitudes towards companies, products or services and identifying specific features that drive positive or negative sentiment. However, collecting labelled data for training sentiment analysis models in a specific domain can be challenging in practical applications. One promising solution to this ‘cold-start’ problem is domain adaptation, which leverages labelled data from a related source domain to train a model for the target domain. A critical yet often neglected aspect in prior research is the measurement of similarity between the source and target domains, a factor that greatly impacts the success of domain adaptation. To fill this gap, we propose a novel measure that combines semantic, syntactic and lexical features to assess corpus-level similarity between two domains. Our experimental results demonstrate that our method achieves high precision (0.91) and recall (0.75), outperforming traditional methods. Moreover, our proposed measure can assist new domain products in selecting the most suitable training data set for their sentiment analysis tasks.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241263283</guid>
-      <dc:creator>Wei-Ching Hsiao, Hei Chia Wang</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Study on the use and perception of Sci-Hub among Korean researchers</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241253824</link>
-      <description><![CDATA[<p>This study analysed the use and perception of Sci-Hub, a representative Black Open Access website, to understand the behaviours of Korean researchers facing limited access to the information required for research activities. Debates on the role and future of Sci-Hub vary widely, raising questions of illegality and morality. While many studies have examined Sci-Hub, few focused on users and their motivations. This study employed a mixed-methods approach, conducting quantitative and qualitative research on Korean researchers to address this gap. The findings reveal that Sci-Hub’s copyright infringement has not discouraged its use. Researchers who prioritise quick access to information over copyright concerns deemed the unsegmented subscription environment and cumbersome, time-consuming library services inadequate, thus justifying Sci-Hub’s use. Researchers are expected to continue utilising Sci-Hub, notwithstanding concerns about illegality, morality and ethics. This study underscores the challenges researchers encounter in obtaining academic information, and advocates for more efficient access options.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241253824</guid>
-      <dc:creator>Jee Young Suh</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Exploring the utilization of generative AI by librarians in higher education across the Gulf Cooperation Council (GCC) countries: Trends in adoption,innovative applications,and emerging challenges</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006251372630</link>
       <description><![CDATA[<p>This study explores the adoption, applications, usage, training, challenges, and future perception of generative artificial intelligence tools among university librarians in the GCC region. The research aims to assess and evaluate artificial intelligence integration in various library services and operations, identifying training and institutional gaps and exploring librarians’ future perspectives on impact of GenAI in the libraries and their roles. The research employs a descriptive quantitative approach using an online survey targeting librarians working across higher education in the GCC region. The structured survey included questions related to demography, multiple choice responses for selection of AI tools and the application of these tools, and a Likert scale involving construct on measuring AI adoptions, training requirements, challenges and future perspective on GenAI technologies. A total of 160 participants were included in the study and various statistical analysis such as descriptive analysis, independent sample T-test and one way ANOVA tests were conducted to identify the key trends and group differences. The key finding revealed a widespread adoption of generative AI technologies with ChatGPT, Google, Gemini, and Microsoft Copilot being the most frequently used. The study found that librarians were using GenAI tools for various services including answering research queries, summarizing articles, research writing, information retrieval, and enhancing library services. Regardless of high adoption rates, the study highlights significant gaps in training and institutional support for AI technologies, with many librarians relying on self-based training to upskill themselves due to lack of structure AI training programs and institutional support. A country wise analysis revealed UAE, Saudi Arabia and Qatar have made substantial investments in AI training and infrastructure whereas Oman, Bahrain, and Kuwait are lagging. Key challenges include AI content accuracy, data privacy concerns, ethical risks such as bias and plagiarism. The study also found some gender related significant differences primarily related to their tasks. Despite the concerns related to the changing role of librarians and job loss, librarians in GCC reflected a positive and optimistic attitude despite toward AI applications in library and expected strong support from institutions in terms of investment in training and infrastructure for AI technologies. The study provides deep insights into the current state of GenAI adoption in universities libraries across the GCC region, highlighting the regional disparities in AI training and institutional support. It contributes toward the growing literature on AI literacy in Library &amp; information science and offers practical recommendations for academic institutions, policymakers and library &amp; information science professionals to bridge the gap in artificial intelligence skills and competencies and foster responsible use of AI integration in library services.</p>]]></description>
@@ -527,30 +551,6 @@
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Smart library: Reflections on concepts,aspects and technologies</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241260715</link>
-      <description><![CDATA[<p>Recent developments in the information ecosystem and the changes of the knowledge organisations have resulted in a growing tendency towards a new generation of libraries. This study intends to reflect the characteristics, necessities and challenges of smart libraries using the documentary research method. In total, 78 research articles from the top 17 databases were reviewed. A total of 128 concepts were identified in different aspects, such as technology ( n = 53), services ( n = 36), people ( n = 19), management ( n = 7), space and place ( n = 9), governance ( n = 2), and moral and legal matters ( n = 2). The characteristics, necessities, reasons, challenges and obstacles of smart libraries are multidimensional, complex and varied. Smart libraries employ various technologies to facilitate the interaction between people and resources and between people and libraries, while also enabling intelligent administration. This work assists researchers, designers and librarians in how to develop and improve smart libraries.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241260715</guid>
-      <dc:creator>Fateme Farkhari, Mehrdad CheshmehSohrabi, Hossein Karshenas</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>How could the Library and Information Studies curriculum better prepare graduates to address equity,diversity and inclusion issues in their workplace?</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241245960</link>
-      <description><![CDATA[<p>Equity, diversity and inclusion (EDI) practices in the library and information professions can be linked to the curriculum of the professional qualification, which plays an important role in preparing students for practice. The aim of this small, non-generalisable survey of recent graduates at one UK library school, a collaboration between two academic staff and two current and recent students, was to identify how the curriculum could better prepare graduates to address EDI issues in their workplace. Approaches for cultivating effective pedagogical strategies included the importance of recognising and exploring personal identity; group work and community building and embedding an EDI ethos, approach and method within the curriculum. Important gaps relating to the preparation of students for EDI practices that were noted included management and leadership; fostering learner positionality and addressing the broad scope of EDI work including all protected and other characteristics, alongside tensions between individual and structural approaches to change.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241245960</guid>
-      <dc:creator>Catherine Drewry, Sae Matsuno, Alison Hicks</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
       <category>information-science</category>
       <category>journal</category>
     </item>
