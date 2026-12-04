@@ -5,11 +5,111 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 03 Dec 2026 06:55:16 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 07:44:01 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Verisimilitude and the politics of similarity: Language models and the mimicry of communication</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506960</link>
+      <description><![CDATA[<p>Research that treats language models as automated communicators typically focuses on whether they can generate communications that convincingly pass as those of a human. This article takes a different approach by framing automated communication through the lens of verisimilitude (literally meaning ‘truthlike’) to understand it as a form of cultural approximation that operates outside of traditional points of reference such as ‘true’ or ‘false’. Grounding our argument in a long-term ethnographic analysis of Reddit&#x27;s innovative and experimental Subreddit Simulator community, we explore how verisimilitude emerges as a communicative form from the process of probabilistic approximation that is inherent to language models. The Subreddit Simulator is run by a small community of bot builders and provides a setting for multi-modal communication between human and non-human users. Each bot is trained on data from specific subreddits, developing a distinct ‘personality’ and communication style that approximates the cultural nuances of its source subreddit community. We offer verisimilitude as a critical lens to examine how language models (re)produce likeness to their source content through approximation to generate a communicative mode that sits outside of traditional binaries such as true and false or human and non-human. We conclude by highlighting how verisimilitude offers a valuable lens for the study of automated communication and contemporary politics.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506960</guid>
+      <dc:creator>Daniel Whelan-Shamy, Dominique Carlon</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
+      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
+      <dc:creator>Özgün Erdener Topak</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
+      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
+      <dc:creator>Çağatay Topal</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
+      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
+      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Digital strategy: Moving beyond the IT-business alignment paradigm</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261474008</link>
+      <description><![CDATA[<p>The information systems (IS) field has employed the term alignment to denote the need to functionally align IT strategies with business strategies. The field has treated the two strategies as separate spheres of activity where digital technologies are characterized as discrete technical resources to be coordinated with other organizational and managerial resources and capabilities to create business value. The alignment paradigm originated in the 1980s and has undergone significant evolution as digital technologies have advanced in a rapid pace providing new leverage points to create value. In this commentary we argue for a novel strategy paradigm, which frames the digital technology-strategy nexus through the ontological lens of digital objects and how firms in deeply pervasive digital environments create, curate, and recombine digital objects into service stacks and embed them operationally, virtually, and contextually for runtime performance to create value. In this paradigm digital technologies are not separate systems functionally aligned with a “given” strategy. Rather, digital objects arranged into service stacks form a central element in formulating and executing digital strategy because the stacks and supporting infrastructures mediate—not just support—strategy formulation and execution. Service stacks with their dynamic embeddings provide continuous opportunities to create and extract value through an expanding set of leverage points. The commentary calls for revived research on the digital technology-strategy nexus, which intentionally diverges from alignment paradigm opening vistas to engage meaningfully with the question: what is effective digital strategy?</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261474008</guid>
+      <dc:creator>Varun Grover, Kalle Lyytinen, Gabriele Piccoli</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Deep structure changes and the evolution of the IT architect role during scaled agile transformations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261464185</link>
+      <description><![CDATA[<p>Through a 2-year case study of a scaled agile transformation at a leading German automotive manufacturer, we examine how the role of IT architects changes during liminal stages of the transformation where the work setting in which they operate undergoes deep structure changes. Drawing on theories about roles as social positions and punctuated socio-technical change, we show how in the liminal stage of a scaled agile transformation, three deep structure changes are triggered: the introduction of new organizational structures, the re-definition of role expectations, and new software tool implementations. These changes introduce new role interdependency dynamics, namely, contested consensus expectations, increased conformity pressure, rising role conflicts, and adaptive role taking, which in turn prompt liminal role performance changes in terms of responsibility accumulation, communication intensification, technical competency increase, and intensified decision-making for architects. We contribute new insights about how deep structure changes that characterize the liminal stage of scaled agile transformations drive socio-technical role adaptations during the process of organizational transformation, which decrease rather than increase the stability of the work setting for architects.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261464185</guid>
+      <dc:creator>Thomas Mayer, Jan Recker</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Beyond the digital transformation? Towards a meta- concept for managing the digital change of companies</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261447507</link>
+      <description><![CDATA[<p>In order to tap the potential of digital technologies, two main concepts have been developed in IS Research: the currently much-discussed concept of ‘digital transformation’ and the concept of ‘IS/IT-organizational transformation’, which was developed many years ago. Both concepts refer to organizations that emerged in the pre-digital age. In addition, there are initial considerations as to what structures ‘digital companies’ have and whether companies from the pre-digital era can or should become digital companies. Until now, all three concepts are unconnected, yet they all address the same question, each within different contexts. This paper proposes a process-oriented meta-concept that relates the three established concepts. We reconstruct the process of digital-driven change in a very successful European media group over a period of 70 years and use the model of punctuated equilibrium as a theoretical lens. Rather than synthesizing the concepts into a unified new theory, our concept describes the alternation between relatively stable and open phases of a company in the context of the availability of new digital technologies, thereby providing an explanation of when and why each concept becomes salient. It also describes when an open phase starts and comes to closure. All three concepts, which were previously unconnected, can be positioned in this concept. In this way, we achieve significant progress in conceptual clarity and show in which context each of the three concepts is relevant. For practitioners, our integrative approach provides guidance for selecting and sequencing concepts in the specific situation of a company.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
+      <dc:creator>Thomas Hess, Angela Graf</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
+      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
+      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
     <item>
       <title>Facing Norwegian exceptionalism: Attitudes towards decolonisation initiatives in Norwegian public libraries</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006251372633</link>
@@ -76,32 +176,6 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
-      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
-      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>Verisimilitude and the politics of similarity: Language models and the mimicry of communication</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506960</link>
-      <description><![CDATA[<p>Research that treats language models as automated communicators typically focuses on whether they can generate communications that convincingly pass as those of a human. This article takes a different approach by framing automated communication through the lens of verisimilitude (literally meaning ‘truthlike’) to understand it as a form of cultural approximation that operates outside of traditional points of reference such as ‘true’ or ‘false’. Grounding our argument in a long-term ethnographic analysis of Reddit&#x27;s innovative and experimental Subreddit Simulator community, we explore how verisimilitude emerges as a communicative form from the process of probabilistic approximation that is inherent to language models. The Subreddit Simulator is run by a small community of bot builders and provides a setting for multi-modal communication between human and non-human users. Each bot is trained on data from specific subreddits, developing a distinct ‘personality’ and communication style that approximates the cultural nuances of its source subreddit community. We offer verisimilitude as a critical lens to examine how language models (re)produce likeness to their source content through approximation to generate a communicative mode that sits outside of traditional binaries such as true and false or human and non-human. We conclude by highlighting how verisimilitude offers a valuable lens for the study of automated communication and contemporary politics.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506960</guid>
-      <dc:creator>Daniel Whelan-Shamy, Dominique Carlon</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
       <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
       <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
@@ -161,19 +235,6 @@
       <category domain="source_id">idv</category>
       <category>information-development</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
-      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
-      <dc:creator>Özgün Erdener Topak</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>The future of information systems in the enterprise</title>
@@ -322,19 +383,6 @@
       <category>librarianship</category>
       <category>information-science</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
-      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
-      <dc:creator>Çağatay Topal</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>Developing context-transcendent information systems for the future enterprise: Theory and insights from adaptive digital transformation</title>
