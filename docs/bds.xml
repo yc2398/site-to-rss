@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:20:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:17:50 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -50,6 +50,19 @@
       <category>open-access</category>
     </item>
     <item>
+      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
+      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
+      <dc:creator>Özgün Erdener Topak</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
       <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
       <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
@@ -69,19 +82,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506960</guid>
       <dc:creator>Daniel Whelan-Shamy, Dominique Carlon</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
-      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
-      <dc:creator>Özgün Erdener Topak</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>

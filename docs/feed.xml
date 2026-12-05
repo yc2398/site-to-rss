@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 07:20:55 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 20:17:50 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -50,12 +50,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
-      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
+      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
+      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
-      <dc:creator>Kjetil Rommetveit</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
+      <dc:creator>Özgün Erdener Topak</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -97,6 +97,127 @@
       <category domain="source_id">isu</category>
       <category>information-science</category>
       <category>journal</category>
+    </item>
+    <item>
+      <title>Revolutionising information access with quantum computing in the Fifth Industrial Revolution: A systematic literature review</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261465192</link>
+      <description><![CDATA[<p>This study examines the transformative potential of quantum computing for information access, retrieval, and security in library systems within the Fifth Industrial Revolution (5IR). A PRISMA-compliant systematic literature review was conducted using peer-reviewed studies retrieved from Web of Science, Scopus, Google Scholar, and ResearchGate. A Boolean search combining quantum computing, information retrieval, and library systems yielded 214 records. After deduplication, screening, eligibility assessment, and predefined inclusion/exclusion criteria, 47 studies were retained for thematic synthesis. Data were analysed using a structured framework, with a subset independently coded by two reviewers to ensure reliability. Findings identify four application domains: accelerated search and retrieval via Grover-type quantum algorithms; improved cataloguing, indexing, and metadata generation using quantum-enabled pattern recognition; enhanced data security through Quantum Key Distribution and post-quantum cryptography; and personalised discovery services using quantum-accelerated machine learning. Case studies from the EU Quantum Flagship Initiative, USC, the British Library, the National Library of China, and Singapore’s National Library Board show both progress and constraints, including high costs and technical complexity, amongst others. The study concludes that quantum computing has significant potential to transform library services, while adoption requires strategic investment, capacity building, and robust policy frameworks to ensure equitable and sustainable implementation across institutions globally.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261465192</guid>
+      <dc:creator>Yusuf Ayodeji Ajani, Farouq Olakunle Malik, Sadiya Abubakar</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>How could the Library and Information Studies curriculum better prepare graduates to address equity,diversity and inclusion issues in their workplace?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241245960</link>
+      <description><![CDATA[<p>Equity, diversity and inclusion (EDI) practices in the library and information professions can be linked to the curriculum of the professional qualification, which plays an important role in preparing students for practice. The aim of this small, non-generalisable survey of recent graduates at one UK library school, a collaboration between two academic staff and two current and recent students, was to identify how the curriculum could better prepare graduates to address EDI issues in their workplace. Approaches for cultivating effective pedagogical strategies included the importance of recognising and exploring personal identity; group work and community building and embedding an EDI ethos, approach and method within the curriculum. Important gaps relating to the preparation of students for EDI practices that were noted included management and leadership; fostering learner positionality and addressing the broad scope of EDI work including all protected and other characteristics, alongside tensions between individual and structural approaches to change.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241245960</guid>
+      <dc:creator>Catherine Drewry, Sae Matsuno, Alison Hicks</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Predicting the technological impact of papers: Exploring optimal models and most important features</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241261056</link>
+      <description><![CDATA[<p>Patent citations received by a paper are considered one of the most appropriate indicators for quantifying the technological impact of scientific research. In light of the large number of published research outcomes, technology developers need an effective method to identify academic work with potential technological impact and so as to provide scientific theories for the generation of relevant technologies. Focusing on the technical field of artificial intelligence (AI), this study constructs a set of 47 features from seven dimensions and uses feature selection and machine learning models to accurately predict how research papers impact AI technology. The results show that the random forest model is superior to the other tested models in predicting AI patent citations of papers, with citation-related features (such as ‘PaperCitations’ and ‘Background’) playing a vital role in the prediction.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241261056</guid>
+      <dc:creator>Xingyu Gao, Qiang Wu, Yuanyuan Liu</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>The economics of libraries</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241233741</link>
+      <description><![CDATA[<p>The present article describes recent developments related to the study of libraries in the field of economics. In terms of scope, there is considerable variation in economic applications, with research themes ranging from cost–benefit analyses to the impacts of libraries on educational outcomes, for example. In terms of approaches, the vast majority of articles in the field correspond to empirical studies employing library data, although there is some variation in terms of aggregation. In general, a first look at this burgeoning literature divides its main contributions into two broad sets: (1) one focused on the long-term effects of public libraries over economic outcomes and (2) another focused on the use of libraries as naturally occurring laboratories for the test of economic theories. Although there is not a common theme underlying the majority of contributions here surveyed, there are still sizable opportunities for economists – and social scientists, in general – who want to explore the research potential of libraries.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241233741</guid>
+      <dc:creator>Matheus Albergaria</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Cross-domain corpus selection for cold-start context</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241263283</link>
+      <description><![CDATA[<p>Sentiment analysis is a powerful tool for monitoring attitudes towards companies, products or services and identifying specific features that drive positive or negative sentiment. However, collecting labelled data for training sentiment analysis models in a specific domain can be challenging in practical applications. One promising solution to this ‘cold-start’ problem is domain adaptation, which leverages labelled data from a related source domain to train a model for the target domain. A critical yet often neglected aspect in prior research is the measurement of similarity between the source and target domains, a factor that greatly impacts the success of domain adaptation. To fill this gap, we propose a novel measure that combines semantic, syntactic and lexical features to assess corpus-level similarity between two domains. Our experimental results demonstrate that our method achieves high precision (0.91) and recall (0.75), outperforming traditional methods. Moreover, our proposed measure can assist new domain products in selecting the most suitable training data set for their sentiment analysis tasks.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241263283</guid>
+      <dc:creator>Wei-Ching Hsiao, Hei Chia Wang</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Are faculty members capable of finding the needed information? A study of selected universities of Jammu and Kashmir</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286056</link>
+      <description><![CDATA[<p>We all need information and there is so much of it available in both physical and digital media. However, to find the needed information, capability of searching; knowledge of retrieval tools like catalogue; knowledge of Boolean operators, wildcards and truncations; and knowledge to different sources of information like bibliography, encyclopaedia, journals, etc. are equally important. The current study set out to investigate the faculty members’ searching capabilities in four of Jammu &amp; Kashmir&#x27;s top institutions. The study used questionnaire as a tool to gather data from randomly identified population. After applying appropriate statistical techniques, the study revealed that the faculty members are not able to cross the half mark of correct answering for some basic questions posed to them. Eventually, the study suggests to conduct user awareness programmes since these programmes are significantly associated with the correct responses given by the faculty members in the universities studied.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286056</guid>
+      <dc:creator>Abdul Wahid, K. Vijayakumar, Mohammad Ishaq Lone</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>The mining of China&#x27;s policies against COVID-19 based on a policy target and tool co-evolution framework</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241289931</link>
+      <description><![CDATA[<p>Mining all COVID-19 policies issued by China can provide valuable lessons for both China and other countries in future pandemic control efforts. In this paper, we introduce a novel framework for mining the co-evolution of policy targets and policy tools. We employ bibliometric methods, text mining, and network analysis to explore the entire evolution of China&#x27;s COVID-19 policies. Examining 1154 central government policies, (a) we extract policy targets from each policy, uncovering their evolution across different stages of the pandemic; (b) propose to identify the policy tool used in each policy unit by integrating an automatic identification model and active learning. We also reveal the categorical structure of these tools; (c) characterize the co-evolution pattern between policy targets and policy tools, shedding light on their dynamic relationship. Our findings indicate that policy targets have shifted across various stages, revealing unique characteristics in China&#x27;s COVID-19 prevention and control efforts. Notably, there is a self-paradox between prevention measures and economic development. We identify the inadequateness in the distribution and utilization of policy tools. Ensuring the alignment of policy targets with appropriate tools is crucial. This synchronization and co-evolution between policy targets and tools are essential for enhancing the functional approach to policy implementation. This paper is the first systematic mining and review about the COVID-19 policies issued by the Chinese government, and our policy target and tool co-evolution mining framework provides a new quantitative framework for policy mining, especially an improved large language model and active learning theory are integrated to identify the policy tools automatically.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241289931</guid>
+      <dc:creator>Chaoguang Huo, Xinru Li, Chenwei Zhang</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Determinants of business intelligence systems adoption in Nigerian banks: The role of perceived usefulness and ease of use</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241307024</link>
+      <description><![CDATA[<p>Purpose This research explores factors influencing the adoption and sustainability of Business Intelligence Systems (BIS) in commercial banks. It aims to understand how organizational readiness, compatibility, complexity, top management support, and competitive pressure influence perceived ease of use, usefulness, and behavioral intention to adopt BIS. Design/methodology/approach The study utilizes a mixed-method approach. Study 1 employs Partial Least Squares Structural Equation Modeling (PLS-SEM) for quantitative analysis to examine the relationships between factors and adoption outcomes. Study 2 complements this with qualitative interviews to provide deeper insights and interpretations of the quantitative findings. Findings Most hypotheses regarding the factors influencing BIS adoption were supported, highlighting their significance. However, three hypotheses were found to be statistically insignificant, prompting further investigation in Study 2 to elucidate the reasons behind these findings. Originality/value This study contributes a holistic perspective on BIS adoption in commercial banks, considering organizational, technological, and environmental dimensions. It addresses a gap in the literature by offering comprehensive insights that contrast with previous research focused narrowly on specific user groups. The findings enhance understanding of technology-organization-environment dynamics and provide valuable insights for fostering long-term sustainability in BIS adoption strategies.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241307024</guid>
+      <dc:creator>Labaran Isiaku, Ahmet Adalier</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
+      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
+      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
+      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
+      <dc:creator>Kjetil Rommetveit</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
     </item>
     <item>
       <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
@@ -160,18 +281,6 @@
       <category domain="source_id">lis</category>
       <category>librarianship</category>
       <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
-      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
-      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
       <category>journal</category>
     </item>
     <item>
@@ -276,18 +385,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>How could the Library and Information Studies curriculum better prepare graduates to address equity,diversity and inclusion issues in their workplace?</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241245960</link>
-      <description><![CDATA[<p>Equity, diversity and inclusion (EDI) practices in the library and information professions can be linked to the curriculum of the professional qualification, which plays an important role in preparing students for practice. The aim of this small, non-generalisable survey of recent graduates at one UK library school, a collaboration between two academic staff and two current and recent students, was to identify how the curriculum could better prepare graduates to address EDI issues in their workplace. Approaches for cultivating effective pedagogical strategies included the importance of recognising and exploring personal identity; group work and community building and embedding an EDI ethos, approach and method within the curriculum. Important gaps relating to the preparation of students for EDI practices that were noted included management and leadership; fostering learner positionality and addressing the broad scope of EDI work including all protected and other characteristics, alongside tensions between individual and structural approaches to change.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241245960</guid>
-      <dc:creator>Catherine Drewry, Sae Matsuno, Alison Hicks</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Study on the use and perception of Sci-Hub among Korean researchers</title>
       <link>https://sage.cnpereading.com/doi/10.1177/01655515241253824</link>
       <description><![CDATA[<p>This study analysed the use and perception of Sci-Hub, a representative Black Open Access website, to understand the behaviours of Korean researchers facing limited access to the information required for research activities. Debates on the role and future of Sci-Hub vary widely, raising questions of illegality and morality. While many studies have examined Sci-Hub, few focused on users and their motivations. This study employed a mixed-methods approach, conducting quantitative and qualitative research on Korean researchers to address this gap. The findings reveal that Sci-Hub’s copyright infringement has not discouraged its use. Researchers who prioritise quick access to information over copyright concerns deemed the unsegmented subscription environment and cumbersome, time-consuming library services inadequate, thus justifying Sci-Hub’s use. Researchers are expected to continue utilising Sci-Hub, notwithstanding concerns about illegality, morality and ethics. This study underscores the challenges researchers encounter in obtaining academic information, and advocates for more efficient access options.</p>]]></description>
@@ -310,31 +407,6 @@
       <category domain="source_id">jis</category>
       <category>information-science</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>Cross-domain corpus selection for cold-start context</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241263283</link>
-      <description><![CDATA[<p>Sentiment analysis is a powerful tool for monitoring attitudes towards companies, products or services and identifying specific features that drive positive or negative sentiment. However, collecting labelled data for training sentiment analysis models in a specific domain can be challenging in practical applications. One promising solution to this ‘cold-start’ problem is domain adaptation, which leverages labelled data from a related source domain to train a model for the target domain. A critical yet often neglected aspect in prior research is the measurement of similarity between the source and target domains, a factor that greatly impacts the success of domain adaptation. To fill this gap, we propose a novel measure that combines semantic, syntactic and lexical features to assess corpus-level similarity between two domains. Our experimental results demonstrate that our method achieves high precision (0.91) and recall (0.75), outperforming traditional methods. Moreover, our proposed measure can assist new domain products in selecting the most suitable training data set for their sentiment analysis tasks.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241263283</guid>
-      <dc:creator>Wei-Ching Hsiao, Hei Chia Wang</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
-      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
-      <dc:creator>Özgün Erdener Topak</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>Digital strategy: Moving beyond the IT-business alignment paradigm</title>
@@ -382,42 +454,6 @@
       <category domain="source">Journal of Information Technology</category>
       <category domain="source_id">jin</category>
       <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Are faculty members capable of finding the needed information? A study of selected universities of Jammu and Kashmir</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286056</link>
-      <description><![CDATA[<p>We all need information and there is so much of it available in both physical and digital media. However, to find the needed information, capability of searching; knowledge of retrieval tools like catalogue; knowledge of Boolean operators, wildcards and truncations; and knowledge to different sources of information like bibliography, encyclopaedia, journals, etc. are equally important. The current study set out to investigate the faculty members’ searching capabilities in four of Jammu &amp; Kashmir&#x27;s top institutions. The study used questionnaire as a tool to gather data from randomly identified population. After applying appropriate statistical techniques, the study revealed that the faculty members are not able to cross the half mark of correct answering for some basic questions posed to them. Eventually, the study suggests to conduct user awareness programmes since these programmes are significantly associated with the correct responses given by the faculty members in the universities studied.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286056</guid>
-      <dc:creator>Abdul Wahid, K. Vijayakumar, Mohammad Ishaq Lone</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>The mining of China&#x27;s policies against COVID-19 based on a policy target and tool co-evolution framework</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241289931</link>
-      <description><![CDATA[<p>Mining all COVID-19 policies issued by China can provide valuable lessons for both China and other countries in future pandemic control efforts. In this paper, we introduce a novel framework for mining the co-evolution of policy targets and policy tools. We employ bibliometric methods, text mining, and network analysis to explore the entire evolution of China&#x27;s COVID-19 policies. Examining 1154 central government policies, (a) we extract policy targets from each policy, uncovering their evolution across different stages of the pandemic; (b) propose to identify the policy tool used in each policy unit by integrating an automatic identification model and active learning. We also reveal the categorical structure of these tools; (c) characterize the co-evolution pattern between policy targets and policy tools, shedding light on their dynamic relationship. Our findings indicate that policy targets have shifted across various stages, revealing unique characteristics in China&#x27;s COVID-19 prevention and control efforts. Notably, there is a self-paradox between prevention measures and economic development. We identify the inadequateness in the distribution and utilization of policy tools. Ensuring the alignment of policy targets with appropriate tools is crucial. This synchronization and co-evolution between policy targets and tools are essential for enhancing the functional approach to policy implementation. This paper is the first systematic mining and review about the COVID-19 policies issued by the Chinese government, and our policy target and tool co-evolution mining framework provides a new quantitative framework for policy mining, especially an improved large language model and active learning theory are integrated to identify the policy tools automatically.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241289931</guid>
-      <dc:creator>Chaoguang Huo, Xinru Li, Chenwei Zhang</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Determinants of business intelligence systems adoption in Nigerian banks: The role of perceived usefulness and ease of use</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241307024</link>
-      <description><![CDATA[<p>Purpose This research explores factors influencing the adoption and sustainability of Business Intelligence Systems (BIS) in commercial banks. It aims to understand how organizational readiness, compatibility, complexity, top management support, and competitive pressure influence perceived ease of use, usefulness, and behavioral intention to adopt BIS. Design/methodology/approach The study utilizes a mixed-method approach. Study 1 employs Partial Least Squares Structural Equation Modeling (PLS-SEM) for quantitative analysis to examine the relationships between factors and adoption outcomes. Study 2 complements this with qualitative interviews to provide deeper insights and interpretations of the quantitative findings. Findings Most hypotheses regarding the factors influencing BIS adoption were supported, highlighting their significance. However, three hypotheses were found to be statistically insignificant, prompting further investigation in Study 2 to elucidate the reasons behind these findings. Originality/value This study contributes a holistic perspective on BIS adoption in commercial banks, considering organizational, technological, and environmental dimensions. It addresses a gap in the literature by offering comprehensive insights that contrast with previous research focused narrowly on specific user groups. The findings enhance understanding of technology-organization-environment dynamics and provide valuable insights for fostering long-term sustainability in BIS adoption strategies.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241307024</guid>
-      <dc:creator>Labaran Isiaku, Ahmet Adalier</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
       <category>journal</category>
     </item>
     <item>
@@ -481,18 +517,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Revolutionising information access with quantum computing in the Fifth Industrial Revolution: A systematic literature review</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261465192</link>
-      <description><![CDATA[<p>This study examines the transformative potential of quantum computing for information access, retrieval, and security in library systems within the Fifth Industrial Revolution (5IR). A PRISMA-compliant systematic literature review was conducted using peer-reviewed studies retrieved from Web of Science, Scopus, Google Scholar, and ResearchGate. A Boolean search combining quantum computing, information retrieval, and library systems yielded 214 records. After deduplication, screening, eligibility assessment, and predefined inclusion/exclusion criteria, 47 studies were retained for thematic synthesis. Data were analysed using a structured framework, with a subset independently coded by two reviewers to ensure reliability. Findings identify four application domains: accelerated search and retrieval via Grover-type quantum algorithms; improved cataloguing, indexing, and metadata generation using quantum-enabled pattern recognition; enhanced data security through Quantum Key Distribution and post-quantum cryptography; and personalised discovery services using quantum-accelerated machine learning. Case studies from the EU Quantum Flagship Initiative, USC, the British Library, the National Library of China, and Singapore’s National Library Board show both progress and constraints, including high costs and technical complexity, amongst others. The study concludes that quantum computing has significant potential to transform library services, while adoption requires strategic investment, capacity building, and robust policy frameworks to ensure equitable and sustainable implementation across institutions globally.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261465192</guid>
-      <dc:creator>Yusuf Ayodeji Ajani, Farouq Olakunle Malik, Sadiya Abubakar</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Developing context-transcendent information systems for the future enterprise: Theory and insights from adaptive digital transformation</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02683962261458376</link>
       <description><![CDATA[<p>Enterprise information systems (IS) research has long emphasized the value of deep alignment between IS and the business contexts they serve. Yet this premise becomes increasingly problematic as enterprises operate across heterogeneous contexts whose structures, demands, and operating logics differ not only in degree but in kind. Under such conditions, deeper embedding in one context may weaken transferability, reconfigurability, and coherence across others. To address this tension and theorize the future of IS in the enterprise, we develop a process model of adaptive digital transformation (DT) and, from the insights it generates, introduce context-transcendent IS as a new paradigm for enterprise IS under conditions of contextual heterogeneity. Empirically, the paper draws on an in-depth case study of Geely, a multinational automotive enterprise confronting growing heterogeneity across brands, markets, and operations. We show how Geely responded through three recursively linked IT governance practices enacted across three stages of adaptive DT: synchronizing in value anchoring, recombining in capability orchestration, and diversifying in asset platformization. Together, these practices enabled the emergence of context-transcending IS and, ultimately, a more durable context-transcendent IS form. The study makes two contributions. First, it problematizes the conventional embedding premise in enterprise IS research by identifying contextual heterogeneity as a distinct source of enterprise-level tension. Second, it develops context-transcendent IS as a theoretically distinct and increasingly necessary form of enterprise IS for the future enterprise under sustained conditions of contextual heterogeneity in the operating landscapes.</p>]]></description>
@@ -514,30 +538,6 @@
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>The economics of libraries</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241233741</link>
-      <description><![CDATA[<p>The present article describes recent developments related to the study of libraries in the field of economics. In terms of scope, there is considerable variation in economic applications, with research themes ranging from cost–benefit analyses to the impacts of libraries on educational outcomes, for example. In terms of approaches, the vast majority of articles in the field correspond to empirical studies employing library data, although there is some variation in terms of aggregation. In general, a first look at this burgeoning literature divides its main contributions into two broad sets: (1) one focused on the long-term effects of public libraries over economic outcomes and (2) another focused on the use of libraries as naturally occurring laboratories for the test of economic theories. Although there is not a common theme underlying the majority of contributions here surveyed, there are still sizable opportunities for economists – and social scientists, in general – who want to explore the research potential of libraries.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241233741</guid>
-      <dc:creator>Matheus Albergaria</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Predicting the technological impact of papers: Exploring optimal models and most important features</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241261056</link>
-      <description><![CDATA[<p>Patent citations received by a paper are considered one of the most appropriate indicators for quantifying the technological impact of scientific research. In light of the large number of published research outcomes, technology developers need an effective method to identify academic work with potential technological impact and so as to provide scientific theories for the generation of relevant technologies. Focusing on the technical field of artificial intelligence (AI), this study constructs a set of 47 features from seven dimensions and uses feature selection and machine learning models to accurately predict how research papers impact AI technology. The results show that the random forest model is superior to the other tested models in predicting AI patent citations of papers, with citation-related features (such as ‘PaperCitations’ and ‘Background’) playing a vital role in the prediction.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241261056</guid>
-      <dc:creator>Xingyu Gao, Qiang Wu, Yuanyuan Liu</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
       <category>information-science</category>
       <category>journal</category>
     </item>
