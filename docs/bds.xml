@@ -5,24 +5,11 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 07:07:33 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 20:18:29 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/bds.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
-      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
-      <dc:creator>Çağatay Topal</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
     <item>
       <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
@@ -50,6 +37,32 @@
       <category>open-access</category>
     </item>
     <item>
+      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
+      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
+      <dc:creator>Çağatay Topal</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Verisimilitude and the politics of similarity: Language models and the mimicry of communication</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506960</link>
+      <description><![CDATA[<p>Research that treats language models as automated communicators typically focuses on whether they can generate communications that convincingly pass as those of a human. This article takes a different approach by framing automated communication through the lens of verisimilitude (literally meaning ‘truthlike’) to understand it as a form of cultural approximation that operates outside of traditional points of reference such as ‘true’ or ‘false’. Grounding our argument in a long-term ethnographic analysis of Reddit&#x27;s innovative and experimental Subreddit Simulator community, we explore how verisimilitude emerges as a communicative form from the process of probabilistic approximation that is inherent to language models. The Subreddit Simulator is run by a small community of bot builders and provides a setting for multi-modal communication between human and non-human users. Each bot is trained on data from specific subreddits, developing a distinct ‘personality’ and communication style that approximates the cultural nuances of its source subreddit community. We offer verisimilitude as a critical lens to examine how language models (re)produce likeness to their source content through approximation to generate a communicative mode that sits outside of traditional binaries such as true and false or human and non-human. We conclude by highlighting how verisimilitude offers a valuable lens for the study of automated communication and contemporary politics.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506960</guid>
+      <dc:creator>Daniel Whelan-Shamy, Dominique Carlon</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
       <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
       <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
@@ -69,19 +82,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
       <dc:creator>Kjetil Rommetveit</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>Verisimilitude and the politics of similarity: Language models and the mimicry of communication</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506960</link>
-      <description><![CDATA[<p>Research that treats language models as automated communicators typically focuses on whether they can generate communications that convincingly pass as those of a human. This article takes a different approach by framing automated communication through the lens of verisimilitude (literally meaning ‘truthlike’) to understand it as a form of cultural approximation that operates outside of traditional points of reference such as ‘true’ or ‘false’. Grounding our argument in a long-term ethnographic analysis of Reddit&#x27;s innovative and experimental Subreddit Simulator community, we explore how verisimilitude emerges as a communicative form from the process of probabilistic approximation that is inherent to language models. The Subreddit Simulator is run by a small community of bot builders and provides a setting for multi-modal communication between human and non-human users. Each bot is trained on data from specific subreddits, developing a distinct ‘personality’ and communication style that approximates the cultural nuances of its source subreddit community. We offer verisimilitude as a critical lens to examine how language models (re)produce likeness to their source content through approximation to generate a communicative mode that sits outside of traditional binaries such as true and false or human and non-human. We conclude by highlighting how verisimilitude offers a valuable lens for the study of automated communication and contemporary politics.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506960</guid>
-      <dc:creator>Daniel Whelan-Shamy, Dominique Carlon</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
