@@ -5,11 +5,63 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 05 Dec 2026 20:17:50 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 07:07:33 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/lis.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Google Scholar in Systematic Reviews</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261445270</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
+      <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
+      <dc:creator>Rishpal Singh Sidhu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Support or substitution? Research on the impact of artificial intelligence on librarians’ work engagement</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261436079</link>
+      <description><![CDATA[<p>The application scope of artificial intelligence (AI) in libraries is gradually expanding, inevitably exerting certain influences on library professionals, which has significant management and development implications. Based on job demands-resources model and coping theory, using a questionnaire survey of 392 librarians from China, this study investigated librarians’ perceptions of the impact of AI on their work, analyzed factors influencing librarians’ work engagement, and constructed a stress coping mechanism of librarians toward AI application. Descriptive statistical analysis, multiple linear regression method and structural equation model method were used to test the hypotheses. The results indicate that in the context of AI applied in libraries, librarians generally adopt a proactive stress coping mechanism toward AI, perceiving its support effect more than substitution effect. Job demands, organizational support, and librarians’ AI literacy all exert positive influences on their work engagement, with organizational support emerging as the strongest predictor. However, problems of lower support quality of AI, low level of librarians’ AI literacy, insufficient AI-related training resources provided by libraries, and concerns about future employment prospects still exist. Understanding the professional impacts of technological applications is essential for the library industry and its professionals to cope with the career changes in the AI era.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261436079</guid>
+      <dc:creator>Yi Chen, Qingqing Ye, Ke Liu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Experiences of librarians with AI-driven recommendation systems in digital libraries: A phenomenological study</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261437847</link>
+      <description><![CDATA[<p>This phenomenological study explores Nigerian academic librarians’ lived experiences with AI-driven recommendation systems in digital libraries. Using Colaizzi’s seven-step framework, semi-structured interviews were conducted with 12 librarians across Nigeria’s six geopolitical zones. Findings reveal that while AI systems enhanced workflow efficiency in cataloging and user services, librarians encountered critical challenges: algorithmic opacity hindered their ability to explain recommendations, cultural bias privileged Western over local content, and data privacy concerns persisted. Participants described a professional identity shift from content curators to system facilitators, accompanied by significant gaps in AI literacy and inadequate training support. The study underscores three imperatives for ethical AI adoption: (1) developing explainable, culturally responsive systems; (2) implementing continuous, localized training; and (3) involving librarians in system design and evaluation. Although limited by its small, Nigeria-specific sample, this research provides frontline insights into the tensions between AI efficiency gains and human-centered values. Findings call for coordinated action by developers, administrators, and policymakers to ensure transparent, equitable AI integration in Global South library contexts.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261437847</guid>
+      <dc:creator>Akinade Adebowale Adewojo</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
     <item>
       <title>Facing Norwegian exceptionalism: Attitudes towards decolonisation initiatives in Norwegian public libraries</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006251372633</link>
