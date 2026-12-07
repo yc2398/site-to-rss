@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:18:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:44:24 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -82,32 +82,6 @@
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01678329251407903</guid>
       <dc:creator>Cristina Rodrigues Piazer, David Nunes Resende, Claudia Tania Picinin</dc:creator>
-      <category domain="source">Education for Information</category>
-      <category domain="source_id">efi</category>
-      <category>education</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Teaching Staff’s Satisfaction With Collection Management in University Libraries: Evidence From Vietnam and Thailand</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01678329251400645</link>
-      <description><![CDATA[<p>This research seeks to assess the level of satisfaction among teaching staff regarding collection management practices in university libraries in Vietnam and Thailand. A survey methodology was employed for data collection. The study focused on university teaching staff, specifically selecting participants purposively, including 548 lecturers, researchers, associate professors, and full professors from 30 universities across both countries. All participants had at least five years of library usage experience and were actively involved in library-related activities. Data were collected through a semi-structured questionnaire. The findings indicated that current collection management practices in the Vietnamese and Thai university libraries are inadequate in effectively meeting the teaching staff’s information needs. Several recommendations are made in this study, including regular collection evaluation, increased cooperation from faculty and administration, the selection of relevant information literacy programs, improved technical processing of collections, and the development of computerized catalogues. This research aims to expand the study of collection management by examining the level of teaching staff satisfaction in Vietnamese and Thai university libraries. As no prior studies have addressed this issue in developing countries, it is hoped that this study will fill a gap in the literature within the Vietnamese and Thai contexts.</p>]]></description>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01678329251400645</guid>
-      <dc:creator>Quan Hoang Nguyen Tran</dc:creator>
-      <category domain="source">Education for Information</category>
-      <category domain="source_id">efi</category>
-      <category>education</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Critical Review with Scientometrics Approach on the Retrofitting Strategies for Reinforced Concrete Structures</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01678329261415740</link>
-      <description><![CDATA[<p>Many reinforced concrete (RC) structures across seismic zones remain at high risk due to inadequate design, poor construction practices, and material degradation over time. This vulnerability necessitates systematic retrofitting strategies to enhance seismic performance and ensure public safety. The present study offers a comprehensive scientometric and critical review of global research on retrofitting strategies for RC buildings, emphasizing their evolution, key contributors, and emerging interdisciplinary directions. A systematic scientometric analysis was conducted using the Dimensions.ai database, covering publications from 2016 to 2025. Bibliometric mapping tools such as VOS viewer and Biblioshiny were employed to analyze co-authorship, citation networks, and keyword co-occurrence, complemented by qualitative assessments of research domains. The dataset comprised over 59,132 publications spanning engineering, materials science, and design disciplines. The study concludes that seismic retrofitting of RC buildings has evolved into a mature, data-driven, and globally collaborative research domain. It underscores the need for AI-integrated modeling, sustainable materials, and inclusive policy frameworks to promote resilient and low-carbon infrastructure worldwide.</p>]]></description>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01678329261415740</guid>
-      <dc:creator>Bonisha Borah, Hirak Jyoti Hazarika</dc:creator>
       <category domain="source">Education for Information</category>
       <category domain="source_id">efi</category>
       <category>education</category>

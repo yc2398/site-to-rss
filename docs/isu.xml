@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 20:18:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 07:44:24 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -125,18 +125,6 @@
       <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261435734</guid>
       <dc:creator>Claire Baytas, John Fitzgerald, Mona Ramonetti</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Artificial intelligence and transparency: Toward a framework for disclosure of AI use in learning,research,and publication</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261435716</link>
-      <description><![CDATA[<p>This article addresses the following question: How should authors disclose the use of Artificial Intelligence (AI) in their research, as well as in the crafting of any manuscripts based upon their research so that readers, reviewers, and editors can clearly see how and where AI shaped a scholarly contribution? The question was discussed in a presentation at the 2025 NISO Plus conference in which the current state of AI disclosure was examined. The ultimate recommendation that emerged is that the Artificial Intelligence Disclosure (AID) Framework could serve as the basis of an international standard for AI disclosure because the Framework supports standardized, consistent, and transparent reporting of AI use across the full arc of learning, research, and publication. It is designed to complement, not replace, the conventional citation of direct AI outputs, and it situates AI assistance in context to make process-level work visible.</p>]]></description>
-      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261435716</guid>
-      <dc:creator>Kari D. Weaver</dc:creator>
       <category domain="source">Information Services and Use</category>
       <category domain="source_id">isu</category>
       <category>information-science</category>
