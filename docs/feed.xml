@@ -5,11 +5,207 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 08 Dec 2026 18:02:41 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 10:58:02 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Deep structure changes and the evolution of the IT architect role during scaled agile transformations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261464185</link>
+      <description><![CDATA[<p>Through a 2-year case study of a scaled agile transformation at a leading German automotive manufacturer, we examine how the role of IT architects changes during liminal stages of the transformation where the work setting in which they operate undergoes deep structure changes. Drawing on theories about roles as social positions and punctuated socio-technical change, we show how in the liminal stage of a scaled agile transformation, three deep structure changes are triggered: the introduction of new organizational structures, the re-definition of role expectations, and new software tool implementations. These changes introduce new role interdependency dynamics, namely, contested consensus expectations, increased conformity pressure, rising role conflicts, and adaptive role taking, which in turn prompt liminal role performance changes in terms of responsibility accumulation, communication intensification, technical competency increase, and intensified decision-making for architects. We contribute new insights about how deep structure changes that characterize the liminal stage of scaled agile transformations drive socio-technical role adaptations during the process of organizational transformation, which decrease rather than increase the stability of the work setting for architects.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261464185</guid>
+      <dc:creator>Thomas Mayer, Jan Recker</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Digital strategy: Moving beyond the IT-business alignment paradigm</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261474008</link>
+      <description><![CDATA[<p>The information systems (IS) field has employed the term alignment to denote the need to functionally align IT strategies with business strategies. The field has treated the two strategies as separate spheres of activity where digital technologies are characterized as discrete technical resources to be coordinated with other organizational and managerial resources and capabilities to create business value. The alignment paradigm originated in the 1980s and has undergone significant evolution as digital technologies have advanced in a rapid pace providing new leverage points to create value. In this commentary we argue for a novel strategy paradigm, which frames the digital technology-strategy nexus through the ontological lens of digital objects and how firms in deeply pervasive digital environments create, curate, and recombine digital objects into service stacks and embed them operationally, virtually, and contextually for runtime performance to create value. In this paradigm digital technologies are not separate systems functionally aligned with a “given” strategy. Rather, digital objects arranged into service stacks form a central element in formulating and executing digital strategy because the stacks and supporting infrastructures mediate—not just support—strategy formulation and execution. Service stacks with their dynamic embeddings provide continuous opportunities to create and extract value through an expanding set of leverage points. The commentary calls for revived research on the digital technology-strategy nexus, which intentionally diverges from alignment paradigm opening vistas to engage meaningfully with the question: what is effective digital strategy?</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261474008</guid>
+      <dc:creator>Varun Grover, Kalle Lyytinen, Gabriele Piccoli</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>From data to intelligence: 40 years of the Journal of Information Technology (JIT)</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261513373</link>
+      <description><![CDATA[<p>The editors are delighted to celebrate 40 years of the Journal of Information Technology (JIT). In 1986, JIT’s first issue featured founding editor Frank Land’s “A Message” and Igor Aleksander’s “Information Technology and the Management of Change.” Both framed information technology (IT) as a socio-technical force reshaping management, organizations and work, rather than as a purely technical apparatus, thereby establishing JIT’s enduring mission. Four decades later, we reflect on how successive waves of IT have shaped the journal’s trajectory under former Editors-in-Chief Leslie Willcocks (1988–2024) and Chris Sauer (1999–2023), and current Editors-in-Chief Wendy L. Currie (2024–), Jan Marco Leimeister (2024–) and Daniel Schlagwein (2020–). Using a structured keyword and regular-expression protocol applied to titles and abstracts across the complete JIT archive, this article identifies a wave-matched corpus. Publications are mapped across six technology waves and seven recurring scholarly themes. Rather than presenting JIT’s history as a simple chronology of emerging technologies, the analysis demonstrates how enduring information systems (IS) concerns have been articulated through changing technological regimes. The findings reveal both change and continuity: although research emphases have shifted across successive waves, infrastructure and technology-enabled intelligence remain persistent features of the IS field and JIT. Recent interest in artificial intelligence therefore appears less an entirely new topic than the latest expression of a longstanding scholarly concern. The article concludes by considering what this trajectory implies for an emerging, convergence-oriented wave of IS research in which AI, autonomous systems, digital infrastructures, and governance concerns increasingly intersect.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261513373</guid>
+      <dc:creator>Wendy L. Currie, Jan Marco Leimeister, Daniel Schlagwein</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Beyond the digital transformation? Towards a meta- concept for managing the digital change of companies</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261447507</link>
+      <description><![CDATA[<p>In order to tap the potential of digital technologies, two main concepts have been developed in IS Research: the currently much-discussed concept of ‘digital transformation’ and the concept of ‘IS/IT-organizational transformation’, which was developed many years ago. Both concepts refer to organizations that emerged in the pre-digital age. In addition, there are initial considerations as to what structures ‘digital companies’ have and whether companies from the pre-digital era can or should become digital companies. Until now, all three concepts are unconnected, yet they all address the same question, each within different contexts. This paper proposes a process-oriented meta-concept that relates the three established concepts. We reconstruct the process of digital-driven change in a very successful European media group over a period of 70 years and use the model of punctuated equilibrium as a theoretical lens. Rather than synthesizing the concepts into a unified new theory, our concept describes the alternation between relatively stable and open phases of a company in the context of the availability of new digital technologies, thereby providing an explanation of when and why each concept becomes salient. It also describes when an open phase starts and comes to closure. All three concepts, which were previously unconnected, can be positioned in this concept. In this way, we achieve significant progress in conceptual clarity and show in which context each of the three concepts is relevant. For practitioners, our integrative approach provides guidance for selecting and sequencing concepts in the specific situation of a company.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
+      <dc:creator>Thomas Hess, Angela Graf</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Metaverse technologies in public libraries: A PRISMA-guided systematic review of barriers,opportunities,and future directions</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463099</link>
+      <description><![CDATA[<p>Metaverse technology integration in public libraries offers revolutionary possibilities to improve information availability, user engagement, and interactive learning. This study carefully evaluates current literature to examine the hurdles, potential, and future directions of metaverse adoption in public libraries. The study used seven database sources – ProQuest Dissertations and Theses Global, IEEE Xplore, ACM Digital Library, Google Scholar, Web of Science, Scopus, and Library, Information Science &amp; Technology Abstracts (LISTA). The study was conducted between 2015 and 2025 and publication type included are book chapters, conference proceedings, and peer-reviewed journal papers were given preference. The inclusion criteria include studies that examined the best practices, policies, opportunities, and obstacles associated with the implementation of the metaverse in libraries; comprehensive literature reviews, empirical research published in respectable peer-reviewed journals, conference proceedings, or edited volumes, as well as studies using quantitative, qualitative, or mixed approaches, were all taken into consideration. However, the study excluded studies that had no bearing on public libraries and only addressed academic or special libraries. The report lists the advantages of metaverse technology, such as improved digital collections, cutting-edge service delivery methods, and immersive virtual learning environments. It also examines programs, rules, and best practices that have been put in place worldwide to facilitate the integration of the metaverse into public library environments. Despite these developments, a number of obstacles prevent broad acceptance, including high implementation costs, technological constraints, a lack of digital literacy, and moral dilemmas related to security and privacy. The report also discusses ways to make the most of metaverse technology, highlighting the necessity of cooperative policy frameworks, training in digital skills, and infrastructure development. According to research, metaverse technologies have the potential to completely transform library services, but to ensure fair access, a systematic and inclusive strategy is necessary. The study adds to the expanding conversation on digital transformation in public libraries by providing useful information for scholars, policymakers, and library workers. It highlights the need for more empirical research to evaluate the practical uses of metaverse technologies across diverse socioeconomic and cultural contexts. Cost–benefit analysis, ethical issues, and the potential of AI to improve metaverse-based library services should be the main topics of future studies. Public libraries can fully utilise metaverse technologies to remain influential, relevant, and accessible in the digital age by addressing three key issues.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463099</guid>
+      <dc:creator>Tella Adeyinka, Adebola Aderemi Olatoye</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Psychological effects of social media misinformation on cancer patients’ families: A systematic literature review</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463096</link>
+      <description><![CDATA[<p>Fake health information on social media has become a major public health issue, especially in cancer-related communication. Misleading cancer information online can negatively affect the emotions, psychological well-being, and treatment-related decisions of cancer patients’ families. Therefore, the present study aimed to identify the psychological effects of fake cancer information on social media on cancer patients’ families and to explore the challenges associated with controlling cancer misinformation in digital environments. A systematic literature review (SLR) methodology was employed to address the study objectives. Relevant peer-reviewed studies were retrieved from seven major digital databases and Google Scholar through a comprehensive search strategy. The selected studies were systematically analyzed to identify the major psychological consequences and misinformation-related challenges experienced by families of cancer patients. The findings revealed that fake cancer information on social media causes anxiety, uncertainty, emotional distress, distrust in healthcare professionals, financial losses, mental health problems, and poor treatment-related decision-making among patients’ families. The review further identified several barriers to combating cancer misinformation, including low digital health literacy, rapid dissemination of sensational content, financial motives of misinformation creators, and inadequate collaborative efforts among stakeholders. Based on the evidence-based findings, the study developed a conceptual framework to combat fake cancer information on social media platforms. The study contributes significantly to the existing literature by providing theoretical, managerial, and social implications for healthcare professionals, policymakers, digital platform regulators, and relevant stakeholders seeking to reduce the harmful psychological effects of cancer misinformation in digital environments.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463096</guid>
+      <dc:creator>Khurram Shahzad, Samreen Lateef, Mukhtar Ahmmad</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Metaverse revolution shaping the future of African library and information science research and scholarly publishing</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261461632</link>
+      <description><![CDATA[<p>This study examines how the emerging metaverse is shaping and can further transform the future of Library and Information Science (LIS) research and scholarly publishing in Africa. Using a mixed-methods research design, data were collected from LIS researchers, librarians, scholarly publishers, and research administrators to assess awareness levels, perceived opportunities, infrastructural readiness, and socio-technical challenges associated with metaverse adoption. Findings reveal growing awareness of core immersive technologies such as virtual and augmented reality, while knowledge of advanced applications including blockchain-enabled publishing, AI-driven immersive environments, and digital twins remains limited. Despite uneven awareness, respondents recognize the metaverse’s strong potential to expand access to research outputs, enhance scholarly collaboration, and improve the global visibility of African LIS scholarship. However, adoption is constrained by infrastructural deficits, capacity gaps, policy and governance limitations, and ethical concerns related to data privacy, intellectual property, and inclusivity. The study emphasizes that metaverse integration is fundamentally a socio-technical process rather than a purely technological endeavor. It proposes incremental and hybrid adoption models, capacity-building initiatives, and collaborative governance frameworks to support equitable and sustainable implementation. By foregrounding African epistemic contexts and digital inclusion, the study provides practical insights for LIS stakeholders and policy makers seeking to responsibly harness the metaverse to strengthen research and scholarly publishing ecosystems across Africa.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261461632</guid>
+      <dc:creator>Adeyinka Tella, Shola Temitope Famuyiwa</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
+      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
+      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
+      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
+      <dc:creator>Özlem Tok</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
+      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
+      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
+      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
+      <dc:creator>Stephen Macdonald</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Multi-criteria decision model for AI readiness in academic libraries</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
+      <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261430944</guid>
+      <dc:creator>Marek Deja, Małgorzata Kisilowska-Szurmińska</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Are faculty members capable of finding the needed information? A study of selected universities of Jammu and Kashmir</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286056</link>
+      <description><![CDATA[<p>We all need information and there is so much of it available in both physical and digital media. However, to find the needed information, capability of searching; knowledge of retrieval tools like catalogue; knowledge of Boolean operators, wildcards and truncations; and knowledge to different sources of information like bibliography, encyclopaedia, journals, etc. are equally important. The current study set out to investigate the faculty members’ searching capabilities in four of Jammu &amp; Kashmir&#x27;s top institutions. The study used questionnaire as a tool to gather data from randomly identified population. After applying appropriate statistical techniques, the study revealed that the faculty members are not able to cross the half mark of correct answering for some basic questions posed to them. Eventually, the study suggests to conduct user awareness programmes since these programmes are significantly associated with the correct responses given by the faculty members in the universities studied.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286056</guid>
+      <dc:creator>Abdul Wahid, K. Vijayakumar, Mohammad Ishaq Lone</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Determinants of business intelligence systems adoption in Nigerian banks: The role of perceived usefulness and ease of use</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241307024</link>
+      <description><![CDATA[<p>Purpose This research explores factors influencing the adoption and sustainability of Business Intelligence Systems (BIS) in commercial banks. It aims to understand how organizational readiness, compatibility, complexity, top management support, and competitive pressure influence perceived ease of use, usefulness, and behavioral intention to adopt BIS. Design/methodology/approach The study utilizes a mixed-method approach. Study 1 employs Partial Least Squares Structural Equation Modeling (PLS-SEM) for quantitative analysis to examine the relationships between factors and adoption outcomes. Study 2 complements this with qualitative interviews to provide deeper insights and interpretations of the quantitative findings. Findings Most hypotheses regarding the factors influencing BIS adoption were supported, highlighting their significance. However, three hypotheses were found to be statistically insignificant, prompting further investigation in Study 2 to elucidate the reasons behind these findings. Originality/value This study contributes a holistic perspective on BIS adoption in commercial banks, considering organizational, technological, and environmental dimensions. It addresses a gap in the literature by offering comprehensive insights that contrast with previous research focused narrowly on specific user groups. The findings enhance understanding of technology-organization-environment dynamics and provide valuable insights for fostering long-term sustainability in BIS adoption strategies.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241307024</guid>
+      <dc:creator>Labaran Isiaku, Ahmet Adalier</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
+      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
+      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Integrating technical and business aspects in Software as a Service: Systematic literature review,trends,and research directions</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241287499</link>
+      <description><![CDATA[<p>One of the most salient problems currently confronting Software as a Service (SaaS) realization and scientific research is understanding how to efficiently connect software platforms using SaaS distribution models integrating the business functions. The extant empirical SaaS literature holds research gaps regarding the commercial and technical aspects of SaaS business models. To address these gaps, this article systematically reviews current empirical studies to understand how SaaS integration projects could be more efficiently managed in organizations by integrating technical and business aspects. Among other findings, we discover significant knowledge gaps in the field, mainly regarding the empirical validation of a coherent business strategy regarding the SaaS model and an integrated view of customer-perceived performance concerning SaaS architecture. Based on the analysis and synthesis of the findings, this study provides a framework for SaaS realization, including the principal dimensions to be considered in SaaS provision. Futhermore, a novel conceptual model proposed complements the framework by organizing 14 principal variables affecting SaaS integration on three decision-making levels, i.e., strategic, tactical, and operational. This study theoretically contributes to solidifying the SaaS integration literature by covering the three levels of decision-making and offering actionable insights into business practice and SaaS implementation. Regarding the practical contributions, this research guides managers in managing SaaS projects by emphasizing a holistic approach that incorporates all decision-making levels and perspectives, as well as interconnected technological and business aspects. Lastly, promising future research opportunities have been identified to move SaaS research forward.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241287499</guid>
+      <dc:creator>Andrei Time, Diego A. de J. Pacheco, Sorin Cristian Ionescu</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
     <item>
       <title>Decision-making by proxy: A contextual study of data intermediaries</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261492577</link>
@@ -63,42 +259,6 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Deep structure changes and the evolution of the IT architect role during scaled agile transformations</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261464185</link>
-      <description><![CDATA[<p>Through a 2-year case study of a scaled agile transformation at a leading German automotive manufacturer, we examine how the role of IT architects changes during liminal stages of the transformation where the work setting in which they operate undergoes deep structure changes. Drawing on theories about roles as social positions and punctuated socio-technical change, we show how in the liminal stage of a scaled agile transformation, three deep structure changes are triggered: the introduction of new organizational structures, the re-definition of role expectations, and new software tool implementations. These changes introduce new role interdependency dynamics, namely, contested consensus expectations, increased conformity pressure, rising role conflicts, and adaptive role taking, which in turn prompt liminal role performance changes in terms of responsibility accumulation, communication intensification, technical competency increase, and intensified decision-making for architects. We contribute new insights about how deep structure changes that characterize the liminal stage of scaled agile transformations drive socio-technical role adaptations during the process of organizational transformation, which decrease rather than increase the stability of the work setting for architects.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261464185</guid>
-      <dc:creator>Thomas Mayer, Jan Recker</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Digital strategy: Moving beyond the IT-business alignment paradigm</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261474008</link>
-      <description><![CDATA[<p>The information systems (IS) field has employed the term alignment to denote the need to functionally align IT strategies with business strategies. The field has treated the two strategies as separate spheres of activity where digital technologies are characterized as discrete technical resources to be coordinated with other organizational and managerial resources and capabilities to create business value. The alignment paradigm originated in the 1980s and has undergone significant evolution as digital technologies have advanced in a rapid pace providing new leverage points to create value. In this commentary we argue for a novel strategy paradigm, which frames the digital technology-strategy nexus through the ontological lens of digital objects and how firms in deeply pervasive digital environments create, curate, and recombine digital objects into service stacks and embed them operationally, virtually, and contextually for runtime performance to create value. In this paradigm digital technologies are not separate systems functionally aligned with a “given” strategy. Rather, digital objects arranged into service stacks form a central element in formulating and executing digital strategy because the stacks and supporting infrastructures mediate—not just support—strategy formulation and execution. Service stacks with their dynamic embeddings provide continuous opportunities to create and extract value through an expanding set of leverage points. The commentary calls for revived research on the digital technology-strategy nexus, which intentionally diverges from alignment paradigm opening vistas to engage meaningfully with the question: what is effective digital strategy?</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261474008</guid>
-      <dc:creator>Varun Grover, Kalle Lyytinen, Gabriele Piccoli</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>From data to intelligence: 40 years of the Journal of Information Technology (JIT)</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261513373</link>
-      <description><![CDATA[<p>The editors are delighted to celebrate 40 years of the Journal of Information Technology (JIT). In 1986, JIT’s first issue featured founding editor Frank Land’s “A Message” and Igor Aleksander’s “Information Technology and the Management of Change.” Both framed information technology (IT) as a socio-technical force reshaping management, organizations and work, rather than as a purely technical apparatus, thereby establishing JIT’s enduring mission. Four decades later, we reflect on how successive waves of IT have shaped the journal’s trajectory under former Editors-in-Chief Leslie Willcocks (1988–2024) and Chris Sauer (1999–2023), and current Editors-in-Chief Wendy L. Currie (2024–), Jan Marco Leimeister (2024–) and Daniel Schlagwein (2020–). Using a structured keyword and regular-expression protocol applied to titles and abstracts across the complete JIT archive, this article identifies a wave-matched corpus. Publications are mapped across six technology waves and seven recurring scholarly themes. Rather than presenting JIT’s history as a simple chronology of emerging technologies, the analysis demonstrates how enduring information systems (IS) concerns have been articulated through changing technological regimes. The findings reveal both change and continuity: although research emphases have shifted across successive waves, infrastructure and technology-enabled intelligence remain persistent features of the IS field and JIT. Recent interest in artificial intelligence therefore appears less an entirely new topic than the latest expression of a longstanding scholarly concern. The article concludes by considering what this trajectory implies for an emerging, convergence-oriented wave of IS research in which AI, autonomous systems, digital infrastructures, and governance concerns increasingly intersect.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261513373</guid>
-      <dc:creator>Wendy L. Currie, Jan Marco Leimeister, Daniel Schlagwein</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
       <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
@@ -108,42 +268,6 @@
       <category domain="source">Journal of Information Technology</category>
       <category domain="source_id">jin</category>
       <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Metaverse technologies in public libraries: A PRISMA-guided systematic review of barriers,opportunities,and future directions</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463099</link>
-      <description><![CDATA[<p>Metaverse technology integration in public libraries offers revolutionary possibilities to improve information availability, user engagement, and interactive learning. This study carefully evaluates current literature to examine the hurdles, potential, and future directions of metaverse adoption in public libraries. The study used seven database sources – ProQuest Dissertations and Theses Global, IEEE Xplore, ACM Digital Library, Google Scholar, Web of Science, Scopus, and Library, Information Science &amp; Technology Abstracts (LISTA). The study was conducted between 2015 and 2025 and publication type included are book chapters, conference proceedings, and peer-reviewed journal papers were given preference. The inclusion criteria include studies that examined the best practices, policies, opportunities, and obstacles associated with the implementation of the metaverse in libraries; comprehensive literature reviews, empirical research published in respectable peer-reviewed journals, conference proceedings, or edited volumes, as well as studies using quantitative, qualitative, or mixed approaches, were all taken into consideration. However, the study excluded studies that had no bearing on public libraries and only addressed academic or special libraries. The report lists the advantages of metaverse technology, such as improved digital collections, cutting-edge service delivery methods, and immersive virtual learning environments. It also examines programs, rules, and best practices that have been put in place worldwide to facilitate the integration of the metaverse into public library environments. Despite these developments, a number of obstacles prevent broad acceptance, including high implementation costs, technological constraints, a lack of digital literacy, and moral dilemmas related to security and privacy. The report also discusses ways to make the most of metaverse technology, highlighting the necessity of cooperative policy frameworks, training in digital skills, and infrastructure development. According to research, metaverse technologies have the potential to completely transform library services, but to ensure fair access, a systematic and inclusive strategy is necessary. The study adds to the expanding conversation on digital transformation in public libraries by providing useful information for scholars, policymakers, and library workers. It highlights the need for more empirical research to evaluate the practical uses of metaverse technologies across diverse socioeconomic and cultural contexts. Cost–benefit analysis, ethical issues, and the potential of AI to improve metaverse-based library services should be the main topics of future studies. Public libraries can fully utilise metaverse technologies to remain influential, relevant, and accessible in the digital age by addressing three key issues.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463099</guid>
-      <dc:creator>Tella Adeyinka, Adebola Aderemi Olatoye</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Psychological effects of social media misinformation on cancer patients’ families: A systematic literature review</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463096</link>
-      <description><![CDATA[<p>Fake health information on social media has become a major public health issue, especially in cancer-related communication. Misleading cancer information online can negatively affect the emotions, psychological well-being, and treatment-related decisions of cancer patients’ families. Therefore, the present study aimed to identify the psychological effects of fake cancer information on social media on cancer patients’ families and to explore the challenges associated with controlling cancer misinformation in digital environments. A systematic literature review (SLR) methodology was employed to address the study objectives. Relevant peer-reviewed studies were retrieved from seven major digital databases and Google Scholar through a comprehensive search strategy. The selected studies were systematically analyzed to identify the major psychological consequences and misinformation-related challenges experienced by families of cancer patients. The findings revealed that fake cancer information on social media causes anxiety, uncertainty, emotional distress, distrust in healthcare professionals, financial losses, mental health problems, and poor treatment-related decision-making among patients’ families. The review further identified several barriers to combating cancer misinformation, including low digital health literacy, rapid dissemination of sensational content, financial motives of misinformation creators, and inadequate collaborative efforts among stakeholders. Based on the evidence-based findings, the study developed a conceptual framework to combat fake cancer information on social media platforms. The study contributes significantly to the existing literature by providing theoretical, managerial, and social implications for healthcare professionals, policymakers, digital platform regulators, and relevant stakeholders seeking to reduce the harmful psychological effects of cancer misinformation in digital environments.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463096</guid>
-      <dc:creator>Khurram Shahzad, Samreen Lateef, Mukhtar Ahmmad</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Metaverse revolution shaping the future of African library and information science research and scholarly publishing</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261461632</link>
-      <description><![CDATA[<p>This study examines how the emerging metaverse is shaping and can further transform the future of Library and Information Science (LIS) research and scholarly publishing in Africa. Using a mixed-methods research design, data were collected from LIS researchers, librarians, scholarly publishers, and research administrators to assess awareness levels, perceived opportunities, infrastructural readiness, and socio-technical challenges associated with metaverse adoption. Findings reveal growing awareness of core immersive technologies such as virtual and augmented reality, while knowledge of advanced applications including blockchain-enabled publishing, AI-driven immersive environments, and digital twins remains limited. Despite uneven awareness, respondents recognize the metaverse’s strong potential to expand access to research outputs, enhance scholarly collaboration, and improve the global visibility of African LIS scholarship. However, adoption is constrained by infrastructural deficits, capacity gaps, policy and governance limitations, and ethical concerns related to data privacy, intellectual property, and inclusivity. The study emphasizes that metaverse integration is fundamentally a socio-technical process rather than a purely technological endeavor. It proposes incremental and hybrid adoption models, capacity-building initiatives, and collaborative governance frameworks to support equitable and sustainable implementation. By foregrounding African epistemic contexts and digital inclusion, the study provides practical insights for LIS stakeholders and policy makers seeking to responsibly harness the metaverse to strengthen research and scholarly publishing ecosystems across Africa.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261461632</guid>
-      <dc:creator>Adeyinka Tella, Shola Temitope Famuyiwa</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
       <category>journal</category>
     </item>
     <item>
@@ -259,48 +383,12 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Are faculty members capable of finding the needed information? A study of selected universities of Jammu and Kashmir</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286056</link>
-      <description><![CDATA[<p>We all need information and there is so much of it available in both physical and digital media. However, to find the needed information, capability of searching; knowledge of retrieval tools like catalogue; knowledge of Boolean operators, wildcards and truncations; and knowledge to different sources of information like bibliography, encyclopaedia, journals, etc. are equally important. The current study set out to investigate the faculty members’ searching capabilities in four of Jammu &amp; Kashmir&#x27;s top institutions. The study used questionnaire as a tool to gather data from randomly identified population. After applying appropriate statistical techniques, the study revealed that the faculty members are not able to cross the half mark of correct answering for some basic questions posed to them. Eventually, the study suggests to conduct user awareness programmes since these programmes are significantly associated with the correct responses given by the faculty members in the universities studied.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286056</guid>
-      <dc:creator>Abdul Wahid, K. Vijayakumar, Mohammad Ishaq Lone</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>The mining of China&#x27;s policies against COVID-19 based on a policy target and tool co-evolution framework</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02666669241289931</link>
       <description><![CDATA[<p>Mining all COVID-19 policies issued by China can provide valuable lessons for both China and other countries in future pandemic control efforts. In this paper, we introduce a novel framework for mining the co-evolution of policy targets and policy tools. We employ bibliometric methods, text mining, and network analysis to explore the entire evolution of China&#x27;s COVID-19 policies. Examining 1154 central government policies, (a) we extract policy targets from each policy, uncovering their evolution across different stages of the pandemic; (b) propose to identify the policy tool used in each policy unit by integrating an automatic identification model and active learning. We also reveal the categorical structure of these tools; (c) characterize the co-evolution pattern between policy targets and policy tools, shedding light on their dynamic relationship. Our findings indicate that policy targets have shifted across various stages, revealing unique characteristics in China&#x27;s COVID-19 prevention and control efforts. Notably, there is a self-paradox between prevention measures and economic development. We identify the inadequateness in the distribution and utilization of policy tools. Ensuring the alignment of policy targets with appropriate tools is crucial. This synchronization and co-evolution between policy targets and tools are essential for enhancing the functional approach to policy implementation. This paper is the first systematic mining and review about the COVID-19 policies issued by the Chinese government, and our policy target and tool co-evolution mining framework provides a new quantitative framework for policy mining, especially an improved large language model and active learning theory are integrated to identify the policy tools automatically.</p>]]></description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241289931</guid>
       <dc:creator>Chaoguang Huo, Xinru Li, Chenwei Zhang</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Determinants of business intelligence systems adoption in Nigerian banks: The role of perceived usefulness and ease of use</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241307024</link>
-      <description><![CDATA[<p>Purpose This research explores factors influencing the adoption and sustainability of Business Intelligence Systems (BIS) in commercial banks. It aims to understand how organizational readiness, compatibility, complexity, top management support, and competitive pressure influence perceived ease of use, usefulness, and behavioral intention to adopt BIS. Design/methodology/approach The study utilizes a mixed-method approach. Study 1 employs Partial Least Squares Structural Equation Modeling (PLS-SEM) for quantitative analysis to examine the relationships between factors and adoption outcomes. Study 2 complements this with qualitative interviews to provide deeper insights and interpretations of the quantitative findings. Findings Most hypotheses regarding the factors influencing BIS adoption were supported, highlighting their significance. However, three hypotheses were found to be statistically insignificant, prompting further investigation in Study 2 to elucidate the reasons behind these findings. Originality/value This study contributes a holistic perspective on BIS adoption in commercial banks, considering organizational, technological, and environmental dimensions. It addresses a gap in the literature by offering comprehensive insights that contrast with previous research focused narrowly on specific user groups. The findings enhance understanding of technology-organization-environment dynamics and provide valuable insights for fostering long-term sustainability in BIS adoption strategies.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241307024</guid>
-      <dc:creator>Labaran Isiaku, Ahmet Adalier</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
-      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
-      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
       <category domain="source">Information Development</category>
       <category domain="source_id">idv</category>
       <category>information-development</category>
@@ -345,18 +433,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Integrating technical and business aspects in Software as a Service: Systematic literature review,trends,and research directions</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241287499</link>
-      <description><![CDATA[<p>One of the most salient problems currently confronting Software as a Service (SaaS) realization and scientific research is understanding how to efficiently connect software platforms using SaaS distribution models integrating the business functions. The extant empirical SaaS literature holds research gaps regarding the commercial and technical aspects of SaaS business models. To address these gaps, this article systematically reviews current empirical studies to understand how SaaS integration projects could be more efficiently managed in organizations by integrating technical and business aspects. Among other findings, we discover significant knowledge gaps in the field, mainly regarding the empirical validation of a coherent business strategy regarding the SaaS model and an integrated view of customer-perceived performance concerning SaaS architecture. Based on the analysis and synthesis of the findings, this study provides a framework for SaaS realization, including the principal dimensions to be considered in SaaS provision. Futhermore, a novel conceptual model proposed complements the framework by organizing 14 principal variables affecting SaaS integration on three decision-making levels, i.e., strategic, tactical, and operational. This study theoretically contributes to solidifying the SaaS integration literature by covering the three levels of decision-making and offering actionable insights into business practice and SaaS implementation. Regarding the practical contributions, this research guides managers in managing SaaS projects by emphasizing a holistic approach that incorporates all decision-making levels and perspectives, as well as interconnected technological and business aspects. Lastly, promising future research opportunities have been identified to move SaaS research forward.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241287499</guid>
-      <dc:creator>Andrei Time, Diego A. de J. Pacheco, Sorin Cristian Ionescu</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Using social media small-group communication to promote the marketing skills of art entrepreneurs</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02666669241279176</link>
       <description><![CDATA[<p>This study examined the impact of social media-supported small-group communication on the marketing skills of art entrepreneurs. The design that was used in this study was quasi-experimental. A total of 271 art entrepreneurs were sampled for the study and grouped into three social media ( n = 90), face-to-face ( n = 90) and control group ( n = 91). A structured questionnaire was used for the collection of data for the study, while data were analysed using multiple analyses of variance. The study showed that small group communication was effective in improving the marketing skills of art entrepreneurs in the areas of social media marketing, content management, data analysis, mobile advertising, design, video marketing, project management, creativity, interpersonal skills, leadership, time management, problem-solving, critical thinking and communication skills. The study also found that small-group communication on social media can be as effective as face-to-face small-group communication. Improving marketing skills also improves business performance in areas such as sales, return on investment, and net profit. Finally, art entrepreneurs in the social media-supported group had higher scores in satisfaction, convenience and quality of communication than their counterparts in face-to-face communication. This study has shown that social media-supported small-group communication is cost-effective in promoting the acquisition of marketing skills among art entrepreneurs.</p>]]></description>
@@ -389,70 +465,6 @@
       <dc:creator>Fateme Farkhari, Mehrdad CheshmehSohrabi, Hossein Karshenas</dc:creator>
       <category domain="source">Journal of Information Science</category>
       <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
-      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
-      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
-      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
-      <dc:creator>Özlem Tok</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
-      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
-      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
-      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
-      <dc:creator>Stephen Macdonald</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Multi-criteria decision model for AI readiness in academic libraries</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
-      <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261430944</guid>
-      <dc:creator>Marek Deja, Małgorzata Kisilowska-Szurmińska</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
       <category>information-science</category>
       <category>journal</category>
     </item>
@@ -558,18 +570,6 @@
       <category domain="source_id">lis</category>
       <category>librarianship</category>
       <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Beyond the digital transformation? Towards a meta- concept for managing the digital change of companies</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261447507</link>
-      <description><![CDATA[<p>In order to tap the potential of digital technologies, two main concepts have been developed in IS Research: the currently much-discussed concept of ‘digital transformation’ and the concept of ‘IS/IT-organizational transformation’, which was developed many years ago. Both concepts refer to organizations that emerged in the pre-digital age. In addition, there are initial considerations as to what structures ‘digital companies’ have and whether companies from the pre-digital era can or should become digital companies. Until now, all three concepts are unconnected, yet they all address the same question, each within different contexts. This paper proposes a process-oriented meta-concept that relates the three established concepts. We reconstruct the process of digital-driven change in a very successful European media group over a period of 70 years and use the model of punctuated equilibrium as a theoretical lens. Rather than synthesizing the concepts into a unified new theory, our concept describes the alternation between relatively stable and open phases of a company in the context of the availability of new digital technologies, thereby providing an explanation of when and why each concept becomes salient. It also describes when an open phase starts and comes to closure. All three concepts, which were previously unconnected, can be positioned in this concept. In this way, we achieve significant progress in conceptual clarity and show in which context each of the three concepts is relevant. For practitioners, our integrative approach provides guidance for selecting and sequencing concepts in the specific situation of a company.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
-      <dc:creator>Thomas Hess, Angela Graf</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
       <category>journal</category>
     </item>
     <item>
