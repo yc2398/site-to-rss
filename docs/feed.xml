@@ -5,11 +5,163 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 10 Dec 2026 02:49:37 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:21:42 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
+      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
+      <dc:creator>Kjetil Rommetveit</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
+      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
+      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
+      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
+      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
+      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
+      <dc:creator>Anna Schjøtt</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Support or substitution? Research on the impact of artificial intelligence on librarians’ work engagement</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261436079</link>
+      <description><![CDATA[<p>The application scope of artificial intelligence (AI) in libraries is gradually expanding, inevitably exerting certain influences on library professionals, which has significant management and development implications. Based on job demands-resources model and coping theory, using a questionnaire survey of 392 librarians from China, this study investigated librarians’ perceptions of the impact of AI on their work, analyzed factors influencing librarians’ work engagement, and constructed a stress coping mechanism of librarians toward AI application. Descriptive statistical analysis, multiple linear regression method and structural equation model method were used to test the hypotheses. The results indicate that in the context of AI applied in libraries, librarians generally adopt a proactive stress coping mechanism toward AI, perceiving its support effect more than substitution effect. Job demands, organizational support, and librarians’ AI literacy all exert positive influences on their work engagement, with organizational support emerging as the strongest predictor. However, problems of lower support quality of AI, low level of librarians’ AI literacy, insufficient AI-related training resources provided by libraries, and concerns about future employment prospects still exist. Understanding the professional impacts of technological applications is essential for the library industry and its professionals to cope with the career changes in the AI era.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261436079</guid>
+      <dc:creator>Yi Chen, Qingqing Ye, Ke Liu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
+      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
+      <dc:creator>Özlem Tok</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
+      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
+      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
+      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
+      <dc:creator>Stephen Macdonald</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
+      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
+      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Integrating technical and business aspects in Software as a Service: Systematic literature review,trends,and research directions</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241287499</link>
+      <description><![CDATA[<p>One of the most salient problems currently confronting Software as a Service (SaaS) realization and scientific research is understanding how to efficiently connect software platforms using SaaS distribution models integrating the business functions. The extant empirical SaaS literature holds research gaps regarding the commercial and technical aspects of SaaS business models. To address these gaps, this article systematically reviews current empirical studies to understand how SaaS integration projects could be more efficiently managed in organizations by integrating technical and business aspects. Among other findings, we discover significant knowledge gaps in the field, mainly regarding the empirical validation of a coherent business strategy regarding the SaaS model and an integrated view of customer-perceived performance concerning SaaS architecture. Based on the analysis and synthesis of the findings, this study provides a framework for SaaS realization, including the principal dimensions to be considered in SaaS provision. Futhermore, a novel conceptual model proposed complements the framework by organizing 14 principal variables affecting SaaS integration on three decision-making levels, i.e., strategic, tactical, and operational. This study theoretically contributes to solidifying the SaaS integration literature by covering the three levels of decision-making and offering actionable insights into business practice and SaaS implementation. Regarding the practical contributions, this research guides managers in managing SaaS projects by emphasizing a holistic approach that incorporates all decision-making levels and perspectives, as well as interconnected technological and business aspects. Lastly, promising future research opportunities have been identified to move SaaS research forward.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241287499</guid>
+      <dc:creator>Andrei Time, Diego A. de J. Pacheco, Sorin Cristian Ionescu</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Using social media small-group communication to promote the marketing skills of art entrepreneurs</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241279176</link>
+      <description><![CDATA[<p>This study examined the impact of social media-supported small-group communication on the marketing skills of art entrepreneurs. The design that was used in this study was quasi-experimental. A total of 271 art entrepreneurs were sampled for the study and grouped into three social media ( n = 90), face-to-face ( n = 90) and control group ( n = 91). A structured questionnaire was used for the collection of data for the study, while data were analysed using multiple analyses of variance. The study showed that small group communication was effective in improving the marketing skills of art entrepreneurs in the areas of social media marketing, content management, data analysis, mobile advertising, design, video marketing, project management, creativity, interpersonal skills, leadership, time management, problem-solving, critical thinking and communication skills. The study also found that small-group communication on social media can be as effective as face-to-face small-group communication. Improving marketing skills also improves business performance in areas such as sales, return on investment, and net profit. Finally, art entrepreneurs in the social media-supported group had higher scores in satisfaction, convenience and quality of communication than their counterparts in face-to-face communication. This study has shown that social media-supported small-group communication is cost-effective in promoting the acquisition of marketing skills among art entrepreneurs.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241279176</guid>
+      <dc:creator>Chukwuemeka Vincent Okpara, Siti Sarah Maidin, Nabaz Nawzad Abdullah</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Closing the divide: Exploring higher education teachers’ perspectives on educational technology</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241279181</link>
+      <description><![CDATA[<p>Incorporating technology into education has become a crucial component of contemporary teaching practices. Technological advancements have led to the development of innovative teaching tools and methodologies that promote active learning and engagement among students. This study used a modified version of the Technology Acceptance Model (TAM) to analyze the key factors that impact the integration of technology in the teaching practice of higher education instructors. Among the factors to be included in the modified model are technostress and teaching tradition. These factors have been rarely examined within the mandatory technology integration in higher education settings. Partial Least Squares Structural Equation Modelling (PLS-SEM) is used to analyse the empirical data collected from 657 higher education teachers in Jordan. Findings reveal that teachers’ technological, pedagogical and content knowledge (TPACK) played a crucial role in facilitating the effective integration of technology into teaching practices. This boosted self-efficacy, personal innovativeness and perceptions of ease of use and usefulness. Additionally, teachers’ TPACK negatively influenced their technostress and teaching tradition. Indeed, technostress and teaching tradition were identified as significant obstacles to the effective integration of technology into teaching practices. Significant implications for theory and practice can be derived from the findings of this study to effectively incorporate technology in higher education.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241279181</guid>
+      <dc:creator>Ahmad Samed Al-Adwan, Rakesh Kumar Meet, Devkant Kala</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
     <item>
       <title>Decision-making by proxy: A contextual study of data intermediaries</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261492577</link>
@@ -130,19 +282,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
       <dc:creator>Rishpal Singh Sidhu</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Support or substitution? Research on the impact of artificial intelligence on librarians’ work engagement</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261436079</link>
-      <description><![CDATA[<p>The application scope of artificial intelligence (AI) in libraries is gradually expanding, inevitably exerting certain influences on library professionals, which has significant management and development implications. Based on job demands-resources model and coping theory, using a questionnaire survey of 392 librarians from China, this study investigated librarians’ perceptions of the impact of AI on their work, analyzed factors influencing librarians’ work engagement, and constructed a stress coping mechanism of librarians toward AI application. Descriptive statistical analysis, multiple linear regression method and structural equation model method were used to test the hypotheses. The results indicate that in the context of AI applied in libraries, librarians generally adopt a proactive stress coping mechanism toward AI, perceiving its support effect more than substitution effect. Job demands, organizational support, and librarians’ AI literacy all exert positive influences on their work engagement, with organizational support emerging as the strongest predictor. However, problems of lower support quality of AI, low level of librarians’ AI literacy, insufficient AI-related training resources provided by libraries, and concerns about future employment prospects still exist. Understanding the professional impacts of technological applications is essential for the library industry and its professionals to cope with the career changes in the AI era.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261436079</guid>
-      <dc:creator>Yi Chen, Qingqing Ye, Ke Liu</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
@@ -271,45 +410,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
-      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
-      <dc:creator>Özlem Tok</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
-      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
-      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
-      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
-      <dc:creator>Stephen Macdonald</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Multi-criteria decision model for AI readiness in academic libraries</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
       <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
@@ -345,56 +445,6 @@
       <category domain="source_id">idv</category>
       <category>information-development</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
-      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
-      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Integrating technical and business aspects in Software as a Service: Systematic literature review,trends,and research directions</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241287499</link>
-      <description><![CDATA[<p>One of the most salient problems currently confronting Software as a Service (SaaS) realization and scientific research is understanding how to efficiently connect software platforms using SaaS distribution models integrating the business functions. The extant empirical SaaS literature holds research gaps regarding the commercial and technical aspects of SaaS business models. To address these gaps, this article systematically reviews current empirical studies to understand how SaaS integration projects could be more efficiently managed in organizations by integrating technical and business aspects. Among other findings, we discover significant knowledge gaps in the field, mainly regarding the empirical validation of a coherent business strategy regarding the SaaS model and an integrated view of customer-perceived performance concerning SaaS architecture. Based on the analysis and synthesis of the findings, this study provides a framework for SaaS realization, including the principal dimensions to be considered in SaaS provision. Futhermore, a novel conceptual model proposed complements the framework by organizing 14 principal variables affecting SaaS integration on three decision-making levels, i.e., strategic, tactical, and operational. This study theoretically contributes to solidifying the SaaS integration literature by covering the three levels of decision-making and offering actionable insights into business practice and SaaS implementation. Regarding the practical contributions, this research guides managers in managing SaaS projects by emphasizing a holistic approach that incorporates all decision-making levels and perspectives, as well as interconnected technological and business aspects. Lastly, promising future research opportunities have been identified to move SaaS research forward.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241287499</guid>
-      <dc:creator>Andrei Time, Diego A. de J. Pacheco, Sorin Cristian Ionescu</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
-      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
-      <dc:creator>Kjetil Rommetveit</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
-      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
-      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
@@ -442,30 +492,6 @@
       <category domain="source">Journal of Information Science</category>
       <category domain="source_id">jis</category>
       <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Using social media small-group communication to promote the marketing skills of art entrepreneurs</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241279176</link>
-      <description><![CDATA[<p>This study examined the impact of social media-supported small-group communication on the marketing skills of art entrepreneurs. The design that was used in this study was quasi-experimental. A total of 271 art entrepreneurs were sampled for the study and grouped into three social media ( n = 90), face-to-face ( n = 90) and control group ( n = 91). A structured questionnaire was used for the collection of data for the study, while data were analysed using multiple analyses of variance. The study showed that small group communication was effective in improving the marketing skills of art entrepreneurs in the areas of social media marketing, content management, data analysis, mobile advertising, design, video marketing, project management, creativity, interpersonal skills, leadership, time management, problem-solving, critical thinking and communication skills. The study also found that small-group communication on social media can be as effective as face-to-face small-group communication. Improving marketing skills also improves business performance in areas such as sales, return on investment, and net profit. Finally, art entrepreneurs in the social media-supported group had higher scores in satisfaction, convenience and quality of communication than their counterparts in face-to-face communication. This study has shown that social media-supported small-group communication is cost-effective in promoting the acquisition of marketing skills among art entrepreneurs.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241279176</guid>
-      <dc:creator>Chukwuemeka Vincent Okpara, Siti Sarah Maidin, Nabaz Nawzad Abdullah</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Closing the divide: Exploring higher education teachers’ perspectives on educational technology</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241279181</link>
-      <description><![CDATA[<p>Incorporating technology into education has become a crucial component of contemporary teaching practices. Technological advancements have led to the development of innovative teaching tools and methodologies that promote active learning and engagement among students. This study used a modified version of the Technology Acceptance Model (TAM) to analyze the key factors that impact the integration of technology in the teaching practice of higher education instructors. Among the factors to be included in the modified model are technostress and teaching tradition. These factors have been rarely examined within the mandatory technology integration in higher education settings. Partial Least Squares Structural Equation Modelling (PLS-SEM) is used to analyse the empirical data collected from 657 higher education teachers in Jordan. Findings reveal that teachers’ technological, pedagogical and content knowledge (TPACK) played a crucial role in facilitating the effective integration of technology into teaching practices. This boosted self-efficacy, personal innovativeness and perceptions of ease of use and usefulness. Additionally, teachers’ TPACK negatively influenced their technostress and teaching tradition. Indeed, technostress and teaching tradition were identified as significant obstacles to the effective integration of technology into teaching practices. Significant implications for theory and practice can be derived from the findings of this study to effectively incorporate technology in higher education.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241279181</guid>
-      <dc:creator>Ahmad Samed Al-Adwan, Rakesh Kumar Meet, Devkant Kala</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
       <category>journal</category>
     </item>
     <item>
@@ -1234,31 +1260,6 @@
       <category domain="source">Information Development</category>
       <category domain="source_id">idv</category>
       <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Implementing national performance indicator ontology: A case study of Botswana&#x27;s development agendas</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241279810</link>
-      <description><![CDATA[<p>This paper presents the National Performance Indicator Ontology (NPIOnto), a knowledge model designed for the semantic representation of national performance indicators (NPIs) and related performance variables to enhance the semantic capabilities of open data. The research addresses the lack of semantic representation for NPIs, particularly within Botswana&#x27;s development agendas, which impedes the effective use, accessibility, and integration of performance data essential for monitoring and achieving sustainable development goals. NPIOnto was developed through five steps: discovering the ontology purpose, studying the development agenda knowledge domain, developing the conceptual knowledge model, formalizing the conceptual model, and evaluating the formal model&#x27;s effectiveness in enhancing the semantic capabilities of open data resources. The evaluation, based on practical application in Botswana, demonstrated that NPIOnto significantly improves the accessibility, understandability, interoperability, integrability, and intelligibility of open data. Insights from the Botswana case study indicate that while NPIOnto is tailored to meet Botswana&#x27;s development agenda needs, it can be adapted for use in other developing countries.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241279810</guid>
-      <dc:creator>Oarabile Sebubi, Irina Zlotnikova, Hlomani Hlomani</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Primary School Teachers’ Media and Information Literacy: A Contrastive Study Between France and Peru</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01678329251400648</link>
-      <description><![CDATA[<p>This qualitative study examines the implementation of Media and Information Literacy (MIL) in French and Peruvian primary schools, considering teachers’ information practices. Data collection involved individual teacher interviews (21), classroom observations (20), and student group interviews (21) in both countries. Despite contrasting national contexts, findings reveal a scarcity of MIL-focused learning activities, with information-seeking tasks being the most prevalent, often occurring outside of school hours (such as homework). While teachers acknowledge the importance of MIL, time constraints, technical and pedagogical challenges, and a lack of dedicated training were cited as significant barriers. Teachers rely heavily on self-training and personal information habits to implement MIL-related learning activities in the classroom. They struggle with information seeking for teaching purposes, such as lesson plans. Theoretically, the study highlights the need to address the research gap on teachers’ information practices. Practically, the findings shed light on the necessity of educating primary school teachers in the MIL area, taking into account the role of information in their everyday lives as well as in their jobs, and the way these information experiences shape classroom MIL implementation. Findings suggest that public policies should consider teachers’ actual ability to educate students in MIL (beyond computer equipment and how-to-use training) to reduce information inequalities.</p>]]></description>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01678329251400648</guid>
-      <dc:creator>Carine Aillerie, Théo Martineaud, Melina Solari Landa</dc:creator>
-      <category domain="source">Education for Information</category>
-      <category domain="source_id">efi</category>
-      <category>education</category>
-      <category>information-science</category>
       <category>journal</category>
     </item>
   </channel>
