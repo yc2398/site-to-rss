@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 11 Dec 2026 14:47:28 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 09:20:48 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -173,18 +173,6 @@
       <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241264754</guid>
       <dc:creator>Richard Olalekan Arogunjo, Olayinka Babayemi Makinde</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Research on content analysis and quality evaluation for online reviews of new energy vehicles</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241257186</link>
-      <description><![CDATA[<p>The development of China&#x27;s new energy vehicle industry has been gradually transformed from past policy support to the survival of enterprises determined by the market, which forces the new energy vehicle industry to accelerate towards the market-oriented direction. We collected review data from online automotive forums and generated a corpus after pre-processing. Next, we extracted the statistical and topic semantic features of online reviews for new energy vehicles and clarified the quality evaluation indicators for online reviews. Then, the entropy weight-TOPSIS method was used to determine the indicators’ weights and assign values to the quality of online reviews. Finally, the quality scoring rules of online reviews were sorted out from multidimensional perspectives. The research results have shown that the statistical features and topic semantic features of online reviews on new energy vehicles can be used as evaluation indicators to construct a quality evaluation system. It was also found that the quality scores of lower-priced vehicle reviews tend to be consistent in different price groups, while the quality scores of mid-priced vehicle reviews are the most dispersed. The quality of online reviews varies significantly among other groups or models. The study results provide a simple criterion for consumers’ cognition of the value of online reviews. The results will enhance the ability of new energy vehicle companies to carry out online marketing with the help of online reviews and transform the purchase intention of potential consumers into actual purchase behavior.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241257186</guid>
-      <dc:creator>Xiaoguang Wang, Tao Lv, Rongjiang Cai</dc:creator>
       <category domain="source">Information Development</category>
       <category domain="source_id">idv</category>
       <category>information-development</category>
