@@ -5,37 +5,11 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 13 Dec 2026 21:16:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:44:23 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/bds.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
-      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
-      <dc:creator>Kjetil Rommetveit</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
-      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
-      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
     <item>
       <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
@@ -56,6 +30,45 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
       <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
+      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
+      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
+      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
+      <dc:creator>Çağatay Topal</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>(How) can you build ethical safeguards and responsibility into artificial intelligence?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261498679</link>
+      <description><![CDATA[<p>This article examines the emergence of ethical and responsible AI by design as a constituent part of contemporary digital politics. Responding to the rapid institutionalisation of AI ethics across policy, industry, and standards organisations, the article asks what occurs when fundamental normative commitments, such as rights, values, and principles, are translated from public deliberative spaces into technical, design-based, and engineering-based practices. Drawing on science and technology studies (STS), the analysis traces how ethics becomes translated, mediated, and operationalised across socio-technical domains. The findings identify four distinct yet overlapping design articulations : machine ethics, AI transformation, education of engineers, and standardisation. Together, these enact a futures-oriented imaginary of AI with ethical safeguards and responsibility built into its architectures, development processes, and infrastructures. These articulations vary significantly in their assumptions about human-machine relations, technological agency, and appropriate sites of intervention. While some pursue machine-centric or Artificial General Intelligence-oriented imaginations, others emphasise human-centric approaches focused on engineers, users, and standardisation. Across these articulations, ethics becomes entangled with risk management, standards, and market-driven innovation, thereby shifting authority from traditional public institutions toward technical and corporate domains. Rather than a coherent movement, ethical and responsible AI by design provides a flexible repertoire that aims to stabilise AI innovations while enabling strategic positioning across competing agendas. The article argues that hybrid legitimation, in which normative and technical categories become entangled, signals shifts in the technological and normative orders of Western societies. It concludes by calling for continued critical scrutiny of these transformations and their implications for democratic and normative orders.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
+      <dc:creator>Kjetil Rommetveit</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -108,19 +121,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
       <dc:creator>Özgün Erdener Topak</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>Ambivalence of surveillance,dualism of datafied society,and possibilities of flourishing</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261453586</link>
-      <description><![CDATA[<p>In The Dualism of Human Nature and Its Social Conditions , Durkheim differentiates the body and the soul as two substantially different and conflictual parts of the human being. Durkheim argues that the two opposite sides together produce the individual being who needs both body and soul, and their cooperation. Society has a similar existence produced by the antagonism of its body and its soul. Following Durkheim, I understand surveillance as the administration of this complicated duality of society. Surveillance society is a society where its soul is settled at a different level through re-embodiment. Datafied society is a higher form of this re-embodiment and tends to resolve the Durkheimian duality. Through this resolution, it threatens the very existence of society. This paper examines this tendency in datafication processes. The brief analysis also demonstrates the possible ways human flourishing may operate owing to the ambivalence of datafication. I argue that ambivalence is the very condition of (human) flourishing.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
-      <dc:creator>Çağatay Topal</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
