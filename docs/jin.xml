@@ -5,23 +5,11 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 15 Dec 2026 13:49:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 08:27:24 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/jin.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Deep structure changes and the evolution of the IT architect role during scaled agile transformations</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261464185</link>
-      <description><![CDATA[<p>Through a 2-year case study of a scaled agile transformation at a leading German automotive manufacturer, we examine how the role of IT architects changes during liminal stages of the transformation where the work setting in which they operate undergoes deep structure changes. Drawing on theories about roles as social positions and punctuated socio-technical change, we show how in the liminal stage of a scaled agile transformation, three deep structure changes are triggered: the introduction of new organizational structures, the re-definition of role expectations, and new software tool implementations. These changes introduce new role interdependency dynamics, namely, contested consensus expectations, increased conformity pressure, rising role conflicts, and adaptive role taking, which in turn prompt liminal role performance changes in terms of responsibility accumulation, communication intensification, technical competency increase, and intensified decision-making for architects. We contribute new insights about how deep structure changes that characterize the liminal stage of scaled agile transformations drive socio-technical role adaptations during the process of organizational transformation, which decrease rather than increase the stability of the work setting for architects.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261464185</guid>
-      <dc:creator>Thomas Mayer, Jan Recker</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
     <item>
       <title>Digital strategy: Moving beyond the IT-business alignment paradigm</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02683962261474008</link>
@@ -35,12 +23,12 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Beyond the digital transformation? Towards a meta- concept for managing the digital change of companies</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261447507</link>
-      <description><![CDATA[<p>In order to tap the potential of digital technologies, two main concepts have been developed in IS Research: the currently much-discussed concept of ‘digital transformation’ and the concept of ‘IS/IT-organizational transformation’, which was developed many years ago. Both concepts refer to organizations that emerged in the pre-digital age. In addition, there are initial considerations as to what structures ‘digital companies’ have and whether companies from the pre-digital era can or should become digital companies. Until now, all three concepts are unconnected, yet they all address the same question, each within different contexts. This paper proposes a process-oriented meta-concept that relates the three established concepts. We reconstruct the process of digital-driven change in a very successful European media group over a period of 70 years and use the model of punctuated equilibrium as a theoretical lens. Rather than synthesizing the concepts into a unified new theory, our concept describes the alternation between relatively stable and open phases of a company in the context of the availability of new digital technologies, thereby providing an explanation of when and why each concept becomes salient. It also describes when an open phase starts and comes to closure. All three concepts, which were previously unconnected, can be positioned in this concept. In this way, we achieve significant progress in conceptual clarity and show in which context each of the three concepts is relevant. For practitioners, our integrative approach provides guidance for selecting and sequencing concepts in the specific situation of a company.</p>]]></description>
+      <title>Deep structure changes and the evolution of the IT architect role during scaled agile transformations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261464185</link>
+      <description><![CDATA[<p>Through a 2-year case study of a scaled agile transformation at a leading German automotive manufacturer, we examine how the role of IT architects changes during liminal stages of the transformation where the work setting in which they operate undergoes deep structure changes. Drawing on theories about roles as social positions and punctuated socio-technical change, we show how in the liminal stage of a scaled agile transformation, three deep structure changes are triggered: the introduction of new organizational structures, the re-definition of role expectations, and new software tool implementations. These changes introduce new role interdependency dynamics, namely, contested consensus expectations, increased conformity pressure, rising role conflicts, and adaptive role taking, which in turn prompt liminal role performance changes in terms of responsibility accumulation, communication intensification, technical competency increase, and intensified decision-making for architects. We contribute new insights about how deep structure changes that characterize the liminal stage of scaled agile transformations drive socio-technical role adaptations during the process of organizational transformation, which decrease rather than increase the stability of the work setting for architects.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
-      <dc:creator>Thomas Hess, Angela Graf</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261464185</guid>
+      <dc:creator>Thomas Mayer, Jan Recker</dc:creator>
       <category domain="source">Journal of Information Technology</category>
       <category domain="source_id">jin</category>
       <category>information-technology</category>
@@ -65,6 +53,18 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261513373</guid>
       <dc:creator>Wendy L. Currie, Jan Marco Leimeister, Daniel Schlagwein</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Beyond the digital transformation? Towards a meta- concept for managing the digital change of companies</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261447507</link>
+      <description><![CDATA[<p>In order to tap the potential of digital technologies, two main concepts have been developed in IS Research: the currently much-discussed concept of ‘digital transformation’ and the concept of ‘IS/IT-organizational transformation’, which was developed many years ago. Both concepts refer to organizations that emerged in the pre-digital age. In addition, there are initial considerations as to what structures ‘digital companies’ have and whether companies from the pre-digital era can or should become digital companies. Until now, all three concepts are unconnected, yet they all address the same question, each within different contexts. This paper proposes a process-oriented meta-concept that relates the three established concepts. We reconstruct the process of digital-driven change in a very successful European media group over a period of 70 years and use the model of punctuated equilibrium as a theoretical lens. Rather than synthesizing the concepts into a unified new theory, our concept describes the alternation between relatively stable and open phases of a company in the context of the availability of new digital technologies, thereby providing an explanation of when and why each concept becomes salient. It also describes when an open phase starts and comes to closure. All three concepts, which were previously unconnected, can be positioned in this concept. In this way, we achieve significant progress in conceptual clarity and show in which context each of the three concepts is relevant. For practitioners, our integrative approach provides guidance for selecting and sequencing concepts in the specific situation of a company.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
+      <dc:creator>Thomas Hess, Angela Graf</dc:creator>
       <category domain="source">Journal of Information Technology</category>
       <category domain="source_id">jin</category>
       <category>information-technology</category>
