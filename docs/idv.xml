@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 17 Dec 2026 05:34:24 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:48:16 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -137,18 +137,6 @@
       <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241259126</guid>
       <dc:creator>Junhui Yan, Changyong Liang, Dongxiao Gu</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>The current state of institutional repositories in universities of Türkiye: An applied research study</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241282339</link>
-      <description><![CDATA[<p>The purpose of this article is to analyze the current state of institutional repositories owned by Turkish universities, identify the challenges faced by librarians responsible for managing these repositories, and propose solutions to overcome these obstacles. A survey was distributed to 181 institutions in Türkiye. Responses were received from 80 institutions. The findings revealed the difficulties experienced by librarians working in institutional repositories and the areas where they need improvement. Researchers spend too much time uploading their publications, data entry is not mandatory in institutional repository policies, copyright/ownership issues, a lack of understanding of the importance of institutional repositories, legal infrastructure deficiencies, budget constraints, and a lack of technical support are among the main challenges faced by institutions. The first three areas that institutional repositories need are budget, support and attention from university administration and adequate and competent staff. Again, the study revealed that Council of Higher Education did not fulfill its duties and responsibilities regarding institutional repositories. As a result of the study, solutions specific to the problems and needs experienced by institutional repositories have been proposed. The study aims to bridge literature gaps on repository processes in Turkish university libraries, providing insights and practical solutions for enhancing institutional repository performance.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241282339</guid>
-      <dc:creator>Emine Cengiz Mater</dc:creator>
       <category domain="source">Information Development</category>
       <category domain="source_id">idv</category>
       <category>information-development</category>
