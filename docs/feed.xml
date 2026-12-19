@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:52:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:49:38 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -37,12 +37,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Protecting minds in predictive societies: The limits of neurorights</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513229</link>
-      <description><![CDATA[<p>Neurotechnological developments and the growing use of wearable and behavioral sensing systems have prompted calls for new ethical safeguards, most prominently in the form of “neurorights.” These proposals seek to protect mental privacy, agency, identity, equality, and freedom from algorithmic bias by extending individual rights into the domain of neural data and neurotechnology. This article argues that, while normatively compelling, neurorights are conceptually misaligned with important forms of power in contemporary datafied societies. They primarily address harms to identifiable individuals, whereas population-level inference, normalization, and anticipatory governance increasingly reshape environments and futures without crossing individual boundaries. Drawing on conceptions of privacy as a collective and public good, the paper develops the idea of a reversed economy of damage: individual consent may generate limited immediate costs for consenting subjects while contributing to disproportionate and deferred collective harms. Dual-use dynamics deepen this problem by detaching predictive capacities from their original consent relations. Using sociotechnical pathways in workplace monitoring, education, and neurorehabilitation, the paper shows how accurate and nondiscriminatory predictive systems may nevertheless produce consequential social and cultural transformations once institutions reorganize around their outputs. The Recovery–Discovery Framework is used to identify such cross-level misalignments and to distinguish reasonable individual inferences from the legitimacy of the infrastructures built around them. The article concludes that governing neurotechnological societies requires complementing individual protection with collective oversight of the epistemic infrastructures that prestructure social life.</p>]]></description>
+      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
+      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513229</guid>
-      <dc:creator>Guilherme Wood</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
+      <dc:creator>Anna Schjøtt</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -50,12 +50,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
-      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
+      <title>Protecting minds in predictive societies: The limits of neurorights</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513229</link>
+      <description><![CDATA[<p>Neurotechnological developments and the growing use of wearable and behavioral sensing systems have prompted calls for new ethical safeguards, most prominently in the form of “neurorights.” These proposals seek to protect mental privacy, agency, identity, equality, and freedom from algorithmic bias by extending individual rights into the domain of neural data and neurotechnology. This article argues that, while normatively compelling, neurorights are conceptually misaligned with important forms of power in contemporary datafied societies. They primarily address harms to identifiable individuals, whereas population-level inference, normalization, and anticipatory governance increasingly reshape environments and futures without crossing individual boundaries. Drawing on conceptions of privacy as a collective and public good, the paper develops the idea of a reversed economy of damage: individual consent may generate limited immediate costs for consenting subjects while contributing to disproportionate and deferred collective harms. Dual-use dynamics deepen this problem by detaching predictive capacities from their original consent relations. Using sociotechnical pathways in workplace monitoring, education, and neurorehabilitation, the paper shows how accurate and nondiscriminatory predictive systems may nevertheless produce consequential social and cultural transformations once institutions reorganize around their outputs. The Recovery–Discovery Framework is used to identify such cross-level misalignments and to distinguish reasonable individual inferences from the legitimacy of the infrastructures built around them. The article concludes that governing neurotechnological societies requires complementing individual protection with collective oversight of the epistemic infrastructures that prestructure social life.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
-      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513229</guid>
+      <dc:creator>Guilherme Wood</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -97,6 +97,179 @@
       <category domain="source_id">jin</category>
       <category>information-technology</category>
       <category>journal</category>
+    </item>
+    <item>
+      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
+      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
+      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
+      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
+      <dc:creator>Stephen Macdonald</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
+      <dc:creator>Rishpal Singh Sidhu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Development and validation of a multidimensional AI literacy scale for higher education students: A mixed-method study</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261425235</link>
+      <description><![CDATA[<p>This study developed and validated a comprehensive AI literacy scale for higher education students through a mixed-methods approach. The development process integrated literature review, expert interviews, and BERTopic modeling analysis. Following content validity assessment and pilot testing, the scale was validated with a sample of 400 students. Factor analyses supported a 17-item, four-dimensional structure comprising AI Fundamental Knowledge, AI Impact Assessment, AI Performance Evaluation, and AI Practical Application. The scale demonstrated adequate internal consistency and configural and metric invariance across academic disciplines. Group differences were observed according to academic major, AI course experience, and academic level. Structural equation modeling indicated that AI literacy is positively associated with academic self-efficacy, which is in turn related to multi-item measured creativity and students’ GPA. Mediation analysis indicated that academic self-efficacy mediated the association between AI literacy and creativity, while the indirect association between AI literacy and academic achievement via this pathway was offset by the negative link between creativity and GPA. However, the generalizability of these findings may be constrained by the specific cultural context and sample characteristics.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261425235</guid>
+      <dc:creator>Keun Young Kang, Ji-Hong Park</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Google Scholar in Systematic Reviews</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261445270</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
+      <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Predicting the technological impact of papers: Exploring optimal models and most important features</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241261056</link>
+      <description><![CDATA[<p>Patent citations received by a paper are considered one of the most appropriate indicators for quantifying the technological impact of scientific research. In light of the large number of published research outcomes, technology developers need an effective method to identify academic work with potential technological impact and so as to provide scientific theories for the generation of relevant technologies. Focusing on the technical field of artificial intelligence (AI), this study constructs a set of 47 features from seven dimensions and uses feature selection and machine learning models to accurately predict how research papers impact AI technology. The results show that the random forest model is superior to the other tested models in predicting AI patent citations of papers, with citation-related features (such as ‘PaperCitations’ and ‘Background’) playing a vital role in the prediction.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241261056</guid>
+      <dc:creator>Xingyu Gao, Qiang Wu, Yuanyuan Liu</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>The economics of libraries</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241233741</link>
+      <description><![CDATA[<p>The present article describes recent developments related to the study of libraries in the field of economics. In terms of scope, there is considerable variation in economic applications, with research themes ranging from cost–benefit analyses to the impacts of libraries on educational outcomes, for example. In terms of approaches, the vast majority of articles in the field correspond to empirical studies employing library data, although there is some variation in terms of aggregation. In general, a first look at this burgeoning literature divides its main contributions into two broad sets: (1) one focused on the long-term effects of public libraries over economic outcomes and (2) another focused on the use of libraries as naturally occurring laboratories for the test of economic theories. Although there is not a common theme underlying the majority of contributions here surveyed, there are still sizable opportunities for economists – and social scientists, in general – who want to explore the research potential of libraries.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241233741</guid>
+      <dc:creator>Matheus Albergaria</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Cross-domain corpus selection for cold-start context</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241263283</link>
+      <description><![CDATA[<p>Sentiment analysis is a powerful tool for monitoring attitudes towards companies, products or services and identifying specific features that drive positive or negative sentiment. However, collecting labelled data for training sentiment analysis models in a specific domain can be challenging in practical applications. One promising solution to this ‘cold-start’ problem is domain adaptation, which leverages labelled data from a related source domain to train a model for the target domain. A critical yet often neglected aspect in prior research is the measurement of similarity between the source and target domains, a factor that greatly impacts the success of domain adaptation. To fill this gap, we propose a novel measure that combines semantic, syntactic and lexical features to assess corpus-level similarity between two domains. Our experimental results demonstrate that our method achieves high precision (0.91) and recall (0.75), outperforming traditional methods. Moreover, our proposed measure can assist new domain products in selecting the most suitable training data set for their sentiment analysis tasks.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241263283</guid>
+      <dc:creator>Wei-Ching Hsiao, Hei Chia Wang</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Study on the use and perception of Sci-Hub among Korean researchers</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241253824</link>
+      <description><![CDATA[<p>This study analysed the use and perception of Sci-Hub, a representative Black Open Access website, to understand the behaviours of Korean researchers facing limited access to the information required for research activities. Debates on the role and future of Sci-Hub vary widely, raising questions of illegality and morality. While many studies have examined Sci-Hub, few focused on users and their motivations. This study employed a mixed-methods approach, conducting quantitative and qualitative research on Korean researchers to address this gap. The findings reveal that Sci-Hub’s copyright infringement has not discouraged its use. Researchers who prioritise quick access to information over copyright concerns deemed the unsegmented subscription environment and cumbersome, time-consuming library services inadequate, thus justifying Sci-Hub’s use. Researchers are expected to continue utilising Sci-Hub, notwithstanding concerns about illegality, morality and ethics. This study underscores the challenges researchers encounter in obtaining academic information, and advocates for more efficient access options.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241253824</guid>
+      <dc:creator>Jee Young Suh</dc:creator>
+      <category domain="source">Journal of Information Science</category>
+      <category domain="source_id">jis</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
+      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
+      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Integrating technical and business aspects in Software as a Service: Systematic literature review,trends,and research directions</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241287499</link>
+      <description><![CDATA[<p>One of the most salient problems currently confronting Software as a Service (SaaS) realization and scientific research is understanding how to efficiently connect software platforms using SaaS distribution models integrating the business functions. The extant empirical SaaS literature holds research gaps regarding the commercial and technical aspects of SaaS business models. To address these gaps, this article systematically reviews current empirical studies to understand how SaaS integration projects could be more efficiently managed in organizations by integrating technical and business aspects. Among other findings, we discover significant knowledge gaps in the field, mainly regarding the empirical validation of a coherent business strategy regarding the SaaS model and an integrated view of customer-perceived performance concerning SaaS architecture. Based on the analysis and synthesis of the findings, this study provides a framework for SaaS realization, including the principal dimensions to be considered in SaaS provision. Futhermore, a novel conceptual model proposed complements the framework by organizing 14 principal variables affecting SaaS integration on three decision-making levels, i.e., strategic, tactical, and operational. This study theoretically contributes to solidifying the SaaS integration literature by covering the three levels of decision-making and offering actionable insights into business practice and SaaS implementation. Regarding the practical contributions, this research guides managers in managing SaaS projects by emphasizing a holistic approach that incorporates all decision-making levels and perspectives, as well as interconnected technological and business aspects. Lastly, promising future research opportunities have been identified to move SaaS research forward.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241287499</guid>
+      <dc:creator>Andrei Time, Diego A. de J. Pacheco, Sorin Cristian Ionescu</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Using social media small-group communication to promote the marketing skills of art entrepreneurs</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241279176</link>
+      <description><![CDATA[<p>This study examined the impact of social media-supported small-group communication on the marketing skills of art entrepreneurs. The design that was used in this study was quasi-experimental. A total of 271 art entrepreneurs were sampled for the study and grouped into three social media ( n = 90), face-to-face ( n = 90) and control group ( n = 91). A structured questionnaire was used for the collection of data for the study, while data were analysed using multiple analyses of variance. The study showed that small group communication was effective in improving the marketing skills of art entrepreneurs in the areas of social media marketing, content management, data analysis, mobile advertising, design, video marketing, project management, creativity, interpersonal skills, leadership, time management, problem-solving, critical thinking and communication skills. The study also found that small-group communication on social media can be as effective as face-to-face small-group communication. Improving marketing skills also improves business performance in areas such as sales, return on investment, and net profit. Finally, art entrepreneurs in the social media-supported group had higher scores in satisfaction, convenience and quality of communication than their counterparts in face-to-face communication. This study has shown that social media-supported small-group communication is cost-effective in promoting the acquisition of marketing skills among art entrepreneurs.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241279176</guid>
+      <dc:creator>Chukwuemeka Vincent Okpara, Siti Sarah Maidin, Nabaz Nawzad Abdullah</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Are faculty members capable of finding the needed information? A study of selected universities of Jammu and Kashmir</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286056</link>
+      <description><![CDATA[<p>We all need information and there is so much of it available in both physical and digital media. However, to find the needed information, capability of searching; knowledge of retrieval tools like catalogue; knowledge of Boolean operators, wildcards and truncations; and knowledge to different sources of information like bibliography, encyclopaedia, journals, etc. are equally important. The current study set out to investigate the faculty members’ searching capabilities in four of Jammu &amp; Kashmir&#x27;s top institutions. The study used questionnaire as a tool to gather data from randomly identified population. After applying appropriate statistical techniques, the study revealed that the faculty members are not able to cross the half mark of correct answering for some basic questions posed to them. Eventually, the study suggests to conduct user awareness programmes since these programmes are significantly associated with the correct responses given by the faculty members in the universities studied.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286056</guid>
+      <dc:creator>Abdul Wahid, K. Vijayakumar, Mohammad Ishaq Lone</dc:creator>
+      <category domain="source">Information Development</category>
+      <category domain="source_id">idv</category>
+      <category>information-development</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
+      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
+      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
     </item>
     <item>
       <title>From data to intelligence: 40 years of the Journal of Information Technology (JIT)</title>
@@ -159,32 +332,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
-      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
-      <dc:creator>Stephen Macdonald</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Google Scholar in Systematic Reviews</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261445270</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
-      <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
       <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
@@ -211,18 +358,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Study on the use and perception of Sci-Hub among Korean researchers</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241253824</link>
-      <description><![CDATA[<p>This study analysed the use and perception of Sci-Hub, a representative Black Open Access website, to understand the behaviours of Korean researchers facing limited access to the information required for research activities. Debates on the role and future of Sci-Hub vary widely, raising questions of illegality and morality. While many studies have examined Sci-Hub, few focused on users and their motivations. This study employed a mixed-methods approach, conducting quantitative and qualitative research on Korean researchers to address this gap. The findings reveal that Sci-Hub’s copyright infringement has not discouraged its use. Researchers who prioritise quick access to information over copyright concerns deemed the unsegmented subscription environment and cumbersome, time-consuming library services inadequate, thus justifying Sci-Hub’s use. Researchers are expected to continue utilising Sci-Hub, notwithstanding concerns about illegality, morality and ethics. This study underscores the challenges researchers encounter in obtaining academic information, and advocates for more efficient access options.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241253824</guid>
-      <dc:creator>Jee Young Suh</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Smart library: Reflections on concepts,aspects and technologies</title>
       <link>https://sage.cnpereading.com/doi/10.1177/01655515241260715</link>
       <description><![CDATA[<p>Recent developments in the information ecosystem and the changes of the knowledge organisations have resulted in a growing tendency towards a new generation of libraries. This study intends to reflect the characteristics, necessities and challenges of smart libraries using the documentary research method. In total, 78 research articles from the top 17 databases were reviewed. A total of 128 concepts were identified in different aspects, such as technology ( n = 53), services ( n = 36), people ( n = 19), management ( n = 7), space and place ( n = 9), governance ( n = 2), and moral and legal matters ( n = 2). The characteristics, necessities, reasons, challenges and obstacles of smart libraries are multidimensional, complex and varied. Smart libraries employ various technologies to facilitate the interaction between people and resources and between people and libraries, while also enabling intelligent administration. This work assists researchers, designers and librarians in how to develop and improve smart libraries.</p>]]></description>
@@ -233,43 +368,6 @@
       <category domain="source_id">jis</category>
       <category>information-science</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>Cross-domain corpus selection for cold-start context</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241263283</link>
-      <description><![CDATA[<p>Sentiment analysis is a powerful tool for monitoring attitudes towards companies, products or services and identifying specific features that drive positive or negative sentiment. However, collecting labelled data for training sentiment analysis models in a specific domain can be challenging in practical applications. One promising solution to this ‘cold-start’ problem is domain adaptation, which leverages labelled data from a related source domain to train a model for the target domain. A critical yet often neglected aspect in prior research is the measurement of similarity between the source and target domains, a factor that greatly impacts the success of domain adaptation. To fill this gap, we propose a novel measure that combines semantic, syntactic and lexical features to assess corpus-level similarity between two domains. Our experimental results demonstrate that our method achieves high precision (0.91) and recall (0.75), outperforming traditional methods. Moreover, our proposed measure can assist new domain products in selecting the most suitable training data set for their sentiment analysis tasks.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241263283</guid>
-      <dc:creator>Wei-Ching Hsiao, Hei Chia Wang</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Predicting the technological impact of papers: Exploring optimal models and most important features</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241261056</link>
-      <description><![CDATA[<p>Patent citations received by a paper are considered one of the most appropriate indicators for quantifying the technological impact of scientific research. In light of the large number of published research outcomes, technology developers need an effective method to identify academic work with potential technological impact and so as to provide scientific theories for the generation of relevant technologies. Focusing on the technical field of artificial intelligence (AI), this study constructs a set of 47 features from seven dimensions and uses feature selection and machine learning models to accurately predict how research papers impact AI technology. The results show that the random forest model is superior to the other tested models in predicting AI patent citations of papers, with citation-related features (such as ‘PaperCitations’ and ‘Background’) playing a vital role in the prediction.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241261056</guid>
-      <dc:creator>Xingyu Gao, Qiang Wu, Yuanyuan Liu</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
-      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
-      <dc:creator>Anna Schjøtt</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>Revolutionising information access with quantum computing in the Fifth Industrial Revolution: A systematic literature review</title>
@@ -310,84 +408,12 @@
       <category>journal</category>
     </item>
     <item>
-      <title>The economics of libraries</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241233741</link>
-      <description><![CDATA[<p>The present article describes recent developments related to the study of libraries in the field of economics. In terms of scope, there is considerable variation in economic applications, with research themes ranging from cost–benefit analyses to the impacts of libraries on educational outcomes, for example. In terms of approaches, the vast majority of articles in the field correspond to empirical studies employing library data, although there is some variation in terms of aggregation. In general, a first look at this burgeoning literature divides its main contributions into two broad sets: (1) one focused on the long-term effects of public libraries over economic outcomes and (2) another focused on the use of libraries as naturally occurring laboratories for the test of economic theories. Although there is not a common theme underlying the majority of contributions here surveyed, there are still sizable opportunities for economists – and social scientists, in general – who want to explore the research potential of libraries.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241233741</guid>
-      <dc:creator>Matheus Albergaria</dc:creator>
-      <category domain="source">Journal of Information Science</category>
-      <category domain="source_id">jis</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Are faculty members capable of finding the needed information? A study of selected universities of Jammu and Kashmir</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286056</link>
-      <description><![CDATA[<p>We all need information and there is so much of it available in both physical and digital media. However, to find the needed information, capability of searching; knowledge of retrieval tools like catalogue; knowledge of Boolean operators, wildcards and truncations; and knowledge to different sources of information like bibliography, encyclopaedia, journals, etc. are equally important. The current study set out to investigate the faculty members’ searching capabilities in four of Jammu &amp; Kashmir&#x27;s top institutions. The study used questionnaire as a tool to gather data from randomly identified population. After applying appropriate statistical techniques, the study revealed that the faculty members are not able to cross the half mark of correct answering for some basic questions posed to them. Eventually, the study suggests to conduct user awareness programmes since these programmes are significantly associated with the correct responses given by the faculty members in the universities studied.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286056</guid>
-      <dc:creator>Abdul Wahid, K. Vijayakumar, Mohammad Ishaq Lone</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Determinants of business intelligence systems adoption in Nigerian banks: The role of perceived usefulness and ease of use</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02666669241307024</link>
       <description><![CDATA[<p>Purpose This research explores factors influencing the adoption and sustainability of Business Intelligence Systems (BIS) in commercial banks. It aims to understand how organizational readiness, compatibility, complexity, top management support, and competitive pressure influence perceived ease of use, usefulness, and behavioral intention to adopt BIS. Design/methodology/approach The study utilizes a mixed-method approach. Study 1 employs Partial Least Squares Structural Equation Modeling (PLS-SEM) for quantitative analysis to examine the relationships between factors and adoption outcomes. Study 2 complements this with qualitative interviews to provide deeper insights and interpretations of the quantitative findings. Findings Most hypotheses regarding the factors influencing BIS adoption were supported, highlighting their significance. However, three hypotheses were found to be statistically insignificant, prompting further investigation in Study 2 to elucidate the reasons behind these findings. Originality/value This study contributes a holistic perspective on BIS adoption in commercial banks, considering organizational, technological, and environmental dimensions. It addresses a gap in the literature by offering comprehensive insights that contrast with previous research focused narrowly on specific user groups. The findings enhance understanding of technology-organization-environment dynamics and provide valuable insights for fostering long-term sustainability in BIS adoption strategies.</p>]]></description>
       <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241307024</guid>
       <dc:creator>Labaran Isiaku, Ahmet Adalier</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Factors affecting social technologies driven knowledge sharing among Pakistani university librarians and its impact on library service innovation</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241286824</link>
-      <description><![CDATA[<p>This study explores the factors influencing knowledge sharing (KS) via social technologies (STs) among Pakistani university librarians and its effect on library service innovation. The research employed an expanded version of the theory of planned behavior as its theoretical framework. Data were gathered through a self-administered questionnaire to 281 university librarians of Pakistan using the convenience sampling technique. Descriptive statistics and a multiple linear regression test were used to analyze the collected data. The study found prevalent use of platforms like WhatsApp and Facebook. All nine hypotheses suggesting positive correlations among factors were supported. Key factors found to be shaping librarians’ KS behavior include trust, attitude, enjoyment in helping others, perceived behavioral control, and subjective norms. Additionally, individual behavior intention, perceived reciprocal benefits, and management support were also found to be crucial in fostering KS. On the whole, the study showed a positive impact in knowledge sharing through social platforms on library service innovation. This study will be useful for librarians around the world by providing evidence-based strategies and insights into fostering effective knowledge sharing through social technologies, which can lead to enhanced library services and innovation in diverse library settings globally.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241286824</guid>
-      <dc:creator>Masroor Ahmed Soomro, Muhammad Arif, Muhammad Asim</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Integrating technical and business aspects in Software as a Service: Systematic literature review,trends,and research directions</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241287499</link>
-      <description><![CDATA[<p>One of the most salient problems currently confronting Software as a Service (SaaS) realization and scientific research is understanding how to efficiently connect software platforms using SaaS distribution models integrating the business functions. The extant empirical SaaS literature holds research gaps regarding the commercial and technical aspects of SaaS business models. To address these gaps, this article systematically reviews current empirical studies to understand how SaaS integration projects could be more efficiently managed in organizations by integrating technical and business aspects. Among other findings, we discover significant knowledge gaps in the field, mainly regarding the empirical validation of a coherent business strategy regarding the SaaS model and an integrated view of customer-perceived performance concerning SaaS architecture. Based on the analysis and synthesis of the findings, this study provides a framework for SaaS realization, including the principal dimensions to be considered in SaaS provision. Futhermore, a novel conceptual model proposed complements the framework by organizing 14 principal variables affecting SaaS integration on three decision-making levels, i.e., strategic, tactical, and operational. This study theoretically contributes to solidifying the SaaS integration literature by covering the three levels of decision-making and offering actionable insights into business practice and SaaS implementation. Regarding the practical contributions, this research guides managers in managing SaaS projects by emphasizing a holistic approach that incorporates all decision-making levels and perspectives, as well as interconnected technological and business aspects. Lastly, promising future research opportunities have been identified to move SaaS research forward.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241287499</guid>
-      <dc:creator>Andrei Time, Diego A. de J. Pacheco, Sorin Cristian Ionescu</dc:creator>
-      <category domain="source">Information Development</category>
-      <category domain="source_id">idv</category>
-      <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
-      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
-      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Using social media small-group communication to promote the marketing skills of art entrepreneurs</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02666669241279176</link>
-      <description><![CDATA[<p>This study examined the impact of social media-supported small-group communication on the marketing skills of art entrepreneurs. The design that was used in this study was quasi-experimental. A total of 271 art entrepreneurs were sampled for the study and grouped into three social media ( n = 90), face-to-face ( n = 90) and control group ( n = 91). A structured questionnaire was used for the collection of data for the study, while data were analysed using multiple analyses of variance. The study showed that small group communication was effective in improving the marketing skills of art entrepreneurs in the areas of social media marketing, content management, data analysis, mobile advertising, design, video marketing, project management, creativity, interpersonal skills, leadership, time management, problem-solving, critical thinking and communication skills. The study also found that small-group communication on social media can be as effective as face-to-face small-group communication. Improving marketing skills also improves business performance in areas such as sales, return on investment, and net profit. Finally, art entrepreneurs in the social media-supported group had higher scores in satisfaction, convenience and quality of communication than their counterparts in face-to-face communication. This study has shown that social media-supported small-group communication is cost-effective in promoting the acquisition of marketing skills among art entrepreneurs.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02666669241279176</guid>
-      <dc:creator>Chukwuemeka Vincent Okpara, Siti Sarah Maidin, Nabaz Nawzad Abdullah</dc:creator>
       <category domain="source">Information Development</category>
       <category domain="source_id">idv</category>
       <category>information-development</category>
@@ -464,19 +490,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
       <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
-      <dc:creator>Rishpal Singh Sidhu</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
@@ -1250,18 +1263,6 @@
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261452185</guid>
       <dc:creator>Supriya Krishnan</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Charting the way upward: Collaborative research on navigating Generative AI in higher education</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261435734</link>
-      <description><![CDATA[<p>This paper provides an overview of the findings from the Ithaka S+R-led collaborative research project “Making AI Generative for Higher Education,” and the findings specific to Stony Brook University, one of the collaborators in this project. Collaborators interviewed instructors and researchers at universities across the United States and Canada, asking them how they were using AI in teaching and research, as well as the associated challenges they were facing. Usage levels and perceptions of AI varied widely across interviewees, with most usage limited and experimental as instructors and researchers continue to identify the most productive long-term ways to integrate AI into their work. Our study also shed light on instructor and research support needs in relation to AI, with training opportunities, chances to learn from peers, secure access, and computational infrastructure among the common demands. This paper summarizes the presentation given by the authors at the NISO Plus conference in February 2025.</p>]]></description>
-      <pubDate>Fri, 01 May 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261435734</guid>
-      <dc:creator>Claire Baytas, John Fitzgerald, Mona Ramonetti</dc:creator>
       <category domain="source">Information Services and Use</category>
       <category domain="source_id">isu</category>
       <category>information-science</category>

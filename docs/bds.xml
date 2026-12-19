@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 19 Dec 2026 04:52:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:49:38 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -37,6 +37,19 @@
       <category>open-access</category>
     </item>
     <item>
+      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
+      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
+      <dc:creator>Anna Schjøtt</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
       <title>Protecting minds in predictive societies: The limits of neurorights</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261513229</link>
       <description><![CDATA[<p>Neurotechnological developments and the growing use of wearable and behavioral sensing systems have prompted calls for new ethical safeguards, most prominently in the form of “neurorights.” These proposals seek to protect mental privacy, agency, identity, equality, and freedom from algorithmic bias by extending individual rights into the domain of neural data and neurotechnology. This article argues that, while normatively compelling, neurorights are conceptually misaligned with important forms of power in contemporary datafied societies. They primarily address harms to identifiable individuals, whereas population-level inference, normalization, and anticipatory governance increasingly reshape environments and futures without crossing individual boundaries. Drawing on conceptions of privacy as a collective and public good, the paper develops the idea of a reversed economy of damage: individual consent may generate limited immediate costs for consenting subjects while contributing to disproportionate and deferred collective harms. Dual-use dynamics deepen this problem by detaching predictive capacities from their original consent relations. Using sociotechnical pathways in workplace monitoring, education, and neurorehabilitation, the paper shows how accurate and nondiscriminatory predictive systems may nevertheless produce consequential social and cultural transformations once institutions reorganize around their outputs. The Recovery–Discovery Framework is used to identify such cross-level misalignments and to distinguish reasonable individual inferences from the legitimacy of the infrastructures built around them. The article concludes that governing neurotechnological societies requires complementing individual protection with collective oversight of the epistemic infrastructures that prestructure social life.</p>]]></description>
@@ -56,19 +69,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
       <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
-      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
-      <dc:creator>Anna Schjøtt</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
