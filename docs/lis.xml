@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 18 Dec 2026 21:49:37 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 04:52:07 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -24,12 +24,25 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Effects of free membership on borrowing behavior in public libraries: An economic perspective through the case of the Library at the Cité des sciences et de l’industrie in Paris</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261431343</link>
-      <description><![CDATA[<p>Although there is an international movement in favor of free public library services, little research has focused on the economic determinants of user behavior. We examine these determinants through the effect of free access on borrowing. To this end, we analyze the case of the Library at the Cité des sciences et de l’industrie (LSI)—a major French public center for scientific, technical, and industrial culture established in Paris in the 1980s. In 2023, the LSI made its borrowing Pass free for everyone. We examine the effects of this change on users from an economic perspective. Using quantitative data about members and the documents they borrowed between 2022 and 2024, we show that the switch to free membership is correlated with a change in the composition of the library’s members and their borrowing behavior. We interpret this in terms of a substitution effect, a compliance effect and a simplification effect.</p>]]></description>
+      <title>Google Scholar in Systematic Reviews</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261445270</link>
+      <description><![CDATA[]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261431343</guid>
-      <dc:creator>Olivia Guillon, Delphine David</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
+      <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
+      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
+      <dc:creator>Özlem Tok</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
@@ -43,6 +56,19 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261438480</guid>
       <dc:creator>Maha Mahmoud Nagy, Ahmed Shehata, Amr Hassan Fatouh</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Effects of free membership on borrowing behavior in public libraries: An economic perspective through the case of the Library at the Cité des sciences et de l’industrie in Paris</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261431343</link>
+      <description><![CDATA[<p>Although there is an international movement in favor of free public library services, little research has focused on the economic determinants of user behavior. We examine these determinants through the effect of free access on borrowing. To this end, we analyze the case of the Library at the Cité des sciences et de l’industrie (LSI)—a major French public center for scientific, technical, and industrial culture established in Paris in the 1980s. In 2023, the LSI made its borrowing Pass free for everyone. We examine the effects of this change on users from an economic perspective. Using quantitative data about members and the documents they borrowed between 2022 and 2024, we show that the switch to free membership is correlated with a change in the composition of the library’s members and their borrowing behavior. We interpret this in terms of a substitution effect, a compliance effect and a simplification effect.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261431343</guid>
+      <dc:creator>Olivia Guillon, Delphine David</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
@@ -121,32 +147,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
       <dc:creator>Rishpal Singh Sidhu</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
-      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
-      <dc:creator>Özlem Tok</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Google Scholar in Systematic Reviews</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261445270</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
-      <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
