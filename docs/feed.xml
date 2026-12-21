@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:24:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:10:31 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -37,12 +37,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
-      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
+      <title>Protecting minds in predictive societies: The limits of neurorights</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513229</link>
+      <description><![CDATA[<p>Neurotechnological developments and the growing use of wearable and behavioral sensing systems have prompted calls for new ethical safeguards, most prominently in the form of “neurorights.” These proposals seek to protect mental privacy, agency, identity, equality, and freedom from algorithmic bias by extending individual rights into the domain of neural data and neurotechnology. This article argues that, while normatively compelling, neurorights are conceptually misaligned with important forms of power in contemporary datafied societies. They primarily address harms to identifiable individuals, whereas population-level inference, normalization, and anticipatory governance increasingly reshape environments and futures without crossing individual boundaries. Drawing on conceptions of privacy as a collective and public good, the paper develops the idea of a reversed economy of damage: individual consent may generate limited immediate costs for consenting subjects while contributing to disproportionate and deferred collective harms. Dual-use dynamics deepen this problem by detaching predictive capacities from their original consent relations. Using sociotechnical pathways in workplace monitoring, education, and neurorehabilitation, the paper shows how accurate and nondiscriminatory predictive systems may nevertheless produce consequential social and cultural transformations once institutions reorganize around their outputs. The Recovery–Discovery Framework is used to identify such cross-level misalignments and to distinguish reasonable individual inferences from the legitimacy of the infrastructures built around them. The article concludes that governing neurotechnological societies requires complementing individual protection with collective oversight of the epistemic infrastructures that prestructure social life.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
-      <dc:creator>Anna Schjøtt</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513229</guid>
+      <dc:creator>Guilherme Wood</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -50,12 +50,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Protecting minds in predictive societies: The limits of neurorights</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513229</link>
-      <description><![CDATA[<p>Neurotechnological developments and the growing use of wearable and behavioral sensing systems have prompted calls for new ethical safeguards, most prominently in the form of “neurorights.” These proposals seek to protect mental privacy, agency, identity, equality, and freedom from algorithmic bias by extending individual rights into the domain of neural data and neurotechnology. This article argues that, while normatively compelling, neurorights are conceptually misaligned with important forms of power in contemporary datafied societies. They primarily address harms to identifiable individuals, whereas population-level inference, normalization, and anticipatory governance increasingly reshape environments and futures without crossing individual boundaries. Drawing on conceptions of privacy as a collective and public good, the paper develops the idea of a reversed economy of damage: individual consent may generate limited immediate costs for consenting subjects while contributing to disproportionate and deferred collective harms. Dual-use dynamics deepen this problem by detaching predictive capacities from their original consent relations. Using sociotechnical pathways in workplace monitoring, education, and neurorehabilitation, the paper shows how accurate and nondiscriminatory predictive systems may nevertheless produce consequential social and cultural transformations once institutions reorganize around their outputs. The Recovery–Discovery Framework is used to identify such cross-level misalignments and to distinguish reasonable individual inferences from the legitimacy of the infrastructures built around them. The article concludes that governing neurotechnological societies requires complementing individual protection with collective oversight of the epistemic infrastructures that prestructure social life.</p>]]></description>
+      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
+      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513229</guid>
-      <dc:creator>Guilherme Wood</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
+      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -87,18 +87,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
-      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
-      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>From data to intelligence: 40 years of the Journal of Information Technology (JIT)</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02683962261513373</link>
       <description><![CDATA[<p>The editors are delighted to celebrate 40 years of the Journal of Information Technology (JIT). In 1986, JIT’s first issue featured founding editor Frank Land’s “A Message” and Igor Aleksander’s “Information Technology and the Management of Change.” Both framed information technology (IT) as a socio-technical force reshaping management, organizations and work, rather than as a purely technical apparatus, thereby establishing JIT’s enduring mission. Four decades later, we reflect on how successive waves of IT have shaped the journal’s trajectory under former Editors-in-Chief Leslie Willcocks (1988–2024) and Chris Sauer (1999–2023), and current Editors-in-Chief Wendy L. Currie (2024–), Jan Marco Leimeister (2024–) and Daniel Schlagwein (2020–). Using a structured keyword and regular-expression protocol applied to titles and abstracts across the complete JIT archive, this article identifies a wave-matched corpus. Publications are mapped across six technology waves and seven recurring scholarly themes. Rather than presenting JIT’s history as a simple chronology of emerging technologies, the analysis demonstrates how enduring information systems (IS) concerns have been articulated through changing technological regimes. The findings reveal both change and continuity: although research emphases have shifted across successive waves, infrastructure and technology-enabled intelligence remain persistent features of the IS field and JIT. Recent interest in artificial intelligence therefore appears less an entirely new topic than the latest expression of a longstanding scholarly concern. The article concludes by considering what this trajectory implies for an emerging, convergence-oriented wave of IS research in which AI, autonomous systems, digital infrastructures, and governance concerns increasingly intersect.</p>]]></description>
@@ -111,24 +99,88 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Study on the use and perception of Sci-Hub among Korean researchers</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241253824</link>
-      <description><![CDATA[<p>This study analysed the use and perception of Sci-Hub, a representative Black Open Access website, to understand the behaviours of Korean researchers facing limited access to the information required for research activities. Debates on the role and future of Sci-Hub vary widely, raising questions of illegality and morality. While many studies have examined Sci-Hub, few focused on users and their motivations. This study employed a mixed-methods approach, conducting quantitative and qualitative research on Korean researchers to address this gap. The findings reveal that Sci-Hub’s copyright infringement has not discouraged its use. Researchers who prioritise quick access to information over copyright concerns deemed the unsegmented subscription environment and cumbersome, time-consuming library services inadequate, thus justifying Sci-Hub’s use. Researchers are expected to continue utilising Sci-Hub, notwithstanding concerns about illegality, morality and ethics. This study underscores the challenges researchers encounter in obtaining academic information, and advocates for more efficient access options.</p>]]></description>
+      <title>Beyond the digital transformation? Towards a meta- concept for managing the digital change of companies</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261447507</link>
+      <description><![CDATA[<p>In order to tap the potential of digital technologies, two main concepts have been developed in IS Research: the currently much-discussed concept of ‘digital transformation’ and the concept of ‘IS/IT-organizational transformation’, which was developed many years ago. Both concepts refer to organizations that emerged in the pre-digital age. In addition, there are initial considerations as to what structures ‘digital companies’ have and whether companies from the pre-digital era can or should become digital companies. Until now, all three concepts are unconnected, yet they all address the same question, each within different contexts. This paper proposes a process-oriented meta-concept that relates the three established concepts. We reconstruct the process of digital-driven change in a very successful European media group over a period of 70 years and use the model of punctuated equilibrium as a theoretical lens. Rather than synthesizing the concepts into a unified new theory, our concept describes the alternation between relatively stable and open phases of a company in the context of the availability of new digital technologies, thereby providing an explanation of when and why each concept becomes salient. It also describes when an open phase starts and comes to closure. All three concepts, which were previously unconnected, can be positioned in this concept. In this way, we achieve significant progress in conceptual clarity and show in which context each of the three concepts is relevant. For practitioners, our integrative approach provides guidance for selecting and sequencing concepts in the specific situation of a company.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241253824</guid>
-      <dc:creator>Jee Young Suh</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
+      <dc:creator>Thomas Hess, Angela Graf</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
+      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
+      <dc:creator>Stephen Macdonald</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
+      <dc:creator>Rishpal Singh Sidhu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
+      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
+      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
+      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
+      <dc:creator>Özlem Tok</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Predicting the technological impact of papers: Exploring optimal models and most important features</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241261056</link>
+      <description><![CDATA[<p>Patent citations received by a paper are considered one of the most appropriate indicators for quantifying the technological impact of scientific research. In light of the large number of published research outcomes, technology developers need an effective method to identify academic work with potential technological impact and so as to provide scientific theories for the generation of relevant technologies. Focusing on the technical field of artificial intelligence (AI), this study constructs a set of 47 features from seven dimensions and uses feature selection and machine learning models to accurately predict how research papers impact AI technology. The results show that the random forest model is superior to the other tested models in predicting AI patent citations of papers, with citation-related features (such as ‘PaperCitations’ and ‘Background’) playing a vital role in the prediction.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241261056</guid>
+      <dc:creator>Xingyu Gao, Qiang Wu, Yuanyuan Liu</dc:creator>
       <category domain="source">Journal of Information Science</category>
       <category domain="source_id">jis</category>
       <category>information-science</category>
       <category>journal</category>
     </item>
     <item>
-      <title>Smart library: Reflections on concepts,aspects and technologies</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241260715</link>
-      <description><![CDATA[<p>Recent developments in the information ecosystem and the changes of the knowledge organisations have resulted in a growing tendency towards a new generation of libraries. This study intends to reflect the characteristics, necessities and challenges of smart libraries using the documentary research method. In total, 78 research articles from the top 17 databases were reviewed. A total of 128 concepts were identified in different aspects, such as technology ( n = 53), services ( n = 36), people ( n = 19), management ( n = 7), space and place ( n = 9), governance ( n = 2), and moral and legal matters ( n = 2). The characteristics, necessities, reasons, challenges and obstacles of smart libraries are multidimensional, complex and varied. Smart libraries employ various technologies to facilitate the interaction between people and resources and between people and libraries, while also enabling intelligent administration. This work assists researchers, designers and librarians in how to develop and improve smart libraries.</p>]]></description>
+      <title>The economics of libraries</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241233741</link>
+      <description><![CDATA[<p>The present article describes recent developments related to the study of libraries in the field of economics. In terms of scope, there is considerable variation in economic applications, with research themes ranging from cost–benefit analyses to the impacts of libraries on educational outcomes, for example. In terms of approaches, the vast majority of articles in the field correspond to empirical studies employing library data, although there is some variation in terms of aggregation. In general, a first look at this burgeoning literature divides its main contributions into two broad sets: (1) one focused on the long-term effects of public libraries over economic outcomes and (2) another focused on the use of libraries as naturally occurring laboratories for the test of economic theories. Although there is not a common theme underlying the majority of contributions here surveyed, there are still sizable opportunities for economists – and social scientists, in general – who want to explore the research potential of libraries.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241260715</guid>
-      <dc:creator>Fateme Farkhari, Mehrdad CheshmehSohrabi, Hossein Karshenas</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241233741</guid>
+      <dc:creator>Matheus Albergaria</dc:creator>
       <category domain="source">Journal of Information Science</category>
       <category domain="source_id">jis</category>
       <category>information-science</category>
@@ -147,24 +199,24 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Predicting the technological impact of papers: Exploring optimal models and most important features</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241261056</link>
-      <description><![CDATA[<p>Patent citations received by a paper are considered one of the most appropriate indicators for quantifying the technological impact of scientific research. In light of the large number of published research outcomes, technology developers need an effective method to identify academic work with potential technological impact and so as to provide scientific theories for the generation of relevant technologies. Focusing on the technical field of artificial intelligence (AI), this study constructs a set of 47 features from seven dimensions and uses feature selection and machine learning models to accurately predict how research papers impact AI technology. The results show that the random forest model is superior to the other tested models in predicting AI patent citations of papers, with citation-related features (such as ‘PaperCitations’ and ‘Background’) playing a vital role in the prediction.</p>]]></description>
+      <title>Study on the use and perception of Sci-Hub among Korean researchers</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241253824</link>
+      <description><![CDATA[<p>This study analysed the use and perception of Sci-Hub, a representative Black Open Access website, to understand the behaviours of Korean researchers facing limited access to the information required for research activities. Debates on the role and future of Sci-Hub vary widely, raising questions of illegality and morality. While many studies have examined Sci-Hub, few focused on users and their motivations. This study employed a mixed-methods approach, conducting quantitative and qualitative research on Korean researchers to address this gap. The findings reveal that Sci-Hub’s copyright infringement has not discouraged its use. Researchers who prioritise quick access to information over copyright concerns deemed the unsegmented subscription environment and cumbersome, time-consuming library services inadequate, thus justifying Sci-Hub’s use. Researchers are expected to continue utilising Sci-Hub, notwithstanding concerns about illegality, morality and ethics. This study underscores the challenges researchers encounter in obtaining academic information, and advocates for more efficient access options.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241261056</guid>
-      <dc:creator>Xingyu Gao, Qiang Wu, Yuanyuan Liu</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241253824</guid>
+      <dc:creator>Jee Young Suh</dc:creator>
       <category domain="source">Journal of Information Science</category>
       <category domain="source_id">jis</category>
       <category>information-science</category>
       <category>journal</category>
     </item>
     <item>
-      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
-      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
+      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
+      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
-      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
+      <dc:creator>Anna Schjøtt</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -172,12 +224,24 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>The economics of libraries</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/01655515241233741</link>
-      <description><![CDATA[<p>The present article describes recent developments related to the study of libraries in the field of economics. In terms of scope, there is considerable variation in economic applications, with research themes ranging from cost–benefit analyses to the impacts of libraries on educational outcomes, for example. In terms of approaches, the vast majority of articles in the field correspond to empirical studies employing library data, although there is some variation in terms of aggregation. In general, a first look at this burgeoning literature divides its main contributions into two broad sets: (1) one focused on the long-term effects of public libraries over economic outcomes and (2) another focused on the use of libraries as naturally occurring laboratories for the test of economic theories. Although there is not a common theme underlying the majority of contributions here surveyed, there are still sizable opportunities for economists – and social scientists, in general – who want to explore the research potential of libraries.</p>]]></description>
+      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
+      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241233741</guid>
-      <dc:creator>Matheus Albergaria</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
+      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Smart library: Reflections on concepts,aspects and technologies</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/01655515241260715</link>
+      <description><![CDATA[<p>Recent developments in the information ecosystem and the changes of the knowledge organisations have resulted in a growing tendency towards a new generation of libraries. This study intends to reflect the characteristics, necessities and challenges of smart libraries using the documentary research method. In total, 78 research articles from the top 17 databases were reviewed. A total of 128 concepts were identified in different aspects, such as technology ( n = 53), services ( n = 36), people ( n = 19), management ( n = 7), space and place ( n = 9), governance ( n = 2), and moral and legal matters ( n = 2). The characteristics, necessities, reasons, challenges and obstacles of smart libraries are multidimensional, complex and varied. Smart libraries employ various technologies to facilitate the interaction between people and resources and between people and libraries, while also enabling intelligent administration. This work assists researchers, designers and librarians in how to develop and improve smart libraries.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/01655515241260715</guid>
+      <dc:creator>Fateme Farkhari, Mehrdad CheshmehSohrabi, Hossein Karshenas</dc:creator>
       <category domain="source">Journal of Information Science</category>
       <category domain="source_id">jis</category>
       <category>information-science</category>
@@ -232,19 +296,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
-      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
-      <dc:creator>Stephen Macdonald</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Effects of free membership on borrowing behavior in public libraries: An economic perspective through the case of the Library at the Cité des sciences et de l’industrie in Paris</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006261431343</link>
       <description><![CDATA[<p>Although there is an international movement in favor of free public library services, little research has focused on the economic determinants of user behavior. We examine these determinants through the effect of free access on borrowing. To this end, we analyze the case of the Library at the Cité des sciences et de l’industrie (LSI)—a major French public center for scientific, technical, and industrial culture established in Paris in the 1980s. In 2023, the LSI made its borrowing Pass free for everyone. We examine the effects of this change on users from an economic perspective. Using quantitative data about members and the documents they borrowed between 2022 and 2024, we show that the switch to free membership is correlated with a change in the composition of the library’s members and their borrowing behavior. We interpret this in terms of a substitution effect, a compliance effect and a simplification effect.</p>]]></description>
@@ -281,18 +332,6 @@
       <category domain="source_id">lis</category>
       <category>librarianship</category>
       <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Beyond the digital transformation? Towards a meta- concept for managing the digital change of companies</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261447507</link>
-      <description><![CDATA[<p>In order to tap the potential of digital technologies, two main concepts have been developed in IS Research: the currently much-discussed concept of ‘digital transformation’ and the concept of ‘IS/IT-organizational transformation’, which was developed many years ago. Both concepts refer to organizations that emerged in the pre-digital age. In addition, there are initial considerations as to what structures ‘digital companies’ have and whether companies from the pre-digital era can or should become digital companies. Until now, all three concepts are unconnected, yet they all address the same question, each within different contexts. This paper proposes a process-oriented meta-concept that relates the three established concepts. We reconstruct the process of digital-driven change in a very successful European media group over a period of 70 years and use the model of punctuated equilibrium as a theoretical lens. Rather than synthesizing the concepts into a unified new theory, our concept describes the alternation between relatively stable and open phases of a company in the context of the availability of new digital technologies, thereby providing an explanation of when and why each concept becomes salient. It also describes when an open phase starts and comes to closure. All three concepts, which were previously unconnected, can be positioned in this concept. In this way, we achieve significant progress in conceptual clarity and show in which context each of the three concepts is relevant. For practitioners, our integrative approach provides guidance for selecting and sequencing concepts in the specific situation of a company.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
-      <dc:creator>Thomas Hess, Angela Graf</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
       <category>journal</category>
     </item>
     <item>
@@ -340,45 +379,6 @@
       <dc:creator>Yusuf Ayodeji Ajani, Farouq Olakunle Malik, Sadiya Abubakar</dc:creator>
       <category domain="source">Information Services and Use</category>
       <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
-      <dc:creator>Rishpal Singh Sidhu</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
-      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
-      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
-      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
-      <dc:creator>Özlem Tok</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
       <category>information-science</category>
       <category>journal</category>
     </item>

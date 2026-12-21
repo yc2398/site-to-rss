@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 20 Dec 2026 21:24:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 05:10:31 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -17,45 +17,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
       <dc:creator>Stephen Macdonald</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Effects of free membership on borrowing behavior in public libraries: An economic perspective through the case of the Library at the Cité des sciences et de l’industrie in Paris</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261431343</link>
-      <description><![CDATA[<p>Although there is an international movement in favor of free public library services, little research has focused on the economic determinants of user behavior. We examine these determinants through the effect of free access on borrowing. To this end, we analyze the case of the Library at the Cité des sciences et de l’industrie (LSI)—a major French public center for scientific, technical, and industrial culture established in Paris in the 1980s. In 2023, the LSI made its borrowing Pass free for everyone. We examine the effects of this change on users from an economic perspective. Using quantitative data about members and the documents they borrowed between 2022 and 2024, we show that the switch to free membership is correlated with a change in the composition of the library’s members and their borrowing behavior. We interpret this in terms of a substitution effect, a compliance effect and a simplification effect.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261431343</guid>
-      <dc:creator>Olivia Guillon, Delphine David</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Multi-criteria decision model for AI readiness in academic libraries</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
-      <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261430944</guid>
-      <dc:creator>Marek Deja, Małgorzata Kisilowska-Szurmińska</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>An analytical study of creative aging within the Egyptian Public Libraries Network</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261438480</link>
-      <description><![CDATA[<p>The purpose of this study is to document the status of creative aging programs being implemented at the present time by libraries located throughout Egypt’s public library system through use of a quantitative methodology (descriptive-analytic) and an on-line questionnaire as the primary means of collecting data from library managers and information specialists working in 30 branch locations. Of 237 questionnaires distributed, 144 returned valid surveys, representing 60.75% of the target sample size. SPSS statistical software was used for analysis of the collected data. Results indicated that the library managers and information specialists in the study are very familiar with the concepts and goals of creative aging programs. In addition, they collectively rated the programs with an average level of success of 88.9%, which demonstrates a strong support of the creative aging programs. However, the study also found a need for professional training (52.8%), specifically in relation to providing service to senior citizens, and designing and implementing creative aging programs. Recommendations made by the study include: improving the continuing education and professional development opportunities available to library staff so they may be able to provide high-quality creative aging programs that are responsive to the needs of older adults and help to utilize their life experiences; increasing funding to allow for the continuation and expansion of creative aging programs across the Egyptian Public Library System.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261438480</guid>
-      <dc:creator>Maha Mahmoud Nagy, Ahmed Shehata, Amr Hassan Fatouh</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
@@ -95,6 +56,45 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
       <dc:creator>Özlem Tok</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Effects of free membership on borrowing behavior in public libraries: An economic perspective through the case of the Library at the Cité des sciences et de l’industrie in Paris</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261431343</link>
+      <description><![CDATA[<p>Although there is an international movement in favor of free public library services, little research has focused on the economic determinants of user behavior. We examine these determinants through the effect of free access on borrowing. To this end, we analyze the case of the Library at the Cité des sciences et de l’industrie (LSI)—a major French public center for scientific, technical, and industrial culture established in Paris in the 1980s. In 2023, the LSI made its borrowing Pass free for everyone. We examine the effects of this change on users from an economic perspective. Using quantitative data about members and the documents they borrowed between 2022 and 2024, we show that the switch to free membership is correlated with a change in the composition of the library’s members and their borrowing behavior. We interpret this in terms of a substitution effect, a compliance effect and a simplification effect.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261431343</guid>
+      <dc:creator>Olivia Guillon, Delphine David</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Multi-criteria decision model for AI readiness in academic libraries</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
+      <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261430944</guid>
+      <dc:creator>Marek Deja, Małgorzata Kisilowska-Szurmińska</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>An analytical study of creative aging within the Egyptian Public Libraries Network</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261438480</link>
+      <description><![CDATA[<p>The purpose of this study is to document the status of creative aging programs being implemented at the present time by libraries located throughout Egypt’s public library system through use of a quantitative methodology (descriptive-analytic) and an on-line questionnaire as the primary means of collecting data from library managers and information specialists working in 30 branch locations. Of 237 questionnaires distributed, 144 returned valid surveys, representing 60.75% of the target sample size. SPSS statistical software was used for analysis of the collected data. Results indicated that the library managers and information specialists in the study are very familiar with the concepts and goals of creative aging programs. In addition, they collectively rated the programs with an average level of success of 88.9%, which demonstrates a strong support of the creative aging programs. However, the study also found a need for professional training (52.8%), specifically in relation to providing service to senior citizens, and designing and implementing creative aging programs. Recommendations made by the study include: improving the continuing education and professional development opportunities available to library staff so they may be able to provide high-quality creative aging programs that are responsive to the needs of older adults and help to utilize their life experiences; increasing funding to allow for the continuation and expansion of creative aging programs across the Egyptian Public Library System.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261438480</guid>
+      <dc:creator>Maha Mahmoud Nagy, Ahmed Shehata, Amr Hassan Fatouh</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
