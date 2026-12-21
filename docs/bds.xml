@@ -5,18 +5,18 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 05:10:31 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 14:52:26 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/bds.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
-      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
+      <title>Deliberative governance for health data infrastructures</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506978</link>
+      <description><![CDATA[<p>Health data infrastructures are increasingly central to contemporary research and innovation, enabling the reuse, sharing, and linkage of diverse forms of health-related data across institutional and national boundaries. While existing governance approaches emphasize coordination and regulatory compliance, they provide more limited insight into how actors navigate normative disagreement, justify competing claims, and develop legitimate and adaptable arrangements in complex, data-intensive environments. This paper argues that deliberation constitutes a critical yet underexplored dimension of governance in health data infrastructures. Drawing on three complementary strands of deliberative theory—reflective equilibrium, communicative action, and deliberative democracy—the paper develops a conceptual framework of deliberative governance. The framework conceptualizes deliberation as a mechanism operating across four analytical dimensions: governance context, deliberative factors, functions, and outcomes. It specifies how interactions are shaped by actors’ attitudes, convictions, and capacities, where deliberation can explicate differences and assumptions, examine and navigate disagreement, and translate exchanges into governance arrangements. The paper demonstrates how this framework addresses three core governance challenges: purposeful collaboration, responsible data use, and meaningful participation. It shows that deliberation supports the development of overlapping consensus and provisional, revisable governance arrangements, enabling coordination without requiring full agreement. By integrating normative theory with governance practice, the paper contributes a framework for analyzing and designing governance in complex sociotechnical systems.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
-      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506978</guid>
+      <dc:creator>Sam HA Muller, Ghislaine JMW van Thiel, Johannes JM van Delden</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -24,12 +24,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
-      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
+      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
-      <dc:creator>Özgün Erdener Topak</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
+      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -56,6 +56,32 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
       <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
+      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
+      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
+      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
+      <dc:creator>Özgün Erdener Topak</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -95,19 +121,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261498679</guid>
       <dc:creator>Kjetil Rommetveit</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
-      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
-      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
