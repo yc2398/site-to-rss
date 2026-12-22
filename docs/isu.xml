@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Mon, 21 Dec 2026 14:52:26 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 00:21:07 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -101,18 +101,6 @@
       <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261443981</guid>
       <dc:creator>Bolaji David Oladokun, Charity Ezinne Maxwell, Lawal Umar</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Longitudinal effects of ethical AI pedagogy on AI literacy,moral competence,and educational equity in Indian higher education: A three-year mixed-methods study with implications for academic libraries (NEP 2020 alignment)</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261452185</link>
-      <description><![CDATA[<p>This three-year mixed-methods study in 12 information-rich Indian higher education institutions (HEIs) examined an ethical AI pedagogy blending AI literacy, ethics, and offline access. Based on UNESCO’s AI Competency Frameworks for students and teachers which stress human-centred thinking, AI ethics, and system design the model advances information literacy by fostering critical AI evaluation in education and libraries. Using a quasi-experimental design (intervention n = 600; control n = 568), plus journals, focus groups, and analytics, it engaged 1168 students, faculty, and administrators. Intervention participants gained superior AI literacy (78.9%, d = 0.80), ethical awareness (76%, d = 0.90), creativity, and collaboration. Results were equitable across genders and non-technical students, aligning with NEP 2020s interdisciplinarity and equity aims. Qualitative data revealed enhanced moral agency and fairness-by-design habits. Yet rural sites faced anxiety, low readiness, and infrastructure issues, widening urban-rural gaps in AI literacy (85.2% vs 69.2%) and ethics (85% vs 62%). Following ICMR, Helsinki, and DPDP guidelines, the study urges combined technical-ethical training and institutional support, offering a scalable Global South framework with tools and policies for critical AI literacy in information services.</p>]]></description>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261452185</guid>
-      <dc:creator>Supriya Krishnan</dc:creator>
       <category domain="source">Information Services and Use</category>
       <category domain="source_id">isu</category>
       <category>information-science</category>
