@@ -5,44 +5,18 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 13:31:54 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 22:47:00 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/bds.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
-      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
+      <title>Deliberative governance for health data infrastructures</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506978</link>
+      <description><![CDATA[<p>Health data infrastructures are increasingly central to contemporary research and innovation, enabling the reuse, sharing, and linkage of diverse forms of health-related data across institutional and national boundaries. While existing governance approaches emphasize coordination and regulatory compliance, they provide more limited insight into how actors navigate normative disagreement, justify competing claims, and develop legitimate and adaptable arrangements in complex, data-intensive environments. This paper argues that deliberation constitutes a critical yet underexplored dimension of governance in health data infrastructures. Drawing on three complementary strands of deliberative theory—reflective equilibrium, communicative action, and deliberative democracy—the paper develops a conceptual framework of deliberative governance. The framework conceptualizes deliberation as a mechanism operating across four analytical dimensions: governance context, deliberative factors, functions, and outcomes. It specifies how interactions are shaped by actors’ attitudes, convictions, and capacities, where deliberation can explicate differences and assumptions, examine and navigate disagreement, and translate exchanges into governance arrangements. The paper demonstrates how this framework addresses three core governance challenges: purposeful collaboration, responsible data use, and meaningful participation. It shows that deliberation supports the development of overlapping consensus and provisional, revisable governance arrangements, enabling coordination without requiring full agreement. By integrating normative theory with governance practice, the paper contributes a framework for analyzing and designing governance in complex sociotechnical systems.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
-      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
-      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
-      <dc:creator>Özgün Erdener Topak</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
-      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
-      <dc:creator>Anna Schjøtt</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506978</guid>
+      <dc:creator>Sam HA Muller, Ghislaine JMW van Thiel, Johannes JM van Delden</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -63,12 +37,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Deliberative governance for health data infrastructures</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506978</link>
-      <description><![CDATA[<p>Health data infrastructures are increasingly central to contemporary research and innovation, enabling the reuse, sharing, and linkage of diverse forms of health-related data across institutional and national boundaries. While existing governance approaches emphasize coordination and regulatory compliance, they provide more limited insight into how actors navigate normative disagreement, justify competing claims, and develop legitimate and adaptable arrangements in complex, data-intensive environments. This paper argues that deliberation constitutes a critical yet underexplored dimension of governance in health data infrastructures. Drawing on three complementary strands of deliberative theory—reflective equilibrium, communicative action, and deliberative democracy—the paper develops a conceptual framework of deliberative governance. The framework conceptualizes deliberation as a mechanism operating across four analytical dimensions: governance context, deliberative factors, functions, and outcomes. It specifies how interactions are shaped by actors’ attitudes, convictions, and capacities, where deliberation can explicate differences and assumptions, examine and navigate disagreement, and translate exchanges into governance arrangements. The paper demonstrates how this framework addresses three core governance challenges: purposeful collaboration, responsible data use, and meaningful participation. It shows that deliberation supports the development of overlapping consensus and provisional, revisable governance arrangements, enabling coordination without requiring full agreement. By integrating normative theory with governance practice, the paper contributes a framework for analyzing and designing governance in complex sociotechnical systems.</p>]]></description>
+      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
+      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506978</guid>
-      <dc:creator>Sam HA Muller, Ghislaine JMW van Thiel, Johannes JM van Delden</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
+      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -76,12 +50,38 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Fair use or copyright protected?: Competing claims about creative works in AI training</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511245</link>
-      <description><![CDATA[<p>Debates over ownership of and access to creative works have been at the center of legal and ideological battles since the early days of the internet. These debates are resurfacing anew in light of developments in artificial intelligence (AI) whereby generative models use human-created works as training data. At stake is the value of creative and knowledge work, the stability of creative and knowledge industries, and the distribution of power and material resources across creative, intellectual, and technological domains. Here we present a mixed-methods analysis of organizational submissions to the U.S. Copyright Office&#x27;s non-rulemaking docket on Artificial Intelligence and Copyright. From a political economy and socio-legal perspective, we analyze competing claims about copyright and AI, who makes those claims, and how claims-makers frame their case. Analyses show large tech organizations advocating for open access copyright rules, creative organizations advocating for strict regulatory parameters, and legal and academic organizations drawing out nuanced and qualified recommendations. The study also documents the growing narrative flip of open-access ethos since the early digital commons movement, which has become a vehicle for corporate capture in the AI age. We present these positions as they manifest through overlapping thematic pillars across law, market, data, and values. Findings reveal how copyright debates are taking shape in a new AI era, how stakeholders emphasize different elements of that debate to propel legislative trajectories, and how the same thematic elements are strategically spun to support distinct interests and arguments.</p>]]></description>
+      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
+      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511245</guid>
-      <dc:creator>Hayoung Seo, Jenny L Davis</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
+      <dc:creator>Anna Schjøtt</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
+      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
+      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
+      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
+      <dc:creator>Özgün Erdener Topak</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
