@@ -5,11 +5,115 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 24 Dec 2026 13:39:35 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 22:42:37 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
+      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
+      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
+      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
+      <dc:creator>Özgün Erdener Topak</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Protecting minds in predictive societies: The limits of neurorights</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513229</link>
+      <description><![CDATA[<p>Neurotechnological developments and the growing use of wearable and behavioral sensing systems have prompted calls for new ethical safeguards, most prominently in the form of “neurorights.” These proposals seek to protect mental privacy, agency, identity, equality, and freedom from algorithmic bias by extending individual rights into the domain of neural data and neurotechnology. This article argues that, while normatively compelling, neurorights are conceptually misaligned with important forms of power in contemporary datafied societies. They primarily address harms to identifiable individuals, whereas population-level inference, normalization, and anticipatory governance increasingly reshape environments and futures without crossing individual boundaries. Drawing on conceptions of privacy as a collective and public good, the paper develops the idea of a reversed economy of damage: individual consent may generate limited immediate costs for consenting subjects while contributing to disproportionate and deferred collective harms. Dual-use dynamics deepen this problem by detaching predictive capacities from their original consent relations. Using sociotechnical pathways in workplace monitoring, education, and neurorehabilitation, the paper shows how accurate and nondiscriminatory predictive systems may nevertheless produce consequential social and cultural transformations once institutions reorganize around their outputs. The Recovery–Discovery Framework is used to identify such cross-level misalignments and to distinguish reasonable individual inferences from the legitimacy of the infrastructures built around them. The article concludes that governing neurotechnological societies requires complementing individual protection with collective oversight of the epistemic infrastructures that prestructure social life.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513229</guid>
+      <dc:creator>Guilherme Wood</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
+      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
+      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
+      <dc:creator>Rishpal Singh Sidhu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
+      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
+      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
+      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
+      <dc:creator>Özlem Tok</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Experiences of librarians with AI-driven recommendation systems in digital libraries: A phenomenological study</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261437847</link>
+      <description><![CDATA[<p>This phenomenological study explores Nigerian academic librarians’ lived experiences with AI-driven recommendation systems in digital libraries. Using Colaizzi’s seven-step framework, semi-structured interviews were conducted with 12 librarians across Nigeria’s six geopolitical zones. Findings reveal that while AI systems enhanced workflow efficiency in cataloging and user services, librarians encountered critical challenges: algorithmic opacity hindered their ability to explain recommendations, cultural bias privileged Western over local content, and data privacy concerns persisted. Participants described a professional identity shift from content curators to system facilitators, accompanied by significant gaps in AI literacy and inadequate training support. The study underscores three imperatives for ethical AI adoption: (1) developing explainable, culturally responsive systems; (2) implementing continuous, localized training; and (3) involving librarians in system design and evaluation. Although limited by its small, Nigeria-specific sample, this research provides frontline insights into the tensions between AI efficiency gains and human-centered values. Findings call for coordinated action by developers, administrators, and policymakers to ensure transparent, equitable AI integration in Global South library contexts.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261437847</guid>
+      <dc:creator>Akinade Adebowale Adewojo</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
     <item>
       <title>Deliberative governance for health data infrastructures</title>
       <link>https://sage.cnpereading.com/doi/10.1177/20539517261506978</link>
@@ -271,19 +375,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Protecting minds in predictive societies: The limits of neurorights</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513229</link>
-      <description><![CDATA[<p>Neurotechnological developments and the growing use of wearable and behavioral sensing systems have prompted calls for new ethical safeguards, most prominently in the form of “neurorights.” These proposals seek to protect mental privacy, agency, identity, equality, and freedom from algorithmic bias by extending individual rights into the domain of neural data and neurotechnology. This article argues that, while normatively compelling, neurorights are conceptually misaligned with important forms of power in contemporary datafied societies. They primarily address harms to identifiable individuals, whereas population-level inference, normalization, and anticipatory governance increasingly reshape environments and futures without crossing individual boundaries. Drawing on conceptions of privacy as a collective and public good, the paper develops the idea of a reversed economy of damage: individual consent may generate limited immediate costs for consenting subjects while contributing to disproportionate and deferred collective harms. Dual-use dynamics deepen this problem by detaching predictive capacities from their original consent relations. Using sociotechnical pathways in workplace monitoring, education, and neurorehabilitation, the paper shows how accurate and nondiscriminatory predictive systems may nevertheless produce consequential social and cultural transformations once institutions reorganize around their outputs. The Recovery–Discovery Framework is used to identify such cross-level misalignments and to distinguish reasonable individual inferences from the legitimacy of the infrastructures built around them. The article concludes that governing neurotechnological societies requires complementing individual protection with collective oversight of the epistemic infrastructures that prestructure social life.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513229</guid>
-      <dc:creator>Guilherme Wood</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
       <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
       <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
       <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
@@ -306,84 +397,6 @@
       <category domain="source_id">idv</category>
       <category>information-development</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
-      <dc:creator>Rishpal Singh Sidhu</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
-      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
-      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
-      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
-      <dc:creator>Özlem Tok</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Experiences of librarians with AI-driven recommendation systems in digital libraries: A phenomenological study</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261437847</link>
-      <description><![CDATA[<p>This phenomenological study explores Nigerian academic librarians’ lived experiences with AI-driven recommendation systems in digital libraries. Using Colaizzi’s seven-step framework, semi-structured interviews were conducted with 12 librarians across Nigeria’s six geopolitical zones. Findings reveal that while AI systems enhanced workflow efficiency in cataloging and user services, librarians encountered critical challenges: algorithmic opacity hindered their ability to explain recommendations, cultural bias privileged Western over local content, and data privacy concerns persisted. Participants described a professional identity shift from content curators to system facilitators, accompanied by significant gaps in AI literacy and inadequate training support. The study underscores three imperatives for ethical AI adoption: (1) developing explainable, culturally responsive systems; (2) implementing continuous, localized training; and (3) involving librarians in system design and evaluation. Although limited by its small, Nigeria-specific sample, this research provides frontline insights into the tensions between AI efficiency gains and human-centered values. Findings call for coordinated action by developers, administrators, and policymakers to ensure transparent, equitable AI integration in Global South library contexts.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261437847</guid>
-      <dc:creator>Akinade Adebowale Adewojo</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
-      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
-      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
-      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
-      <dc:creator>Özgün Erdener Topak</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>Google Scholar in Systematic Reviews</title>
@@ -445,19 +458,6 @@
       <category domain="source_id">jis</category>
       <category>information-science</category>
       <category>journal</category>
-    </item>
-    <item>
-      <title>The social and cultural life of artificial intelligence (AI) slop: A research framework</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506941</link>
-      <description><![CDATA[<p>The proliferation of artificial intelligence (AI)-generated content across digital platforms has sparked urgent institutional responses, most focused on detection tools that treat synthetic content as a form of pollution—or more colloquially “slop”—requiring technical mitigation. We argue that such approaches are insufficient. Instead, we propose the analytical category SLOP, distinct from its vernacular dismissal, to name a condition rather than a class of objects: information ecosystems in which AI-generated content has reached sufficient scale and surface competence that the signals once used to evaluate quality no longer reliably do so. What has become scarce is not content but the means of judging it. Under this condition, the value and potential harm of any given artifact emerge not from properties innate to the content but from social context—who produces it, who engages with it, and with what motivations. Existing frameworks are useful but inadequate. Spam scholarship identifies the infrastructures of attention through which AI-generated content flows; misinformation research illuminates the participatory aspects of this content creation; and detection work can isolate the technical signals that mark AI use. Yet none accounts for the relational properties emerging around synthetic content, which is actively sought out by some users, unlike spam, and neither reliably false nor intended to deceive, as with misinformation. We characterize SLOP along three dimensions (production, reception, and effects), drawing on platform studies and cultural sociology to propose a research agenda spanning ethnographies of production, studies of reception, and analysis of institutional effects and governance.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506941</guid>
-      <dc:creator>Richard Jean So, Hoyt Long</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
     </item>
     <item>
       <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
