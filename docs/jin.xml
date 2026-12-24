@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Wed, 23 Dec 2026 22:47:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 05:48:27 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -35,18 +35,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
-      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
-      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>From data to intelligence: 40 years of the Journal of Information Technology (JIT)</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02683962261513373</link>
       <description><![CDATA[<p>The editors are delighted to celebrate 40 years of the Journal of Information Technology (JIT). In 1986, JIT’s first issue featured founding editor Frank Land’s “A Message” and Igor Aleksander’s “Information Technology and the Management of Change.” Both framed information technology (IT) as a socio-technical force reshaping management, organizations and work, rather than as a purely technical apparatus, thereby establishing JIT’s enduring mission. Four decades later, we reflect on how successive waves of IT have shaped the journal’s trajectory under former Editors-in-Chief Leslie Willcocks (1988–2024) and Chris Sauer (1999–2023), and current Editors-in-Chief Wendy L. Currie (2024–), Jan Marco Leimeister (2024–) and Daniel Schlagwein (2020–). Using a structured keyword and regular-expression protocol applied to titles and abstracts across the complete JIT archive, this article identifies a wave-matched corpus. Publications are mapped across six technology waves and seven recurring scholarly themes. Rather than presenting JIT’s history as a simple chronology of emerging technologies, the analysis demonstrates how enduring information systems (IS) concerns have been articulated through changing technological regimes. The findings reveal both change and continuity: although research emphases have shifted across successive waves, infrastructure and technology-enabled intelligence remain persistent features of the IS field and JIT. Recent interest in artificial intelligence therefore appears less an entirely new topic than the latest expression of a longstanding scholarly concern. The article concludes by considering what this trajectory implies for an emerging, convergence-oriented wave of IS research in which AI, autonomous systems, digital infrastructures, and governance concerns increasingly intersect.</p>]]></description>
@@ -65,6 +53,18 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261447507</guid>
       <dc:creator>Thomas Hess, Angela Graf</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
+      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
+      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
       <category domain="source">Journal of Information Technology</category>
       <category domain="source_id">jin</category>
       <category>information-technology</category>
