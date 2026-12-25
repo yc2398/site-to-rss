@@ -5,63 +5,11 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 25 Dec 2026 13:29:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 22:42:39 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
     <atom:link href="https://yc2398.github.io/site-to-rss/lis.xml" rel="self" type="application/rss+xml" />
-    <item>
-      <title>Artificial intelligence (AI) and information seeking: A comparative exploration of AI chatbots,search engines,and library resources as information sources among university students</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261438484</link>
-      <description><![CDATA[<p>Generative artificial intelligence (AI) tools like ChatGPT hold the capacity to tremendously impact patterns of information seeking behavior in higher education, as students rely on AI tools for a variety of tasks in their daily life. This study examines the current state of how U.S. university students perceive and use AI chatbots versus traditional online search engines and academic library resources for academic information seeking and retrieval tasks. Based on an understanding of information seeking concepts drawn from existing information behavior research and theory, an electronic survey was distributed to 236 students from diverse demographic backgrounds, measuring information source use, preference, perceived relevance, and satisfaction across AI tools, search engines, and library databases. The results of the survey suggest that, while search engines like Google remain dominant for information retrieval in higher education, generative AI tools are an increasingly significant component of students’ information worlds. Younger students and international students are especially likely to use AI for academic tasks. Students who are frequent AI users also report higher satisfaction in the information supplied by AI models. These findings are indicative of a shifting ecology of information behavior where artificial intelligence serves both as a complement and a competitor to traditional information sources like search engines and university libraries, presenting important implications for information literacy instruction, academic library services, and educators navigating AI integration in higher education.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261438484</guid>
-      <dc:creator>Brady D. Lund, Zoe Abbie Teel, Yara Mohammed</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Development and validation of a multidimensional AI literacy scale for higher education students: A mixed-method study</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261425235</link>
-      <description><![CDATA[<p>This study developed and validated a comprehensive AI literacy scale for higher education students through a mixed-methods approach. The development process integrated literature review, expert interviews, and BERTopic modeling analysis. Following content validity assessment and pilot testing, the scale was validated with a sample of 400 students. Factor analyses supported a 17-item, four-dimensional structure comprising AI Fundamental Knowledge, AI Impact Assessment, AI Performance Evaluation, and AI Practical Application. The scale demonstrated adequate internal consistency and configural and metric invariance across academic disciplines. Group differences were observed according to academic major, AI course experience, and academic level. Structural equation modeling indicated that AI literacy is positively associated with academic self-efficacy, which is in turn related to multi-item measured creativity and students’ GPA. Mediation analysis indicated that academic self-efficacy mediated the association between AI literacy and creativity, while the indirect association between AI literacy and academic achievement via this pathway was offset by the negative link between creativity and GPA. However, the generalizability of these findings may be constrained by the specific cultural context and sample characteristics.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261425235</guid>
-      <dc:creator>Keun Young Kang, Ji-Hong Park</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>An analytical study of creative aging within the Egyptian Public Libraries Network</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261438480</link>
-      <description><![CDATA[<p>The purpose of this study is to document the status of creative aging programs being implemented at the present time by libraries located throughout Egypt’s public library system through use of a quantitative methodology (descriptive-analytic) and an on-line questionnaire as the primary means of collecting data from library managers and information specialists working in 30 branch locations. Of 237 questionnaires distributed, 144 returned valid surveys, representing 60.75% of the target sample size. SPSS statistical software was used for analysis of the collected data. Results indicated that the library managers and information specialists in the study are very familiar with the concepts and goals of creative aging programs. In addition, they collectively rated the programs with an average level of success of 88.9%, which demonstrates a strong support of the creative aging programs. However, the study also found a need for professional training (52.8%), specifically in relation to providing service to senior citizens, and designing and implementing creative aging programs. Recommendations made by the study include: improving the continuing education and professional development opportunities available to library staff so they may be able to provide high-quality creative aging programs that are responsive to the needs of older adults and help to utilize their life experiences; increasing funding to allow for the continuation and expansion of creative aging programs across the Egyptian Public Library System.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261438480</guid>
-      <dc:creator>Maha Mahmoud Nagy, Ahmed Shehata, Amr Hassan Fatouh</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Google Scholar in Systematic Reviews</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261445270</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
-      <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
     <item>
       <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
@@ -108,6 +56,58 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261437847</guid>
       <dc:creator>Akinade Adebowale Adewojo</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Artificial intelligence (AI) and information seeking: A comparative exploration of AI chatbots,search engines,and library resources as information sources among university students</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261438484</link>
+      <description><![CDATA[<p>Generative artificial intelligence (AI) tools like ChatGPT hold the capacity to tremendously impact patterns of information seeking behavior in higher education, as students rely on AI tools for a variety of tasks in their daily life. This study examines the current state of how U.S. university students perceive and use AI chatbots versus traditional online search engines and academic library resources for academic information seeking and retrieval tasks. Based on an understanding of information seeking concepts drawn from existing information behavior research and theory, an electronic survey was distributed to 236 students from diverse demographic backgrounds, measuring information source use, preference, perceived relevance, and satisfaction across AI tools, search engines, and library databases. The results of the survey suggest that, while search engines like Google remain dominant for information retrieval in higher education, generative AI tools are an increasingly significant component of students’ information worlds. Younger students and international students are especially likely to use AI for academic tasks. Students who are frequent AI users also report higher satisfaction in the information supplied by AI models. These findings are indicative of a shifting ecology of information behavior where artificial intelligence serves both as a complement and a competitor to traditional information sources like search engines and university libraries, presenting important implications for information literacy instruction, academic library services, and educators navigating AI integration in higher education.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261438484</guid>
+      <dc:creator>Brady D. Lund, Zoe Abbie Teel, Yara Mohammed</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Development and validation of a multidimensional AI literacy scale for higher education students: A mixed-method study</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261425235</link>
+      <description><![CDATA[<p>This study developed and validated a comprehensive AI literacy scale for higher education students through a mixed-methods approach. The development process integrated literature review, expert interviews, and BERTopic modeling analysis. Following content validity assessment and pilot testing, the scale was validated with a sample of 400 students. Factor analyses supported a 17-item, four-dimensional structure comprising AI Fundamental Knowledge, AI Impact Assessment, AI Performance Evaluation, and AI Practical Application. The scale demonstrated adequate internal consistency and configural and metric invariance across academic disciplines. Group differences were observed according to academic major, AI course experience, and academic level. Structural equation modeling indicated that AI literacy is positively associated with academic self-efficacy, which is in turn related to multi-item measured creativity and students’ GPA. Mediation analysis indicated that academic self-efficacy mediated the association between AI literacy and creativity, while the indirect association between AI literacy and academic achievement via this pathway was offset by the negative link between creativity and GPA. However, the generalizability of these findings may be constrained by the specific cultural context and sample characteristics.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261425235</guid>
+      <dc:creator>Keun Young Kang, Ji-Hong Park</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>An analytical study of creative aging within the Egyptian Public Libraries Network</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261438480</link>
+      <description><![CDATA[<p>The purpose of this study is to document the status of creative aging programs being implemented at the present time by libraries located throughout Egypt’s public library system through use of a quantitative methodology (descriptive-analytic) and an on-line questionnaire as the primary means of collecting data from library managers and information specialists working in 30 branch locations. Of 237 questionnaires distributed, 144 returned valid surveys, representing 60.75% of the target sample size. SPSS statistical software was used for analysis of the collected data. Results indicated that the library managers and information specialists in the study are very familiar with the concepts and goals of creative aging programs. In addition, they collectively rated the programs with an average level of success of 88.9%, which demonstrates a strong support of the creative aging programs. However, the study also found a need for professional training (52.8%), specifically in relation to providing service to senior citizens, and designing and implementing creative aging programs. Recommendations made by the study include: improving the continuing education and professional development opportunities available to library staff so they may be able to provide high-quality creative aging programs that are responsive to the needs of older adults and help to utilize their life experiences; increasing funding to allow for the continuation and expansion of creative aging programs across the Egyptian Public Library System.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261438480</guid>
+      <dc:creator>Maha Mahmoud Nagy, Ahmed Shehata, Amr Hassan Fatouh</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Google Scholar in Systematic Reviews</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261445270</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
+      <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
