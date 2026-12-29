@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Tue, 29 Dec 2026 01:43:10 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:52:16 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -43,6 +43,70 @@
       <dc:creator>Adeyinka Tella, Shola Temitope Famuyiwa</dc:creator>
       <category domain="source">Information Services and Use</category>
       <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
+      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
+      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
+      <dc:creator>Rishpal Singh Sidhu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
+      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
+      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
+      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
+      <dc:creator>Özlem Tok</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Multi-criteria decision model for AI readiness in academic libraries</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
+      <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261430944</guid>
+      <dc:creator>Marek Deja, Małgorzata Kisilowska-Szurmińska</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
       <category>information-science</category>
       <category>journal</category>
     </item>
@@ -91,19 +155,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261445270</guid>
       <dc:creator>Jade G. Winn, Tianshi Hao, Jace W. Hardaway</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
-      <dc:creator>Rishpal Singh Sidhu</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
@@ -224,32 +275,6 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
-      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
-      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Public library staff attitudes toward storytime programs: An empirical study of demographic differences in Türkiye</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261435606</link>
-      <description><![CDATA[<p>This study examines public library staff attitudes toward storytime programs in Türkiye and explores how these attitudes vary according to key demographic and professional characteristics, including gender, job position, years of professional experience, and geographic region. Using a descriptive quantitative survey design, data were collected through an online questionnaire administered to 552 public library staff members working across Türkiye’s seven geographical regions. Descriptive and inferential statistical analyses were conducted to identify overall attitude levels and group-based differences. The findings indicate that public library staff generally hold positive attitudes toward storytime programs ( M = 3.67, SD = 0.95). Statistically significant differences were observed across several variables: female staff members and professional librarians reported more positive attitudes than their male and non-professional counterparts, highlighting the role of gender and professional engagement in children’s library services. Regional variations were also evident, with higher attitude levels reported in the Marmara, Aegean, and Southeastern Anatolia regions. In addition, attitudes demonstrated a non-linear pattern across years of professional experience, suggesting that professional motivation and openness to program innovation fluctuate over the course of a career. Overall, the results underscore the critical influence of staff perceptions on the planning, implementation, and sustainability of storytime programs, which play an increasingly central role in public libraries’ contributions to early literacy and community engagement. By providing one of the first comprehensive empirical assessments of storytime-related staff attitudes in a non-Western context, this study contributes to the international literature on library-based early childhood services and highlights the importance of institutional and demographic factors in shaping service quality.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261435606</guid>
-      <dc:creator>Özlem Tok</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Experiences of librarians with AI-driven recommendation systems in digital libraries: A phenomenological study</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006261437847</link>
       <description><![CDATA[<p>This phenomenological study explores Nigerian academic librarians’ lived experiences with AI-driven recommendation systems in digital libraries. Using Colaizzi’s seven-step framework, semi-structured interviews were conducted with 12 librarians across Nigeria’s six geopolitical zones. Findings reveal that while AI systems enhanced workflow efficiency in cataloging and user services, librarians encountered critical challenges: algorithmic opacity hindered their ability to explain recommendations, cultural bias privileged Western over local content, and data privacy concerns persisted. Participants described a professional identity shift from content curators to system facilitators, accompanied by significant gaps in AI literacy and inadequate training support. The study underscores three imperatives for ethical AI adoption: (1) developing explainable, culturally responsive systems; (2) implementing continuous, localized training; and (3) involving librarians in system design and evaluation. Although limited by its small, Nigeria-specific sample, this research provides frontline insights into the tensions between AI efficiency gains and human-centered values. Findings call for coordinated action by developers, administrators, and policymakers to ensure transparent, equitable AI integration in Global South library contexts.</p>]]></description>
@@ -339,18 +364,6 @@
       <category>big-data</category>
       <category>society</category>
       <category>open-access</category>
-    </item>
-    <item>
-      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
-      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
-      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
     </item>
     <item>
       <title>Using social media small-group communication to promote the marketing skills of art entrepreneurs</title>
@@ -542,19 +555,6 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261431343</guid>
       <dc:creator>Olivia Guillon, Delphine David</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Multi-criteria decision model for AI readiness in academic libraries</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
-      <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261430944</guid>
-      <dc:creator>Marek Deja, Małgorzata Kisilowska-Szurmińska</dc:creator>
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
