@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Thu, 31 Dec 2026 14:18:27 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 23:23:52 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -35,6 +35,80 @@
       <category>big-data</category>
       <category>society</category>
       <category>open-access</category>
+    </item>
+    <item>
+      <title>Deliberative governance for health data infrastructures</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506978</link>
+      <description><![CDATA[<p>Health data infrastructures are increasingly central to contemporary research and innovation, enabling the reuse, sharing, and linkage of diverse forms of health-related data across institutional and national boundaries. While existing governance approaches emphasize coordination and regulatory compliance, they provide more limited insight into how actors navigate normative disagreement, justify competing claims, and develop legitimate and adaptable arrangements in complex, data-intensive environments. This paper argues that deliberation constitutes a critical yet underexplored dimension of governance in health data infrastructures. Drawing on three complementary strands of deliberative theory—reflective equilibrium, communicative action, and deliberative democracy—the paper develops a conceptual framework of deliberative governance. The framework conceptualizes deliberation as a mechanism operating across four analytical dimensions: governance context, deliberative factors, functions, and outcomes. It specifies how interactions are shaped by actors’ attitudes, convictions, and capacities, where deliberation can explicate differences and assumptions, examine and navigate disagreement, and translate exchanges into governance arrangements. The paper demonstrates how this framework addresses three core governance challenges: purposeful collaboration, responsible data use, and meaningful participation. It shows that deliberation supports the development of overlapping consensus and provisional, revisable governance arrangements, enabling coordination without requiring full agreement. By integrating normative theory with governance practice, the paper contributes a framework for analyzing and designing governance in complex sociotechnical systems.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506978</guid>
+      <dc:creator>Sam HA Muller, Ghislaine JMW van Thiel, Johannes JM van Delden</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
+      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
+      <dc:creator>Anna Schjøtt</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Metaverse technologies in public libraries: A PRISMA-guided systematic review of barriers,opportunities,and future directions</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463099</link>
+      <description><![CDATA[<p>Metaverse technology integration in public libraries offers revolutionary possibilities to improve information availability, user engagement, and interactive learning. This study carefully evaluates current literature to examine the hurdles, potential, and future directions of metaverse adoption in public libraries. The study used seven database sources – ProQuest Dissertations and Theses Global, IEEE Xplore, ACM Digital Library, Google Scholar, Web of Science, Scopus, and Library, Information Science &amp; Technology Abstracts (LISTA). The study was conducted between 2015 and 2025 and publication type included are book chapters, conference proceedings, and peer-reviewed journal papers were given preference. The inclusion criteria include studies that examined the best practices, policies, opportunities, and obstacles associated with the implementation of the metaverse in libraries; comprehensive literature reviews, empirical research published in respectable peer-reviewed journals, conference proceedings, or edited volumes, as well as studies using quantitative, qualitative, or mixed approaches, were all taken into consideration. However, the study excluded studies that had no bearing on public libraries and only addressed academic or special libraries. The report lists the advantages of metaverse technology, such as improved digital collections, cutting-edge service delivery methods, and immersive virtual learning environments. It also examines programs, rules, and best practices that have been put in place worldwide to facilitate the integration of the metaverse into public library environments. Despite these developments, a number of obstacles prevent broad acceptance, including high implementation costs, technological constraints, a lack of digital literacy, and moral dilemmas related to security and privacy. The report also discusses ways to make the most of metaverse technology, highlighting the necessity of cooperative policy frameworks, training in digital skills, and infrastructure development. According to research, metaverse technologies have the potential to completely transform library services, but to ensure fair access, a systematic and inclusive strategy is necessary. The study adds to the expanding conversation on digital transformation in public libraries by providing useful information for scholars, policymakers, and library workers. It highlights the need for more empirical research to evaluate the practical uses of metaverse technologies across diverse socioeconomic and cultural contexts. Cost–benefit analysis, ethical issues, and the potential of AI to improve metaverse-based library services should be the main topics of future studies. Public libraries can fully utilise metaverse technologies to remain influential, relevant, and accessible in the digital age by addressing three key issues.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463099</guid>
+      <dc:creator>Tella Adeyinka, Adebola Aderemi Olatoye</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Psychological effects of social media misinformation on cancer patients’ families: A systematic literature review</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463096</link>
+      <description><![CDATA[<p>Fake health information on social media has become a major public health issue, especially in cancer-related communication. Misleading cancer information online can negatively affect the emotions, psychological well-being, and treatment-related decisions of cancer patients’ families. Therefore, the present study aimed to identify the psychological effects of fake cancer information on social media on cancer patients’ families and to explore the challenges associated with controlling cancer misinformation in digital environments. A systematic literature review (SLR) methodology was employed to address the study objectives. Relevant peer-reviewed studies were retrieved from seven major digital databases and Google Scholar through a comprehensive search strategy. The selected studies were systematically analyzed to identify the major psychological consequences and misinformation-related challenges experienced by families of cancer patients. The findings revealed that fake cancer information on social media causes anxiety, uncertainty, emotional distress, distrust in healthcare professionals, financial losses, mental health problems, and poor treatment-related decision-making among patients’ families. The review further identified several barriers to combating cancer misinformation, including low digital health literacy, rapid dissemination of sensational content, financial motives of misinformation creators, and inadequate collaborative efforts among stakeholders. Based on the evidence-based findings, the study developed a conceptual framework to combat fake cancer information on social media platforms. The study contributes significantly to the existing literature by providing theoretical, managerial, and social implications for healthcare professionals, policymakers, digital platform regulators, and relevant stakeholders seeking to reduce the harmful psychological effects of cancer misinformation in digital environments.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463096</guid>
+      <dc:creator>Khurram Shahzad, Samreen Lateef, Mukhtar Ahmmad</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Metaverse revolution shaping the future of African library and information science research and scholarly publishing</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261461632</link>
+      <description><![CDATA[<p>This study examines how the emerging metaverse is shaping and can further transform the future of Library and Information Science (LIS) research and scholarly publishing in Africa. Using a mixed-methods research design, data were collected from LIS researchers, librarians, scholarly publishers, and research administrators to assess awareness levels, perceived opportunities, infrastructural readiness, and socio-technical challenges associated with metaverse adoption. Findings reveal growing awareness of core immersive technologies such as virtual and augmented reality, while knowledge of advanced applications including blockchain-enabled publishing, AI-driven immersive environments, and digital twins remains limited. Despite uneven awareness, respondents recognize the metaverse’s strong potential to expand access to research outputs, enhance scholarly collaboration, and improve the global visibility of African LIS scholarship. However, adoption is constrained by infrastructural deficits, capacity gaps, policy and governance limitations, and ethical concerns related to data privacy, intellectual property, and inclusivity. The study emphasizes that metaverse integration is fundamentally a socio-technical process rather than a purely technological endeavor. It proposes incremental and hybrid adoption models, capacity-building initiatives, and collaborative governance frameworks to support equitable and sustainable implementation. By foregrounding African epistemic contexts and digital inclusion, the study provides practical insights for LIS stakeholders and policy makers seeking to responsibly harness the metaverse to strengthen research and scholarly publishing ecosystems across Africa.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261461632</guid>
+      <dc:creator>Adeyinka Tella, Shola Temitope Famuyiwa</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
+      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
+      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
     </item>
     <item>
       <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
@@ -108,42 +182,6 @@
       <category domain="source">Journal of Information Technology</category>
       <category domain="source_id">jin</category>
       <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Metaverse technologies in public libraries: A PRISMA-guided systematic review of barriers,opportunities,and future directions</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463099</link>
-      <description><![CDATA[<p>Metaverse technology integration in public libraries offers revolutionary possibilities to improve information availability, user engagement, and interactive learning. This study carefully evaluates current literature to examine the hurdles, potential, and future directions of metaverse adoption in public libraries. The study used seven database sources – ProQuest Dissertations and Theses Global, IEEE Xplore, ACM Digital Library, Google Scholar, Web of Science, Scopus, and Library, Information Science &amp; Technology Abstracts (LISTA). The study was conducted between 2015 and 2025 and publication type included are book chapters, conference proceedings, and peer-reviewed journal papers were given preference. The inclusion criteria include studies that examined the best practices, policies, opportunities, and obstacles associated with the implementation of the metaverse in libraries; comprehensive literature reviews, empirical research published in respectable peer-reviewed journals, conference proceedings, or edited volumes, as well as studies using quantitative, qualitative, or mixed approaches, were all taken into consideration. However, the study excluded studies that had no bearing on public libraries and only addressed academic or special libraries. The report lists the advantages of metaverse technology, such as improved digital collections, cutting-edge service delivery methods, and immersive virtual learning environments. It also examines programs, rules, and best practices that have been put in place worldwide to facilitate the integration of the metaverse into public library environments. Despite these developments, a number of obstacles prevent broad acceptance, including high implementation costs, technological constraints, a lack of digital literacy, and moral dilemmas related to security and privacy. The report also discusses ways to make the most of metaverse technology, highlighting the necessity of cooperative policy frameworks, training in digital skills, and infrastructure development. According to research, metaverse technologies have the potential to completely transform library services, but to ensure fair access, a systematic and inclusive strategy is necessary. The study adds to the expanding conversation on digital transformation in public libraries by providing useful information for scholars, policymakers, and library workers. It highlights the need for more empirical research to evaluate the practical uses of metaverse technologies across diverse socioeconomic and cultural contexts. Cost–benefit analysis, ethical issues, and the potential of AI to improve metaverse-based library services should be the main topics of future studies. Public libraries can fully utilise metaverse technologies to remain influential, relevant, and accessible in the digital age by addressing three key issues.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463099</guid>
-      <dc:creator>Tella Adeyinka, Adebola Aderemi Olatoye</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Psychological effects of social media misinformation on cancer patients’ families: A systematic literature review</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463096</link>
-      <description><![CDATA[<p>Fake health information on social media has become a major public health issue, especially in cancer-related communication. Misleading cancer information online can negatively affect the emotions, psychological well-being, and treatment-related decisions of cancer patients’ families. Therefore, the present study aimed to identify the psychological effects of fake cancer information on social media on cancer patients’ families and to explore the challenges associated with controlling cancer misinformation in digital environments. A systematic literature review (SLR) methodology was employed to address the study objectives. Relevant peer-reviewed studies were retrieved from seven major digital databases and Google Scholar through a comprehensive search strategy. The selected studies were systematically analyzed to identify the major psychological consequences and misinformation-related challenges experienced by families of cancer patients. The findings revealed that fake cancer information on social media causes anxiety, uncertainty, emotional distress, distrust in healthcare professionals, financial losses, mental health problems, and poor treatment-related decision-making among patients’ families. The review further identified several barriers to combating cancer misinformation, including low digital health literacy, rapid dissemination of sensational content, financial motives of misinformation creators, and inadequate collaborative efforts among stakeholders. Based on the evidence-based findings, the study developed a conceptual framework to combat fake cancer information on social media platforms. The study contributes significantly to the existing literature by providing theoretical, managerial, and social implications for healthcare professionals, policymakers, digital platform regulators, and relevant stakeholders seeking to reduce the harmful psychological effects of cancer misinformation in digital environments.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463096</guid>
-      <dc:creator>Khurram Shahzad, Samreen Lateef, Mukhtar Ahmmad</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Metaverse revolution shaping the future of African library and information science research and scholarly publishing</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261461632</link>
-      <description><![CDATA[<p>This study examines how the emerging metaverse is shaping and can further transform the future of Library and Information Science (LIS) research and scholarly publishing in Africa. Using a mixed-methods research design, data were collected from LIS researchers, librarians, scholarly publishers, and research administrators to assess awareness levels, perceived opportunities, infrastructural readiness, and socio-technical challenges associated with metaverse adoption. Findings reveal growing awareness of core immersive technologies such as virtual and augmented reality, while knowledge of advanced applications including blockchain-enabled publishing, AI-driven immersive environments, and digital twins remains limited. Despite uneven awareness, respondents recognize the metaverse’s strong potential to expand access to research outputs, enhance scholarly collaboration, and improve the global visibility of African LIS scholarship. However, adoption is constrained by infrastructural deficits, capacity gaps, policy and governance limitations, and ethical concerns related to data privacy, intellectual property, and inclusivity. The study emphasizes that metaverse integration is fundamentally a socio-technical process rather than a purely technological endeavor. It proposes incremental and hybrid adoption models, capacity-building initiatives, and collaborative governance frameworks to support equitable and sustainable implementation. By foregrounding African epistemic contexts and digital inclusion, the study provides practical insights for LIS stakeholders and policy makers seeking to responsibly harness the metaverse to strengthen research and scholarly publishing ecosystems across Africa.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261461632</guid>
-      <dc:creator>Adeyinka Tella, Shola Temitope Famuyiwa</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
       <category>journal</category>
     </item>
     <item>
@@ -259,32 +297,6 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Deliberative governance for health data infrastructures</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261506978</link>
-      <description><![CDATA[<p>Health data infrastructures are increasingly central to contemporary research and innovation, enabling the reuse, sharing, and linkage of diverse forms of health-related data across institutional and national boundaries. While existing governance approaches emphasize coordination and regulatory compliance, they provide more limited insight into how actors navigate normative disagreement, justify competing claims, and develop legitimate and adaptable arrangements in complex, data-intensive environments. This paper argues that deliberation constitutes a critical yet underexplored dimension of governance in health data infrastructures. Drawing on three complementary strands of deliberative theory—reflective equilibrium, communicative action, and deliberative democracy—the paper develops a conceptual framework of deliberative governance. The framework conceptualizes deliberation as a mechanism operating across four analytical dimensions: governance context, deliberative factors, functions, and outcomes. It specifies how interactions are shaped by actors’ attitudes, convictions, and capacities, where deliberation can explicate differences and assumptions, examine and navigate disagreement, and translate exchanges into governance arrangements. The paper demonstrates how this framework addresses three core governance challenges: purposeful collaboration, responsible data use, and meaningful participation. It shows that deliberation supports the development of overlapping consensus and provisional, revisable governance arrangements, enabling coordination without requiring full agreement. By integrating normative theory with governance practice, the paper contributes a framework for analyzing and designing governance in complex sociotechnical systems.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261506978</guid>
-      <dc:creator>Sam HA Muller, Ghislaine JMW van Thiel, Johannes JM van Delden</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>Putting AI on display: Moving from making spectacles to making troubles in AI museum exhibits</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261511243</link>
-      <description><![CDATA[<p>Responding to the growing societal prominence of artificial intelligence (AI), museums are increasingly putting AI on display, thereby serving as important sites for publicly problematising AI and raising awareness of its use and implications in society. This paper investigates the Media Museum, a highly interactive museum located in Hilversum, the Netherlands, that uses facial recognition software and a recommender system to tell its story of modern media and AI&#x27;s role in personalising our media lives. Drawing on an ethnographic enquiry at the Media Museum conducted between February and April 2023, the paper explores the curatorial considerations behind the museum exhibit&#x27;s use of AI and visitors’ experiences of both staged and accidental AI encounters within the museum space. The analysis demonstrates how these AI encounters configure the visitor as either more passive or active, problematise AI in different ways and how the staged AI encounter, at times, inadvertently perpetuates dominant cultural imaginations of AI. The comparison between the staged, highly spectacular encounter with the facial recognition system in the museum and the accidental, more troubling encounters caused by bugs in the same system became particularly conducive to rethinking how museums in the future can stage AI encounters that actively trouble the figure of AI and create conditions for making visitors ethically care about their own and others’ relations to AI. Drawing on these observations, the paper concludes with three strategies for making troubles when putting AI on display, which include: (1) staging intentional breakdowns, (2) implicating the visitors, and (3) exhibiting the museum&#x27;s own troubles with AI.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261511243</guid>
-      <dc:creator>Anna Schjøtt</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
       <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
       <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
       <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
@@ -319,18 +331,6 @@
       <category domain="source">Journal of Librarianship and Information Science</category>
       <category domain="source_id">lis</category>
       <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
-      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
-      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
       <category>information-science</category>
       <category>journal</category>
     </item>
