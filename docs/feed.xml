@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:43:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:48:39 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -37,12 +37,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
-      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
+      <title>Research integrity and academic authority in the age of artificial intelligence: From discovery to curation?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261520211</link>
+      <description><![CDATA[<p>Artificial intelligence is reshaping research by accelerating discovery, reorganizing scholarly labour, and mediating access to expanding scientific literatures. This article argues that these developments generate a validation paradox for universities: AI increases the need for independent institutional validation of knowledge at the same time as it weakens universities’ capacity to provide it. We identify three mutually reinforcing mechanisms. First, displacement shifts frontier research capacity towards private laboratories with privileged access to data, compute, and engineering talent. Second, validation pressure increases as generative systems produce text, images, and data at scale, intensifying challenges of reproducibility, authorship, and peer review. Third, dependency deepens as universities rely increasingly on proprietary systems they cannot fully interrogate or reproduce. None of these dynamics is novel in isolation; the contribution lies in showing how their interaction reconfigures academic authority. We argue that universities can respond by strengthening roles centred on judgment, curation, provenance, and independent scrutiny, sustaining the institutional conditions under which knowledge remains credible, contestable, and publicly valued.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
-      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261520211</guid>
+      <dc:creator>Simon Chesterman, Hui-chieh Loy</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -50,12 +50,12 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
-      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <title>Artificial intelligence,ageism,and user representations in long-term care: Datafication and carefication of older people</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261516573</link>
+      <description><![CDATA[<p>Although gender and racial biases in artificial intelligence (AI) technologies have gained considerable attention, ageist biases remain overlooked. Yet AI is becoming central in shaping ideas and imaginings of aging and its futures. This article asks how older people are portrayed in the development, marketization, implementation, and use of AI in long-term care. Drawing on sociologist Madeleine Akrich&#x27;s conceptualization of user representations and scripts, we explore technologists&#x27; and care practitioners&#x27; narratives about AI, aging, and the care sector. For this, we combine two data strands: a multi-level textual, visual, and semiotic “script” analysis of the promotional websites of 19 AI companies targeting the long-term care sector (nursing homes and care services provided to older people) and narrative thematic data from 18 semi-structured interviews with AI developers and care home staff and advocates. Findings show two dominant representations: the sector and staff are depicted as overburdened and inadequate, which justifies AI surveillance, whereas older people are portrayed as technologically inept and too vulnerable to make decisions. As such, AI is framed as the only solution to long-term care challenges. Some staff, however, view this framing with ambivalence. Underpinning these themes are power dynamics in health and care economies that support datafication of older people&#x27;s bodies and their care relationships. This article highlights how ageism is manifested in AI-enabled care and works against the interests and rights of those who already face structural vulnerabilities.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
-      <dc:creator>Özgün Erdener Topak</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261516573</guid>
+      <dc:creator>Barbara Barbosa Neves, Alexandra Sanders, Geoffrey Mead</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
@@ -87,12 +87,12 @@
       <category>journal</category>
     </item>
     <item>
-      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
-      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
+      <title>From data to intelligence: 40 years of the Journal of Information Technology (JIT)</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261513373</link>
+      <description><![CDATA[<p>The editors are delighted to celebrate 40 years of the Journal of Information Technology (JIT). In 1986, JIT’s first issue featured founding editor Frank Land’s “A Message” and Igor Aleksander’s “Information Technology and the Management of Change.” Both framed information technology (IT) as a socio-technical force reshaping management, organizations and work, rather than as a purely technical apparatus, thereby establishing JIT’s enduring mission. Four decades later, we reflect on how successive waves of IT have shaped the journal’s trajectory under former Editors-in-Chief Leslie Willcocks (1988–2024) and Chris Sauer (1999–2023), and current Editors-in-Chief Wendy L. Currie (2024–), Jan Marco Leimeister (2024–) and Daniel Schlagwein (2020–). Using a structured keyword and regular-expression protocol applied to titles and abstracts across the complete JIT archive, this article identifies a wave-matched corpus. Publications are mapped across six technology waves and seven recurring scholarly themes. Rather than presenting JIT’s history as a simple chronology of emerging technologies, the analysis demonstrates how enduring information systems (IS) concerns have been articulated through changing technological regimes. The findings reveal both change and continuity: although research emphases have shifted across successive waves, infrastructure and technology-enabled intelligence remain persistent features of the IS field and JIT. Recent interest in artificial intelligence therefore appears less an entirely new topic than the latest expression of a longstanding scholarly concern. The article concludes by considering what this trajectory implies for an emerging, convergence-oriented wave of IS research in which AI, autonomous systems, digital infrastructures, and governance concerns increasingly intersect.</p>]]></description>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
-      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261513373</guid>
+      <dc:creator>Wendy L. Currie, Jan Marco Leimeister, Daniel Schlagwein</dc:creator>
       <category domain="source">Journal of Information Technology</category>
       <category domain="source_id">jin</category>
       <category>information-technology</category>
@@ -144,6 +144,108 @@
       <category domain="source">Information Services and Use</category>
       <category domain="source_id">isu</category>
       <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
+      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
+      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
+      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
+      <category domain="source">Information Services and Use</category>
+      <category domain="source_id">isu</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
+      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
+      <dc:creator>Stephen Macdonald</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Experiences of librarians with AI-driven recommendation systems in digital libraries: A phenomenological study</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261437847</link>
+      <description><![CDATA[<p>This phenomenological study explores Nigerian academic librarians’ lived experiences with AI-driven recommendation systems in digital libraries. Using Colaizzi’s seven-step framework, semi-structured interviews were conducted with 12 librarians across Nigeria’s six geopolitical zones. Findings reveal that while AI systems enhanced workflow efficiency in cataloging and user services, librarians encountered critical challenges: algorithmic opacity hindered their ability to explain recommendations, cultural bias privileged Western over local content, and data privacy concerns persisted. Participants described a professional identity shift from content curators to system facilitators, accompanied by significant gaps in AI literacy and inadequate training support. The study underscores three imperatives for ethical AI adoption: (1) developing explainable, culturally responsive systems; (2) implementing continuous, localized training; and (3) involving librarians in system design and evaluation. Although limited by its small, Nigeria-specific sample, this research provides frontline insights into the tensions between AI efficiency gains and human-centered values. Findings call for coordinated action by developers, administrators, and policymakers to ensure transparent, equitable AI integration in Global South library contexts.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261437847</guid>
+      <dc:creator>Akinade Adebowale Adewojo</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
+      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
+      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
+      <description><![CDATA[]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
+      <dc:creator>Rishpal Singh Sidhu</dc:creator>
+      <category domain="source">Journal of Librarianship and Information Science</category>
+      <category domain="source_id">lis</category>
+      <category>librarianship</category>
+      <category>information-science</category>
+      <category>journal</category>
+    </item>
+    <item>
+      <title>Failed to facilitate the flow of a public infrastructure: A story of policymakers’ efforts to improve reporting tools in Tehran</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261513235</link>
+      <description><![CDATA[<p>Smart cities’ vision of efficient civic engagement through digital technologies is enacted in diverse ways in practice. Through a case study of a public participation platform in Tehran, and by foregrounding the concept of flow in infrastructure, this research analyses how knowledge, ideas and things circulate within a digital infrastructure and why changes in standardisation and classification fail to improve this flow. It shows that the infrastructuring efforts, including practice-level alignment work, failed to consider the valuation practices embedded in infrastructures, so the smart and open data solution did not sustain a network within the infrastructure. This research focuses on the visions and efforts of policymakers (2017–2021) to improve public participation tools and open their data. The analysis draws on two methods and data sources: a retrospective reconstruction of participant observation conducted as a facilitator and researcher in the Tehran City Council, and documents from that period, including open data documents, meeting reports and agendas.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261513235</guid>
+      <dc:creator>Parissa Mokhtabad Amrei</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>The present-future of border drones: Beyond techno-utopic and techno-dystopic visions of the artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261500658</link>
+      <description><![CDATA[<p>This paper critiques the techno-utopic and techno-dystopic visions of future autonomous artificial intelligence (AI) border drones from a present-future perspective. Both visions are technologically determinist, as they attribute misplaced causal powers to technology. While the techno-utopic vision presents autonomous AI drones as perfect and sanitized solutions to irregular migration, the techno-dystopic vision presents them as killer robots threatening “humanity.” By highlighting the already devastating consequences (including killings, rape, torture, slavery) of human-operated border drones for racialized migrants, this paper argues that the violent outcomes of a dystopic future are already present without drones needing to become autonomous. The paper discusses how the conditions of racialized modernity and borders shape the present and future of border drones where the experiences and voices of racialized migrants are excluded. The paper concludes by calling for an anti-racist present-futuristic perspective that seeks to enhance human flourishing for all, rather than the privileged few through emphasizing the present-day violent consequences of border drones and making political interventions so that future drones will not further violence.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261500658</guid>
+      <dc:creator>Özgün Erdener Topak</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Leading GenAI-Equipped teams: Recalibrating leadership in the age of generative artificial intelligence</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/02683962261428154</link>
+      <description><![CDATA[<p>We explore how generative artificial intelligence (GenAI) affects leadership in knowledge-intensive environments, examining both short- and mid-term impacts. Drawing on findings of an in-depth case study within a large insurance company, we identify that short-term impacts mirror traditional technology adoption challenges while mid-term impacts require significant shifts in leaders’ role, leadership style, and skills due to changing work content and organization. Leadership can no longer be understood solely through human-centered lenses. Instead, it must be extended to account for the interdependencies between humans and GenAI, requiring a shift in the nature of leadership to navigate and orchestrate teams rather than to manage and control them. Leaders must evolve from functional experts to orchestrators of human–AI collaboration, ensuring the best fit between human employees and GenAI and embodying employee-centric leadership. Our results provide empirical evidence to help managers proactively recalibrate their leadership practices to realize the promised efficiencies of GenAI sustainably. Based on this, we emphasize the need for future research exploring the GenAI-driven recalibration of leadership.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261428154</guid>
+      <dc:creator>Ali Ergün, Manfred Baer, Ralf Plattfaut</dc:creator>
+      <category domain="source">Journal of Information Technology</category>
+      <category domain="source_id">jin</category>
+      <category>information-technology</category>
       <category>journal</category>
     </item>
     <item>
@@ -233,43 +335,6 @@
       <category>open-access</category>
     </item>
     <item>
-      <title>Librarians’ preparedness for the 5th Industrial Revolution towards information service delivery</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261463097</link>
-      <description><![CDATA[<p>This study examined the preparedness of librarians for 5th IR with a focus on their awareness, level of preparedness, required competencies, and the challenges influencing effective information service delivery in Nigeria. The study adopted a descriptive survey research design, with data collected from 402 librarians across Nigeria’s six geopolitical zones using a structured questionnaire. The instrument was validated and yielded a reliability coefficient of 0.87. Data were analysed using descriptive statistics (frequency, percentage, mean, and standard deviation) and multiple regression analysis at a 0.05 level of significance. The findings revealed a high level of awareness of 5th IR technologies among librarians, particularly in areas such as automation, artificial intelligence, and digital transformation. However, the level of preparedness was found to be moderate, indicating a gap between awareness and practical application. Librarians demonstrated strong competencies in foundational areas such as information retrieval systems, electronic resource management, and digital collections, but showed relatively lower proficiency in advanced and emerging technologies. The study further identified key challenges, including inadequate funding, limited training opportunities, poor infrastructure, unstable power supply, and the high cost of technological tools. In addition, the results showed that demographic factors jointly influenced librarians’ preparedness, with age, years of experience, and educational qualification emerging as significant predictors, while gender had no significant effect. The study concludes that although librarians exhibit a positive disposition and foundational readiness for the 5th IR, there is a need to strengthen practical competencies and address systemic constraints. It recommends increased investment in technological infrastructure, continuous professional development, and strategic policy interventions to enhance librarians’ capacity for effective participation in the evolving digital information environment.</p>]]></description>
-      <pubDate>Sun, 01 Nov 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261463097</guid>
-      <dc:creator>Tope Ayoade Idowu, Sunday Olabisi Olatunji, James O. Enamudu</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>From data to intelligence: 40 years of the Journal of Information Technology (JIT)</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/02683962261513373</link>
-      <description><![CDATA[<p>The editors are delighted to celebrate 40 years of the Journal of Information Technology (JIT). In 1986, JIT’s first issue featured founding editor Frank Land’s “A Message” and Igor Aleksander’s “Information Technology and the Management of Change.” Both framed information technology (IT) as a socio-technical force reshaping management, organizations and work, rather than as a purely technical apparatus, thereby establishing JIT’s enduring mission. Four decades later, we reflect on how successive waves of IT have shaped the journal’s trajectory under former Editors-in-Chief Leslie Willcocks (1988–2024) and Chris Sauer (1999–2023), and current Editors-in-Chief Wendy L. Currie (2024–), Jan Marco Leimeister (2024–) and Daniel Schlagwein (2020–). Using a structured keyword and regular-expression protocol applied to titles and abstracts across the complete JIT archive, this article identifies a wave-matched corpus. Publications are mapped across six technology waves and seven recurring scholarly themes. Rather than presenting JIT’s history as a simple chronology of emerging technologies, the analysis demonstrates how enduring information systems (IS) concerns have been articulated through changing technological regimes. The findings reveal both change and continuity: although research emphases have shifted across successive waves, infrastructure and technology-enabled intelligence remain persistent features of the IS field and JIT. Recent interest in artificial intelligence therefore appears less an entirely new topic than the latest expression of a longstanding scholarly concern. The article concludes by considering what this trajectory implies for an emerging, convergence-oriented wave of IS research in which AI, autonomous systems, digital infrastructures, and governance concerns increasingly intersect.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/02683962261513373</guid>
-      <dc:creator>Wendy L. Currie, Jan Marco Leimeister, Daniel Schlagwein</dc:creator>
-      <category domain="source">Journal of Information Technology</category>
-      <category domain="source_id">jin</category>
-      <category>information-technology</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>MacIntyre’s emotivism in library and information science: A virtue ethics solution</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261444726</link>
-      <description><![CDATA[<p>This study interprets a prevailing “Values War” paradigm in ethical discourse within Library and Information Science (LIS) through Alasdair MacIntyre’s discussion of emotivism in After Virtue , paving the way for an alternative moral discourse based in virtue ethics. The “Values War” paradigm represents a clash between “neutral” and “interventionist” perspectives, creating a moral impasse incongruous with the character of values identified in previous research. To address this, MacIntyre’s discussion of emotivism highlights a disconnect between theoretical arguments and their social origin. The values of neutrality and intellectual freedom illustrate this disconnect, with a defence that draws on the Enlightenment and criticism that draws on postmodern perspectives. Second, the current argument makes the case for an alternative discourse grounded in virtue ethics. MacIntyre lays the groundwork for this alternative, conjoining incommensurable perspectives through a shared narrative identity embedded in moral tradition . Seen this way, LIS becomes a practice where core values provide a shared moral foundation. Third, the argument draws on Christine Swanton’s Target Centred Virtue Ethics , developing a conception of virtue ethics that meets the demands of professional practice. Like MacIntyre, Swanton accommodates a social conception of virtue—understood as a disposition to honour core values—incorporating a particularism that caters for context in moral debate. The argument’s overall purpose, therefore, is to present a solution with potential to transcend a “Values War” discourse. By doing this, the profession may begin to transcend dogmatic difference and move towards a more empathetic understanding of ethical challenges.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261444726</guid>
-      <dc:creator>Stephen Macdonald</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
       <title>Multi-criteria decision model for AI readiness in academic libraries</title>
       <link>https://sage.cnpereading.com/doi/10.1177/09610006261430944</link>
       <description><![CDATA[<p>This study aims to develop and test a multi-criteria decision model for assessing the preparedness of academic libraries for AI adoption in higher education. Using input from 21 head librarians in Poland, we identified 25 key indicators of AI readiness. Probabilistic weights at both domain and indicator levels were estimated using a hierarchical Bayesian Best–Worst Method, with partial-order priorities expressed through credal rankings. A fuzzy VIKOR synthesis produced a compromise readiness ranking for five institutional archetypes. Domain priorities emphasize AI’s impact on staff roles (0.219) and its use as a tool (0.209), followed by current AI use (0.194), assistant functions (0.189), and reversed AI-as-threat (0.189). Sensitivity analysis reveals a tipping point: when the weight for current use exceeds approximately 0.30, practice-and-skill indicators surpass adoption concerns. Fuzzy VIKOR analysis ranked polytechnic libraries as the most prepared for AI adoption in higher education institutions, followed by research libraries.</p>]]></description>
@@ -318,32 +383,6 @@
       <category domain="source">Information Development</category>
       <category domain="source_id">idv</category>
       <category>information-development</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Book review: Yi,Zhixian,Change Management in Information Organizations</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261423172</link>
-      <description><![CDATA[]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261423172</guid>
-      <dc:creator>Rishpal Singh Sidhu</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
-    </item>
-    <item>
-      <title>Artificial Intelligence literacy in the information age: A global bibliometric analysis and policy roadmap for libraries,education,and digital equity</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006251411534</link>
-      <description><![CDATA[<p>This study provides a comprehensive analysis of the evolving concept of artificial intelligence (AI) literacy and its implications for education, information science, and policy development. Using bibliometric and conceptual structure analysis, it examines 758 peer-reviewed publications indexed in Scopus between 2016 and 2025. The findings reveal a significant shift in the discourse surrounding literacy from digital and technical skillsets toward broader frameworks that include ethical awareness, algorithmic transparency, and metacognitive engagement with intelligent systems. The study identifies emerging research clusters across education, librarianship, and technology, with particular attention to themes such as e-learning, large language models, federated learning, and the social implications of AI. A growing body of literature now positions AI literacy not as a niche technical competence but as a foundational element of modern education and public engagement. The research highlights disparities in global contributions, noting a concentration of scholarly activity in high-income countries. It underscores the need for inclusive policies, educator training, and context-sensitive frameworks that support AI literacy development across diverse educational and social environments. The study concludes with strategic recommendations for policymakers, librarians, and educators, advocating for the integration of AI literacy into curricula, the establishment of ethical oversight bodies, and increased international collaboration to bridge digital divides. Overall, the paper argues that AI literacy is emerging as a core competency for civic participation and lifelong learning in the 21st century.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006251411534</guid>
-      <dc:creator>Maryam Hassanikordedeh, Mohammad Reza Fathi, AliReza Payvar</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
       <category>journal</category>
     </item>
     <item>
@@ -436,19 +475,6 @@
       <category>big-data</category>
       <category>society</category>
       <category>open-access</category>
-    </item>
-    <item>
-      <title>Experiences of librarians with AI-driven recommendation systems in digital libraries: A phenomenological study</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/09610006261437847</link>
-      <description><![CDATA[<p>This phenomenological study explores Nigerian academic librarians’ lived experiences with AI-driven recommendation systems in digital libraries. Using Colaizzi’s seven-step framework, semi-structured interviews were conducted with 12 librarians across Nigeria’s six geopolitical zones. Findings reveal that while AI systems enhanced workflow efficiency in cataloging and user services, librarians encountered critical challenges: algorithmic opacity hindered their ability to explain recommendations, cultural bias privileged Western over local content, and data privacy concerns persisted. Participants described a professional identity shift from content curators to system facilitators, accompanied by significant gaps in AI literacy and inadequate training support. The study underscores three imperatives for ethical AI adoption: (1) developing explainable, culturally responsive systems; (2) implementing continuous, localized training; and (3) involving librarians in system design and evaluation. Although limited by its small, Nigeria-specific sample, this research provides frontline insights into the tensions between AI efficiency gains and human-centered values. Findings call for coordinated action by developers, administrators, and policymakers to ensure transparent, equitable AI integration in Global South library contexts.</p>]]></description>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/09610006261437847</guid>
-      <dc:creator>Akinade Adebowale Adewojo</dc:creator>
-      <category domain="source">Journal of Librarianship and Information Science</category>
-      <category domain="source_id">lis</category>
-      <category>librarianship</category>
-      <category>information-science</category>
-      <category>journal</category>
     </item>
     <item>
       <title>Protecting minds in predictive societies: The limits of neurorights</title>
@@ -1244,31 +1270,6 @@
       <category>big-data</category>
       <category>society</category>
       <category>open-access</category>
-    </item>
-    <item>
-      <title>An archive of contestation: Digital surveillance and human–machine recompositions of resistance</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/20539517261467353</link>
-      <description><![CDATA[<p>This article proposes to make sense of the ‘atmosphere of failure’ diagnosed by key players in the mobilisation against mass surveillance in the United Kingdom. Firstly, by entangling oral history interviews and computational analyses of NGO websites, we recompose an archive of contestation that is not temporally limited to the Snowden ‘moment’. We advance the notion of a ‘discordant machine’ to render the generativity of discordances and surprises in entangling qualitative and digital methods. Secondly, we argue that the campaigns against surveillance did not lead to a shared vocabulary of critique and a collective practice of contestation. We show that contesting digital state surveillance was mostly expressed through the conduits of privacy and transparency, while more collective democratic claims were connected instead to ‘elsewheres’, such as democratisation in Global South states. Although the Snowden disclosures were a key moment for academic scholarship, our analysis shows that they played little role in mobilisations against mass surveillance. References to oversight were limited to the immediate post-Snowden moment. Finally, corporate surveillance remained a feature of NGO advocacy but was represented mainly at a distance from state surveillance. Our analysis suggests that the challenge for mobilisations against digital surveillance is not only to hold together its complexities but also to articulate its antidemocratic effects.</p>]]></description>
-      <pubDate>Tue, 01 Sep 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261467353</guid>
-      <dc:creator>Emma Mc Cluskey, Claudia Aradau, Tobias Blanke</dc:creator>
-      <category domain="source">Big Data &amp; Society</category>
-      <category domain="source_id">bds</category>
-      <category>big-data</category>
-      <category>society</category>
-      <category>open-access</category>
-    </item>
-    <item>
-      <title>The evolution of professional identity: How academic librarians perceive and adapt to the rise of generative AI in their daily work</title>
-      <link>https://sage.cnpereading.com/doi/10.1177/18758789261457814</link>
-      <description><![CDATA[<p>Generative AI technologies are transforming academic library services, raising important questions about how librarians experience and adapt their professional roles. This study explores how Nigerian academic librarians perceive and respond to generative AI’s impact on their professional identity. Using Interpretative Phenomenological Analysis, we conducted narrative interviews and participant observation with 20 librarians across three Nigerian university libraries. Four central patterns emerged: librarians experienced anxiety about job obsolescence but developed new identities as AI mediators who teach critical evaluation skills; they established verification rituals to calibrate trust in AI outputs; and they faced significant gaps in institutional support, including formal policies, training resources, and ethical guidelines. Librarians did not passively accept technological change but actively negotiated their professional standing by setting ethical boundaries around AI use. These experiences occurred within broader institutional contexts characterized by limited governance structures and uneven resource allocation. Findings suggest libraries benefit from co-developing AI policies with librarians, integrating emotional labor awareness into professional development, and recognizing trust-calibration work as core to modern librarian roles.</p>]]></description>
-      <pubDate>Sat, 01 Aug 2026 00:00:00 +0000</pubDate>
-      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/18758789261457814</guid>
-      <dc:creator>Akinade Adebowale Adewojo, Adeyinka Tella</dc:creator>
-      <category domain="source">Information Services and Use</category>
-      <category domain="source_id">isu</category>
-      <category>information-science</category>
-      <category>journal</category>
     </item>
   </channel>
 </rss>

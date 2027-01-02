@@ -5,7 +5,7 @@
     <link>https://yc2398.github.io/site-to-rss</link>
     <description>Monitor website changes, delivered as RSS · Updated daily</description>
     <language>en-us</language>
-    <lastBuildDate>Fri, 01 Jan 2027 19:43:16 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 05:48:39 +0000</lastBuildDate>
     <generator>rss-aggregator</generator>
     <ttl>60</ttl>
     <docs>https://www.rssboard.org/rss-specification</docs>
@@ -30,6 +30,32 @@
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
       <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261453586</guid>
       <dc:creator>Çağatay Topal</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Research integrity and academic authority in the age of artificial intelligence: From discovery to curation?</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261520211</link>
+      <description><![CDATA[<p>Artificial intelligence is reshaping research by accelerating discovery, reorganizing scholarly labour, and mediating access to expanding scientific literatures. This article argues that these developments generate a validation paradox for universities: AI increases the need for independent institutional validation of knowledge at the same time as it weakens universities’ capacity to provide it. We identify three mutually reinforcing mechanisms. First, displacement shifts frontier research capacity towards private laboratories with privileged access to data, compute, and engineering talent. Second, validation pressure increases as generative systems produce text, images, and data at scale, intensifying challenges of reproducibility, authorship, and peer review. Third, dependency deepens as universities rely increasingly on proprietary systems they cannot fully interrogate or reproduce. None of these dynamics is novel in isolation; the contribution lies in showing how their interaction reconfigures academic authority. We argue that universities can respond by strengthening roles centred on judgment, curation, provenance, and independent scrutiny, sustaining the institutional conditions under which knowledge remains credible, contestable, and publicly valued.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261520211</guid>
+      <dc:creator>Simon Chesterman, Hui-chieh Loy</dc:creator>
+      <category domain="source">Big Data &amp; Society</category>
+      <category domain="source_id">bds</category>
+      <category>big-data</category>
+      <category>society</category>
+      <category>open-access</category>
+    </item>
+    <item>
+      <title>Artificial intelligence,ageism,and user representations in long-term care: Datafication and carefication of older people</title>
+      <link>https://sage.cnpereading.com/doi/10.1177/20539517261516573</link>
+      <description><![CDATA[<p>Although gender and racial biases in artificial intelligence (AI) technologies have gained considerable attention, ageist biases remain overlooked. Yet AI is becoming central in shaping ideas and imaginings of aging and its futures. This article asks how older people are portrayed in the development, marketization, implementation, and use of AI in long-term care. Drawing on sociologist Madeleine Akrich&#x27;s conceptualization of user representations and scripts, we explore technologists&#x27; and care practitioners&#x27; narratives about AI, aging, and the care sector. For this, we combine two data strands: a multi-level textual, visual, and semiotic “script” analysis of the promotional websites of 19 AI companies targeting the long-term care sector (nursing homes and care services provided to older people) and narrative thematic data from 18 semi-structured interviews with AI developers and care home staff and advocates. Findings show two dominant representations: the sector and staff are depicted as overburdened and inadequate, which justifies AI surveillance, whereas older people are portrayed as technologically inept and too vulnerable to make decisions. As such, AI is framed as the only solution to long-term care challenges. Some staff, however, view this framing with ambivalence. Underpinning these themes are power dynamics in health and care economies that support datafication of older people&#x27;s bodies and their care relationships. This article highlights how ageism is manifested in AI-enabled care and works against the interests and rights of those who already face structural vulnerabilities.</p>]]></description>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid isPermaLink="true">https://sage.cnpereading.com/doi/10.1177/20539517261516573</guid>
+      <dc:creator>Barbara Barbosa Neves, Alexandra Sanders, Geoffrey Mead</dc:creator>
       <category domain="source">Big Data &amp; Society</category>
       <category domain="source_id">bds</category>
       <category>big-data</category>
